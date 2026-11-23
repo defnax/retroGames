@@ -1,0 +1,15 @@
+<RCC>
+    <qresource prefix="/games/rummy">
+        <file>images/rummy.svg</file>
+        <file>sounds/draw.wav</file>
+        <file>sounds/select.wav</file>
+        <file>sounds/meld.wav</file>
+        <file>sounds/layoff.wav</file>
+        <file>sounds/discard.wav</file>
+        <file>sounds/shuffle.wav</file>
+        <file>sounds/turn.wav</file>
+        <file>sounds/rummy.wav</file>
+        <file>sounds/win.wav</file>
+        <file>sounds/lose.wav</file>
+    </qresource>
+</RCC>

@@ -1,0 +1,675 @@
+<?xml version="1.0" ?>
+<ui version="4.0">
+ <class>PokerTable</class>
+ <widget class="QWidget" name="PokerTable">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>1180</width>
+    <height>760</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>Texas Hold'em</string>
+  </property>
+  <layout class="QVBoxLayout" name="outerLayout">
+   <property name="spacing">
+    <number>0</number>
+   </property>
+   <property name="leftMargin">
+    <number>0</number>
+   </property>
+   <property name="topMargin">
+    <number>0</number>
+   </property>
+   <property name="rightMargin">
+    <number>0</number>
+   </property>
+   <property name="bottomMargin">
+    <number>0</number>
+   </property>
+   <item>
+    <widget class="QWidget" name="room">
+     <property name="styleSheet">
+      <string notr="true">QWidget#room { background: #14171d; }
+QLabel { color: #e8ecf2; }
+QLabel#labelTitle { color: #ffd23f; font-size: 13pt; font-weight: bold; }
+QLabel#labelLogTitle, QLabel#infoKey1, QLabel#infoKey2, QLabel#infoKey3, QLabel#infoKey4 { color: #9aa4b2; }
+QLabel#labelTurn { font-size: 11pt; font-weight: bold; color: #ffd23f; }
+QLabel#labelMyHand { color: #cfd6e0; }
+QFrame#sidePanel { background: #1b1f27; border-left: 1px solid #2b313c; }
+QFrame#infoFrame { background: #222833; border: 1px solid #323a47; border-radius: 10px; }
+QFrame#actionBar { background: qlineargradient(x1:0, y1:0, x2:0, y2:1, stop:0 #232833, stop:1 #171a21); border-top: 1px solid #323a47; }
+QListWidget { background: #12151b; color: #d5dbe4; border: 1px solid #2b313c; border-radius: 8px; padding: 2px; }
+QPushButton { color: white; font-weight: bold; border: 1px solid #4a5363; border-radius: 8px; padding: 7px 14px; background: qlineargradient(x1:0, y1:0, x2:0, y2:1, stop:0 #3a4250, stop:1 #262c36); }
+QPushButton:hover { border-color: #ffd23f; }
+QPushButton:disabled { color: #6c7482; border-color: #2b313c; background: #1e222a; }
+QPushButton#btnFold:enabled { background: qlineargradient(x1:0, y1:0, x2:0, y2:1, stop:0 #d14b42, stop:1 #922720); }
+QPushButton#btnCall:enabled { background: qlineargradient(x1:0, y1:0, x2:0, y2:1, stop:0 #4b8fdc, stop:1 #2456a8); }
+QPushButton#btnRaise:enabled { background: qlineargradient(x1:0, y1:0, x2:0, y2:1, stop:0 #50b840, stop:1 #1e6614); }
+QPushButton#btnAllIn:enabled { background: qlineargradient(x1:0, y1:0, x2:0, y2:1, stop:0 #c8352d, stop:1 #7d1612); }
+QPushButton#btnFold, QPushButton#btnCall, QPushButton#btnRaise, QPushButton#btnAllIn { min-width: 92px; min-height: 30px; font-size: 10pt; }
+QPushButton#btnMin, QPushButton#btnHalfPot, QPushButton#btnPot { padding: 4px 6px; border-radius: 6px; min-width: 40px; }
+QPushButton#btnTableStyle, QPushButton#btnAppearance, QPushButton#btnSound { padding: 5px 4px; min-width: 60px; }
+QPushButton#btnNewGame { background: #3fae62; font-size: 12pt; padding: 8px 26px; }
+QPushButton#btnSound:checked { border-color: #ffd23f; }
+QSpinBox { background: #12151b; color: white; border: 1px solid #4a5363; border-radius: 6px; padding: 1px 6px; min-height: 24px; font-weight: bold; selection-background-color: #50b840; }
+QSpinBox:disabled { color: #6c7482; }
+QSlider::groove:horizontal { height: 6px; background: #12151b; border-radius: 3px; }
+QSlider::sub-page:horizontal { background: #50b840; border-radius: 3px; }
+QSlider::handle:horizontal { background: #3fc85a; width: 14px; margin: -5px 0; border-radius: 7px; }
+QCheckBox { color: #cfd6e0; }
+QFrame#resultFrame { background: rgba(0, 0, 0, 170); border: 2px solid rgba(255, 210, 63, 170); border-radius: 18px; }
+QWidget#pageResult { background: #14171d; }</string>
+     </property>
+     <layout class="QHBoxLayout" name="mainLayout" stretch="1,0">
+      <property name="spacing">
+       <number>0</number>
+      </property>
+      <property name="leftMargin">
+       <number>0</number>
+      </property>
+      <property name="topMargin">
+       <number>0</number>
+      </property>
+      <property name="rightMargin">
+       <number>0</number>
+      </property>
+      <property name="bottomMargin">
+       <number>0</number>
+      </property>
+      <item>
+       <layout class="QVBoxLayout" name="leftLayout" stretch="1,0">
+        <property name="spacing">
+         <number>0</number>
+        </property>
+        <item>
+         <widget class="QStackedWidget" name="centerStack">
+          <widget class="QWidget" name="pageTable">
+           <layout class="QVBoxLayout" name="pageTableLayout">
+            <property name="spacing">
+             <number>0</number>
+            </property>
+            <property name="leftMargin">
+             <number>0</number>
+            </property>
+            <property name="topMargin">
+             <number>0</number>
+            </property>
+            <property name="rightMargin">
+             <number>0</number>
+            </property>
+            <property name="bottomMargin">
+             <number>0</number>
+            </property>
+            <item>
+             <widget class="poker::PokerTableView" name="tableView" native="true"/>
+            </item>
+           </layout>
+          </widget>
+          <widget class="QWidget" name="pageResult">
+           <layout class="QVBoxLayout" name="pageResultLayout">
+            <property name="leftMargin">
+             <number>20</number>
+            </property>
+            <property name="topMargin">
+             <number>20</number>
+            </property>
+            <property name="rightMargin">
+             <number>20</number>
+            </property>
+            <property name="bottomMargin">
+             <number>20</number>
+            </property>
+            <item>
+             <spacer name="resultTopSpacer">
+              <property name="orientation">
+               <enum>Qt::Vertical</enum>
+              </property>
+              <property name="sizeHint" stdset="0">
+               <size>
+                <width>20</width>
+                <height>40</height>
+               </size>
+              </property>
+             </spacer>
+            </item>
+            <item>
+             <layout class="QHBoxLayout" name="resultRow">
+              <item>
+               <spacer name="resultLeftSpacer">
+                <property name="orientation">
+                 <enum>Qt::Horizontal</enum>
+                </property>
+                <property name="sizeHint" stdset="0">
+                 <size>
+                  <width>40</width>
+                  <height>20</height>
+                 </size>
+                </property>
+               </spacer>
+              </item>
+              <item>
+               <widget class="QFrame" name="resultFrame">
+                <property name="minimumSize">
+                 <size>
+                  <width>460</width>
+                  <height>0</height>
+                 </size>
+                </property>
+                <layout class="QVBoxLayout" name="resultLayout">
+                 <property name="spacing">
+                  <number>14</number>
+                 </property>
+                 <property name="leftMargin">
+                  <number>28</number>
+                 </property>
+                 <property name="topMargin">
+                  <number>22</number>
+                 </property>
+                 <property name="rightMargin">
+                  <number>28</number>
+                 </property>
+                 <property name="bottomMargin">
+                  <number>22</number>
+                 </property>
+                 <item>
+                  <widget class="QLabel" name="labelResultTitle">
+                   <property name="text">
+                    <string/>
+                   </property>
+                   <property name="alignment">
+                    <set>Qt::AlignCenter</set>
+                   </property>
+                   <property name="wordWrap">
+                    <bool>true</bool>
+                   </property>
+                   <property name="styleSheet">
+                    <string notr="true">font-size: 18pt; font-weight: bold; color: #ffd23f;</string>
+                   </property>
+                  </widget>
+                 </item>
+                 <item>
+                  <widget class="QLabel" name="labelResultTable">
+                   <property name="text">
+                    <string/>
+                   </property>
+                   <property name="alignment">
+                    <set>Qt::AlignCenter</set>
+                   </property>
+                   <property name="wordWrap">
+                    <bool>true</bool>
+                   </property>
+                   <property name="textFormat">
+                    <enum>Qt::RichText</enum>
+                   </property>
+                  </widget>
+                 </item>
+                 <item>
+                  <layout class="QHBoxLayout" name="newGameRow">
+                   <item>
+                    <spacer name="newGameLeftSpacer">
+                     <property name="orientation">
+                      <enum>Qt::Horizontal</enum>
+                     </property>
+                     <property name="sizeHint" stdset="0">
+                      <size>
+                       <width>40</width>
+                       <height>20</height>
+                      </size>
+                     </property>
+                    </spacer>
+                   </item>
+                   <item>
+                    <widget class="QPushButton" name="btnNewGame">
+                     <property name="text">
+                      <string>New tournament</string>
+                     </property>
+                    </widget>
+                   </item>
+                   <item>
+                    <spacer name="newGameRightSpacer">
+                     <property name="orientation">
+                      <enum>Qt::Horizontal</enum>
+                     </property>
+                     <property name="sizeHint" stdset="0">
+                      <size>
+                       <width>40</width>
+                       <height>20</height>
+                      </size>
+                     </property>
+                    </spacer>
+                   </item>
+                  </layout>
+                 </item>
+                 <item>
+                  <widget class="QLabel" name="labelResultInfo">
+                   <property name="text">
+                    <string/>
+                   </property>
+                   <property name="alignment">
+                    <set>Qt::AlignCenter</set>
+                   </property>
+                   <property name="wordWrap">
+                    <bool>true</bool>
+                   </property>
+                  </widget>
+                 </item>
+                </layout>
+               </widget>
+              </item>
+              <item>
+               <spacer name="resultRightSpacer">
+                <property name="orientation">
+                 <enum>Qt::Horizontal</enum>
+                </property>
+                <property name="sizeHint" stdset="0">
+                 <size>
+                  <width>40</width>
+                  <height>20</height>
+                 </size>
+                </property>
+               </spacer>
+              </item>
+             </layout>
+            </item>
+            <item>
+             <spacer name="resultBottomSpacer">
+              <property name="orientation">
+               <enum>Qt::Vertical</enum>
+              </property>
+              <property name="sizeHint" stdset="0">
+               <size>
+                <width>20</width>
+                <height>40</height>
+               </size>
+              </property>
+             </spacer>
+            </item>
+           </layout>
+          </widget>
+          <property name="currentIndex">
+           <number>0</number>
+          </property>
+         </widget>
+        </item>
+        <item>
+         <widget class="QFrame" name="actionBar">
+          <layout class="QHBoxLayout" name="actionLayout">
+           <property name="spacing">
+            <number>8</number>
+           </property>
+           <property name="leftMargin">
+            <number>12</number>
+           </property>
+           <property name="topMargin">
+            <number>8</number>
+           </property>
+           <property name="rightMargin">
+            <number>12</number>
+           </property>
+           <property name="bottomMargin">
+            <number>8</number>
+           </property>
+           <item>
+            <layout class="QVBoxLayout" name="turnLayout">
+             <property name="spacing">
+              <number>2</number>
+             </property>
+             <item>
+              <widget class="QLabel" name="labelTurn">
+               <property name="text">
+                <string/>
+               </property>
+              </widget>
+             </item>
+             <item>
+              <widget class="QLabel" name="labelMyHand">
+               <property name="text">
+                <string/>
+               </property>
+              </widget>
+             </item>
+            </layout>
+           </item>
+           <item>
+            <spacer name="actionSpacer">
+             <property name="orientation">
+              <enum>Qt::Horizontal</enum>
+             </property>
+             <property name="sizeHint" stdset="0">
+              <size>
+               <width>10</width>
+               <height>20</height>
+              </size>
+             </property>
+            </spacer>
+           </item>
+           <item>
+            <widget class="QCheckBox" name="chkCheckFold">
+             <property name="text">
+              <string>Check/Fold</string>
+             </property>
+             <property name="toolTip">
+              <string>When your turn comes: check if you can, otherwise fold</string>
+             </property>
+            </widget>
+           </item>
+           <item>
+            <widget class="QFrame" name="raiseBox">
+             <layout class="QHBoxLayout" name="raiseLayout">
+              <property name="spacing">
+               <number>4</number>
+              </property>
+              <property name="leftMargin">
+               <number>0</number>
+              </property>
+              <property name="topMargin">
+               <number>0</number>
+              </property>
+              <property name="rightMargin">
+               <number>0</number>
+              </property>
+              <property name="bottomMargin">
+               <number>0</number>
+              </property>
+              <item>
+               <widget class="QPushButton" name="btnMin">
+                <property name="text">
+                 <string>Min</string>
+                </property>
+                <property name="toolTip">
+                 <string>Smallest raise</string>
+                </property>
+               </widget>
+              </item>
+              <item>
+               <widget class="QPushButton" name="btnHalfPot">
+                <property name="text">
+                 <string>½ Pot</string>
+                </property>
+                <property name="toolTip">
+                 <string>Raise half the pot</string>
+                </property>
+               </widget>
+              </item>
+              <item>
+               <widget class="QPushButton" name="btnPot">
+                <property name="text">
+                 <string>Pot</string>
+                </property>
+                <property name="toolTip">
+                 <string>Raise the size of the pot</string>
+                </property>
+               </widget>
+              </item>
+              <item>
+               <widget class="QSlider" name="sliderRaise">
+                <property name="minimumSize">
+                 <size>
+                  <width>130</width>
+                  <height>0</height>
+                 </size>
+                </property>
+                <property name="orientation">
+                 <enum>Qt::Horizontal</enum>
+                </property>
+               </widget>
+              </item>
+              <item>
+               <widget class="QSpinBox" name="spinRaise">
+                <property name="minimumSize">
+                 <size>
+                  <width>90</width>
+                  <height>0</height>
+                 </size>
+                </property>
+                <property name="buttonSymbols">
+                 <enum>QAbstractSpinBox::NoButtons</enum>
+                </property>
+                <property name="alignment">
+                 <set>Qt::AlignRight|Qt::AlignVCenter</set>
+                </property>
+               </widget>
+              </item>
+             </layout>
+            </widget>
+           </item>
+           <item>
+            <widget class="QPushButton" name="btnFold">
+             <property name="text">
+              <string>Fold</string>
+             </property>
+             <property name="toolTip">
+              <string>Give up this hand</string>
+             </property>
+            </widget>
+           </item>
+           <item>
+            <widget class="QPushButton" name="btnCall">
+             <property name="text">
+              <string>Check</string>
+             </property>
+             <property name="toolTip">
+              <string>Check, or call the current bet</string>
+             </property>
+            </widget>
+           </item>
+           <item>
+            <widget class="QPushButton" name="btnRaise">
+             <property name="text">
+              <string>Raise</string>
+             </property>
+             <property name="toolTip">
+              <string>Bet or raise the amount on the left</string>
+             </property>
+            </widget>
+           </item>
+           <item>
+            <widget class="QPushButton" name="btnAllIn">
+             <property name="text">
+              <string>All-In</string>
+             </property>
+             <property name="toolTip">
+              <string>Put all your chips in</string>
+             </property>
+            </widget>
+           </item>
+          </layout>
+         </widget>
+        </item>
+       </layout>
+      </item>
+      <item>
+       <widget class="QFrame" name="sidePanel">
+        <property name="minimumSize">
+         <size>
+          <width>240</width>
+          <height>0</height>
+         </size>
+        </property>
+        <property name="maximumSize">
+         <size>
+          <width>280</width>
+          <height>16777215</height>
+         </size>
+        </property>
+        <layout class="QVBoxLayout" name="sideLayout" stretch="0,0,0,1,0">
+         <property name="spacing">
+          <number>8</number>
+         </property>
+         <property name="leftMargin">
+          <number>12</number>
+         </property>
+         <property name="topMargin">
+          <number>12</number>
+         </property>
+         <property name="rightMargin">
+          <number>12</number>
+         </property>
+         <property name="bottomMargin">
+          <number>12</number>
+         </property>
+         <item>
+          <widget class="QLabel" name="labelTitle">
+           <property name="text">
+            <string>Texas Hold'em</string>
+           </property>
+          </widget>
+         </item>
+         <item>
+          <widget class="QFrame" name="infoFrame">
+           <layout class="QGridLayout" name="infoGrid">
+            <property name="leftMargin">
+             <number>12</number>
+            </property>
+            <property name="topMargin">
+             <number>10</number>
+            </property>
+            <property name="rightMargin">
+             <number>12</number>
+            </property>
+            <property name="bottomMargin">
+             <number>10</number>
+            </property>
+            <item row="0" column="0">
+             <widget class="QLabel" name="infoKey1">
+              <property name="text">
+               <string>Hand</string>
+              </property>
+             </widget>
+            </item>
+            <item row="0" column="1">
+             <widget class="QLabel" name="labelHand">
+              <property name="text">
+               <string>–</string>
+              </property>
+              <property name="alignment">
+               <set>Qt::AlignRight|Qt::AlignVCenter</set>
+              </property>
+             </widget>
+            </item>
+            <item row="1" column="0">
+             <widget class="QLabel" name="infoKey2">
+              <property name="text">
+               <string>Blinds</string>
+              </property>
+             </widget>
+            </item>
+            <item row="1" column="1">
+             <widget class="QLabel" name="labelBlinds">
+              <property name="text">
+               <string>–</string>
+              </property>
+              <property name="alignment">
+               <set>Qt::AlignRight|Qt::AlignVCenter</set>
+              </property>
+             </widget>
+            </item>
+            <item row="2" column="0">
+             <widget class="QLabel" name="infoKey3">
+              <property name="text">
+               <string>Next level</string>
+              </property>
+             </widget>
+            </item>
+            <item row="2" column="1">
+             <widget class="QLabel" name="labelLevel">
+              <property name="text">
+               <string>–</string>
+              </property>
+              <property name="alignment">
+               <set>Qt::AlignRight|Qt::AlignVCenter</set>
+              </property>
+             </widget>
+            </item>
+            <item row="3" column="0">
+             <widget class="QLabel" name="infoKey4">
+              <property name="text">
+               <string>Players</string>
+              </property>
+             </widget>
+            </item>
+            <item row="3" column="1">
+             <widget class="QLabel" name="labelPlayers">
+              <property name="text">
+               <string>–</string>
+              </property>
+              <property name="alignment">
+               <set>Qt::AlignRight|Qt::AlignVCenter</set>
+              </property>
+             </widget>
+            </item>
+           </layout>
+          </widget>
+         </item>
+         <item>
+          <widget class="QLabel" name="labelLogTitle">
+           <property name="text">
+            <string>Game log</string>
+           </property>
+          </widget>
+         </item>
+         <item>
+          <widget class="QListWidget" name="listLog"/>
+         </item>
+         <item>
+          <layout class="QHBoxLayout" name="sideButtons">
+           <property name="spacing">
+            <number>6</number>
+           </property>
+           <item>
+            <widget class="QPushButton" name="btnTableStyle">
+             <property name="text">
+              <string>Table…</string>
+             </property>
+             <property name="toolTip">
+              <string>Table layout, bet display, PokerTH table style</string>
+             </property>
+            </widget>
+           </item>
+           <item>
+            <widget class="QPushButton" name="btnAppearance">
+             <property name="text">
+              <string>Cards…</string>
+             </property>
+             <property name="toolTip">
+              <string>Card back, card faces and table cloth</string>
+             </property>
+            </widget>
+           </item>
+           <item>
+            <widget class="QPushButton" name="btnSound">
+             <property name="text">
+              <string>Sound on</string>
+             </property>
+             <property name="toolTip">
+              <string>Sound effects</string>
+             </property>
+             <property name="checkable">
+              <bool>true</bool>
+             </property>
+            </widget>
+           </item>
+          </layout>
+         </item>
+        </layout>
+       </widget>
+      </item>
+     </layout>
+    </widget>
+   </item>
+  </layout>
+ </widget>
+ <customwidgets>
+  <customwidget>
+   <class>poker::PokerTableView</class>
+   <extends>QWidget</extends>
+   <header>games/poker/PokerWidgets.h</header>
+   <container>1</container>
+  </customwidget>
+ </customwidgets>
+ <resources/>
+ <connections/>
+</ui>

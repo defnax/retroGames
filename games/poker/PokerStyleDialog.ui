@@ -1,0 +1,115 @@
+<?xml version="1.0" ?>
+<ui version="4.0">
+ <class>PokerStyleDialog</class>
+ <widget class="QDialog" name="PokerStyleDialog">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>420</width>
+    <height>260</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>Poker table</string>
+  </property>
+  <layout class="QVBoxLayout" name="mainLayout">
+   <property name="spacing">
+    <number>10</number>
+   </property>
+   <property name="leftMargin">
+    <number>14</number>
+   </property>
+   <property name="topMargin">
+    <number>14</number>
+   </property>
+   <property name="rightMargin">
+    <number>14</number>
+   </property>
+   <property name="bottomMargin">
+    <number>14</number>
+   </property>
+   <item>
+    <widget class="QGroupBox" name="groupLayout">
+     <property name="title">
+      <string>Table</string>
+     </property>
+     <layout class="QVBoxLayout" name="layoutLayout">
+      <item>
+       <widget class="QRadioButton" name="radioPokerTH">
+        <property name="text">
+         <string>Default – seat boxes on a full table cloth</string>
+        </property>
+       </widget>
+      </item>
+      <item>
+       <widget class="QRadioButton" name="radioOval">
+        <property name="text">
+         <string>Classic – oval table with a wooden rail</string>
+        </property>
+       </widget>
+      </item>
+     </layout>
+    </widget>
+   </item>
+   <item>
+    <widget class="QGroupBox" name="groupBets">
+     <property name="title">
+      <string>Bet display</string>
+     </property>
+     <layout class="QVBoxLayout" name="betsLayout">
+      <item>
+       <widget class="QRadioButton" name="radioBetInside">
+        <property name="text">
+         <string>Bet inside the player box</string>
+        </property>
+       </widget>
+      </item>
+      <item>
+       <widget class="QRadioButton" name="radioBetNext">
+        <property name="text">
+         <string>Bet next to the player box</string>
+        </property>
+       </widget>
+      </item>
+     </layout>
+    </widget>
+   </item>
+   <item>
+    <spacer name="dialogSpacer">
+     <property name="orientation">
+      <enum>Qt::Vertical</enum>
+     </property>
+     <property name="sizeHint" stdset="0">
+      <size>
+       <width>20</width>
+       <height>10</height>
+      </size>
+     </property>
+    </spacer>
+   </item>
+   <item>
+    <widget class="QDialogButtonBox" name="buttonBox">
+     <property name="standardButtons">
+      <set>QDialogButtonBox::Cancel|QDialogButtonBox::Ok</set>
+     </property>
+    </widget>
+   </item>
+  </layout>
+ </widget>
+ <resources/>
+ <connections>
+  <connection>
+   <sender>buttonBox</sender>
+   <signal>accepted()</signal>
+   <receiver>PokerStyleDialog</receiver>
+   <slot>accept()</slot>
+  </connection>
+  <connection>
+   <sender>buttonBox</sender>
+   <signal>rejected()</signal>
+   <receiver>PokerStyleDialog</receiver>
+   <slot>reject()</slot>
+  </connection>
+ </connections>
+</ui>

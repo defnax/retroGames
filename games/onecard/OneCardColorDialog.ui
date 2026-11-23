@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>OneCardColorDialog</class>
+ <widget class="QDialog" name="OneCardColorDialog">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>280</width>
+    <height>300</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>Choose a colour</string>
+  </property>
+  <property name="styleSheet">
+   <string notr="true">QDialog { background: #12442b; }
+QLabel { color: white; font-size: 13pt; font-weight: bold; }
+QPushButton { border: 3px solid white; border-radius: 22px; min-width: 100px; min-height: 100px; }
+QPushButton:hover { border-color: #ffe066; border-width: 5px; }
+QPushButton#btnRed { background: #e0352b; }
+QPushButton#btnYellow { background: #f2c20f; }
+QPushButton#btnGreen { background: #2fa84f; }
+QPushButton#btnBlue { background: #2f7de1; }</string>
+  </property>
+  <layout class="QVBoxLayout" name="mainLayout">
+   <item>
+    <widget class="QLabel" name="labelTitle">
+     <property name="text">
+      <string>Which colour do you want?</string>
+     </property>
+     <property name="alignment">
+      <set>Qt::AlignCenter</set>
+     </property>
+    </widget>
+   </item>
+   <item>
+    <layout class="QGridLayout" name="colorGrid">
+     <property name="spacing">
+      <number>12</number>
+     </property>
+     <item row="0" column="0">
+      <widget class="QPushButton" name="btnRed">
+       <property name="toolTip">
+        <string>Red</string>
+       </property>
+       <property name="text">
+        <string/>
+       </property>
+      </widget>
+     </item>
+     <item row="0" column="1">
+      <widget class="QPushButton" name="btnYellow">
+       <property name="toolTip">
+        <string>Yellow</string>
+       </property>
+       <property name="text">
+        <string/>
+       </property>
+      </widget>
+     </item>
+     <item row="1" column="0">
+      <widget class="QPushButton" name="btnGreen">
+       <property name="toolTip">
+        <string>Green</string>
+       </property>
+       <property name="text">
+        <string/>
+       </property>
+      </widget>
+     </item>
+     <item row="1" column="1">
+      <widget class="QPushButton" name="btnBlue">
+       <property name="toolTip">
+        <string>Blue</string>
+       </property>
+       <property name="text">
+        <string/>
+       </property>
+      </widget>
+     </item>
+    </layout>
+   </item>
+  </layout>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

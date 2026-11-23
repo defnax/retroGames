@@ -1,0 +1,49 @@
+/*******************************************************************************
+ * games/hearts/HeartsSound.h                                                  *
+ *                                                                             *
+ * Copyright (C) 2026 RetroShare Team <retroshare.project@gmail.com>           *
+ *                                                                             *
+ * This program is free software: you can redistribute it and/or modify        *
+ * it under the terms of the GNU Affero General Public License as              *
+ * published by the Free Software Foundation, either version 3 of the          *
+ * License, or (at your option) any later version.                             *
+ *                                                                             *
+ * This program is distributed in the hope that it will be useful,             *
+ * but WITHOUT ANY WARRANTY; without even the implied warranty of              *
+ * MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the                *
+ * GNU Affero General Public License for more details.                         *
+ *                                                                             *
+ * You should have received a copy of the GNU Affero General Public License    *
+ * along with this program. If not, see <https://www.gnu.org/licenses/>.       *
+ *                                                                             *
+ *******************************************************************************/
+
+// Sound effects of the Hearts table. One shared instance that is never
+// destroyed: destroying a QSoundEffect can hang on Windows.
+
+#pragma once
+
+#include <QObject>
+
+class QSoundEffect;
+
+namespace hearts {
+
+class HeartsSound : public QObject
+{
+	Q_OBJECT
+public:
+	enum Effect { Play, Select, Trick, Shuffle, Broken, Queen, Moon, Turn, Win, Lose, EffectCount };
+
+	static HeartsSound *instance();
+	void play(Effect effect);
+	bool enabled() const { return mEnabled; }
+	void setEnabled(bool enabled);
+
+private:
+	HeartsSound();
+	QSoundEffect *mEffects[EffectCount] = {};
+	bool mEnabled = true;
+};
+
+} // namespace hearts

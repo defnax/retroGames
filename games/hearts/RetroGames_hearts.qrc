@@ -1,0 +1,15 @@
+<RCC>
+    <qresource prefix="/games/hearts">
+        <file>images/hearts.svg</file>
+        <file>sounds/play.wav</file>
+        <file>sounds/select.wav</file>
+        <file>sounds/trick.wav</file>
+        <file>sounds/shuffle.wav</file>
+        <file>sounds/broken.wav</file>
+        <file>sounds/queen.wav</file>
+        <file>sounds/moon.wav</file>
+        <file>sounds/turn.wav</file>
+        <file>sounds/win.wav</file>
+        <file>sounds/lose.wav</file>
+    </qresource>
+</RCC>

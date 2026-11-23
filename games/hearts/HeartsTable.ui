@@ -1,0 +1,437 @@
+<?xml version="1.0" ?>
+<ui version="4.0">
+ <class>HeartsTable</class>
+ <widget class="QWidget" name="HeartsTable">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>1080</width>
+    <height>720</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>Hearts</string>
+  </property>
+  <layout class="QVBoxLayout" name="outerLayout">
+   <property name="spacing">
+    <number>0</number>
+   </property>
+   <property name="leftMargin">
+    <number>0</number>
+   </property>
+   <property name="topMargin">
+    <number>0</number>
+   </property>
+   <property name="rightMargin">
+    <number>0</number>
+   </property>
+   <property name="bottomMargin">
+    <number>0</number>
+   </property>
+   <item>
+    <widget class="hearts::HeartsFelt" name="felt" native="true">
+     <property name="styleSheet">
+      <string notr="true">QLabel { color: white; }
+QListWidget { background: rgba(0, 0, 0, 80); color: #e6f2ea; border: 1px solid rgba(255, 255, 255, 45); border-radius: 8px; padding: 2px; }
+QPushButton { color: white; font-weight: bold; border: 2px solid rgba(255, 255, 255, 90); border-radius: 16px; padding: 6px 18px; background: rgba(0, 0, 0, 90); }
+QPushButton:hover { border-color: #ffe066; }
+QPushButton:disabled { color: rgba(255, 255, 255, 90); border-color: rgba(255, 255, 255, 30); background: rgba(0, 0, 0, 40); }
+QPushButton#btnPass { font-size: 13pt; padding: 10px 30px; border-radius: 22px; }
+QPushButton#btnPass:enabled { background: #2f7de1; border-color: white; }
+QPushButton#btnNextHand { background: #2fa84f; font-size: 12pt; }
+QPushButton#btnSound, QPushButton#btnAppearance { padding: 4px 12px; border-radius: 12px; }
+QPushButton#btnSound:checked { border-color: #ffe066; }
+QProgressBar { border: 1px solid rgba(255, 255, 255, 70); border-radius: 5px; background: rgba(0, 0, 0, 80); }
+QProgressBar::chunk { background: #ffc93c; border-radius: 4px; }
+QFrame#scoreFrame { background: rgba(0, 0, 0, 160); border: 2px solid rgba(255, 201, 60, 170); border-radius: 18px; }</string>
+     </property>
+     <layout class="QGridLayout" name="tableGrid">
+      <property name="leftMargin">
+       <number>10</number>
+      </property>
+      <property name="topMargin">
+       <number>8</number>
+      </property>
+      <property name="rightMargin">
+       <number>10</number>
+      </property>
+      <property name="bottomMargin">
+       <number>8</number>
+      </property>
+      <item row="0" column="0">
+       <widget class="QLabel" name="labelInfo">
+        <property name="text">
+         <string/>
+        </property>
+        <property name="alignment">
+         <set>Qt::AlignLeading|Qt::AlignLeft|Qt::AlignTop</set>
+        </property>
+        <property name="wordWrap">
+         <bool>true</bool>
+        </property>
+       </widget>
+      </item>
+      <item row="0" column="1">
+       <widget class="hearts::HeartsOpponent" name="opponentTop" native="true"/>
+      </item>
+      <item row="0" column="2">
+       <widget class="QListWidget" name="listLog">
+        <property name="maximumSize">
+         <size>
+          <width>300</width>
+          <height>140</height>
+         </size>
+        </property>
+        <property name="focusPolicy">
+         <enum>Qt::NoFocus</enum>
+        </property>
+        <property name="selectionMode">
+         <enum>QAbstractItemView::NoSelection</enum>
+        </property>
+        <property name="wordWrap">
+         <bool>true</bool>
+        </property>
+       </widget>
+      </item>
+      <item row="1" column="0">
+       <widget class="hearts::HeartsOpponent" name="opponentLeft" native="true"/>
+      </item>
+      <item row="1" column="1">
+       <widget class="QStackedWidget" name="centerStack">
+        <property name="currentIndex">
+         <number>0</number>
+        </property>
+        <widget class="QWidget" name="pagePlay">
+         <layout class="QVBoxLayout" name="playLayout">
+          <property name="leftMargin">
+           <number>0</number>
+          </property>
+          <property name="topMargin">
+           <number>0</number>
+          </property>
+          <property name="rightMargin">
+           <number>0</number>
+          </property>
+          <property name="bottomMargin">
+           <number>0</number>
+          </property>
+          <item>
+           <widget class="hearts::TrickWidget" name="trickWidget" native="true">
+            <property name="sizePolicy">
+             <sizepolicy hsizetype="Expanding" vsizetype="Expanding">
+              <horstretch>0</horstretch>
+              <verstretch>1</verstretch>
+             </sizepolicy>
+            </property>
+           </widget>
+          </item>
+          <item>
+           <widget class="QLabel" name="labelCenter">
+            <property name="text">
+             <string/>
+            </property>
+            <property name="styleSheet">
+             <string notr="true">font-size: 12pt; font-weight: bold;</string>
+            </property>
+            <property name="alignment">
+             <set>Qt::AlignCenter</set>
+            </property>
+            <property name="wordWrap">
+             <bool>true</bool>
+            </property>
+           </widget>
+          </item>
+          <item>
+           <layout class="QHBoxLayout" name="passLayout">
+            <item>
+             <spacer name="passLeftSpacer">
+              <property name="orientation">
+               <enum>Qt::Horizontal</enum>
+              </property>
+              <property name="sizeHint" stdset="0">
+               <size>
+                <width>20</width>
+                <height>20</height>
+               </size>
+              </property>
+             </spacer>
+            </item>
+            <item>
+             <widget class="QPushButton" name="btnPass">
+              <property name="text">
+               <string>Pass 3 cards</string>
+              </property>
+              <property name="minimumSize">
+               <size>
+                <width>240</width>
+                <height>46</height>
+               </size>
+              </property>
+             </widget>
+            </item>
+            <item>
+             <spacer name="passRightSpacer">
+              <property name="orientation">
+               <enum>Qt::Horizontal</enum>
+              </property>
+              <property name="sizeHint" stdset="0">
+               <size>
+                <width>20</width>
+                <height>20</height>
+               </size>
+              </property>
+             </spacer>
+            </item>
+           </layout>
+          </item>
+         </layout>
+        </widget>
+        <widget class="QWidget" name="pageScore">
+         <layout class="QVBoxLayout" name="scorePageLayout">
+          <item>
+           <spacer name="scoreTopSpacer">
+            <property name="orientation">
+             <enum>Qt::Vertical</enum>
+            </property>
+            <property name="sizeHint" stdset="0">
+             <size>
+              <width>20</width>
+              <height>20</height>
+             </size>
+            </property>
+           </spacer>
+          </item>
+          <item>
+           <widget class="QFrame" name="scoreFrame">
+            <layout class="QVBoxLayout" name="scoreLayout">
+             <property name="spacing">
+              <number>10</number>
+             </property>
+             <property name="leftMargin">
+              <number>24</number>
+             </property>
+             <property name="topMargin">
+              <number>18</number>
+             </property>
+             <property name="rightMargin">
+              <number>24</number>
+             </property>
+             <property name="bottomMargin">
+              <number>18</number>
+             </property>
+             <item>
+              <widget class="QLabel" name="labelScoreTitle">
+               <property name="text">
+                <string>Hand over</string>
+               </property>
+               <property name="styleSheet">
+                <string notr="true">font-size: 18pt; font-weight: bold; color: #ffe066;</string>
+               </property>
+               <property name="alignment">
+                <set>Qt::AlignCenter</set>
+               </property>
+              </widget>
+             </item>
+             <item>
+              <widget class="QLabel" name="labelScoreTable">
+               <property name="text">
+                <string/>
+               </property>
+               <property name="styleSheet">
+                <string notr="true">font-size: 11pt;</string>
+               </property>
+               <property name="alignment">
+                <set>Qt::AlignCenter</set>
+               </property>
+               <property name="textFormat">
+                <enum>Qt::RichText</enum>
+               </property>
+              </widget>
+             </item>
+             <item>
+              <layout class="QHBoxLayout" name="nextLayout">
+               <item>
+                <spacer name="nextLeftSpacer">
+                 <property name="orientation">
+                  <enum>Qt::Horizontal</enum>
+                 </property>
+                 <property name="sizeHint" stdset="0">
+                  <size>
+                   <width>20</width>
+                   <height>20</height>
+                  </size>
+                 </property>
+                </spacer>
+               </item>
+               <item>
+                <widget class="QPushButton" name="btnNextHand">
+                 <property name="text">
+                  <string>Next hand</string>
+                 </property>
+                </widget>
+               </item>
+               <item>
+                <spacer name="nextRightSpacer">
+                 <property name="orientation">
+                  <enum>Qt::Horizontal</enum>
+                 </property>
+                 <property name="sizeHint" stdset="0">
+                  <size>
+                   <width>20</width>
+                   <height>20</height>
+                  </size>
+                 </property>
+                </spacer>
+               </item>
+              </layout>
+             </item>
+             <item>
+              <widget class="QLabel" name="labelNextInfo">
+               <property name="text">
+                <string/>
+               </property>
+               <property name="styleSheet">
+                <string notr="true">color: rgba(255, 255, 255, 170);</string>
+               </property>
+               <property name="alignment">
+                <set>Qt::AlignCenter</set>
+               </property>
+              </widget>
+             </item>
+            </layout>
+           </widget>
+          </item>
+          <item>
+           <spacer name="scoreBottomSpacer">
+            <property name="orientation">
+             <enum>Qt::Vertical</enum>
+            </property>
+            <property name="sizeHint" stdset="0">
+             <size>
+              <width>20</width>
+              <height>20</height>
+             </size>
+            </property>
+           </spacer>
+          </item>
+         </layout>
+        </widget>
+       </widget>
+      </item>
+      <item row="1" column="2">
+       <widget class="hearts::HeartsOpponent" name="opponentRight" native="true"/>
+      </item>
+      <item row="2" column="0" colspan="3">
+       <widget class="hearts::HeartsHandWidget" name="handWidget" native="true">
+        <property name="sizePolicy">
+         <sizepolicy hsizetype="Expanding" vsizetype="Expanding">
+          <horstretch>0</horstretch>
+          <verstretch>1</verstretch>
+         </sizepolicy>
+        </property>
+       </widget>
+      </item>
+      <item row="3" column="0" colspan="3">
+       <layout class="QHBoxLayout" name="actionLayout">
+        <property name="spacing">
+         <number>10</number>
+        </property>
+        <item>
+         <widget class="QLabel" name="labelTurn">
+          <property name="text">
+           <string/>
+          </property>
+          <property name="styleSheet">
+           <string notr="true">font-size: 12pt; font-weight: bold;</string>
+          </property>
+         </widget>
+        </item>
+        <item>
+         <widget class="QProgressBar" name="progressTurn">
+          <property name="maximumSize">
+           <size>
+            <width>160</width>
+            <height>12</height>
+           </size>
+          </property>
+          <property name="maximum">
+           <number>1000</number>
+          </property>
+          <property name="textVisible">
+           <bool>false</bool>
+          </property>
+         </widget>
+        </item>
+        <item>
+         <spacer name="actionSpacer">
+          <property name="orientation">
+           <enum>Qt::Horizontal</enum>
+          </property>
+          <property name="sizeHint" stdset="0">
+           <size>
+            <width>20</width>
+            <height>20</height>
+           </size>
+          </property>
+         </spacer>
+        </item>
+        <item>
+         <widget class="QPushButton" name="btnAppearance">
+          <property name="text">
+           <string>Appearance…</string>
+          </property>
+          <property name="toolTip">
+           <string>Change card design and table colour</string>
+          </property>
+         </widget>
+        </item>
+        <item>
+         <widget class="QPushButton" name="btnSound">
+          <property name="text">
+           <string>Sound on</string>
+          </property>
+          <property name="toolTip">
+           <string>Sound effects on/off</string>
+          </property>
+          <property name="checkable">
+           <bool>true</bool>
+          </property>
+          <property name="checked">
+           <bool>true</bool>
+          </property>
+         </widget>
+        </item>
+       </layout>
+      </item>
+     </layout>
+    </widget>
+   </item>
+  </layout>
+ </widget>
+ <customwidgets>
+  <customwidget>
+   <class>hearts::HeartsFelt</class>
+   <extends>QWidget</extends>
+   <header>games/hearts/HeartsWidgets.h</header>
+   <container>1</container>
+  </customwidget>
+  <customwidget>
+   <class>hearts::HeartsOpponent</class>
+   <extends>QWidget</extends>
+   <header>games/hearts/HeartsWidgets.h</header>
+  </customwidget>
+  <customwidget>
+   <class>hearts::TrickWidget</class>
+   <extends>QWidget</extends>
+   <header>games/hearts/HeartsWidgets.h</header>
+  </customwidget>
+  <customwidget>
+   <class>hearts::HeartsHandWidget</class>
+   <extends>QWidget</extends>
+   <header>games/hearts/HeartsWidgets.h</header>
+  </customwidget>
+ </customwidgets>
+ <resources/>
+ <connections/>
+</ui>

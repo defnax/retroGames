@@ -1,0 +1,5 @@
+<RCC>
+    <qresource prefix="/retrogames">
+        <file>images/retrogames.svg</file>
+    </qresource>
+</RCC>

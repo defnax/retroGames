@@ -1,0 +1,10 @@
+temp/
+lib/
+debug/
+release/
+Makefile*
+*.o
+.qmake.stash
+object_script.*
+tests/onecard_test
+tests/onecard_test.exe

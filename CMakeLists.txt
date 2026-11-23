@@ -1,0 +1,194 @@
+# plugins/retroGames/CMakeLists.txt
+#
+# CMake build of the RetroGames plugin (the twin of RetroGames.pro; keep the
+# file lists of both in sync). Works from the RetroShare super-project
+# (add_subdirectory(retroGames) next to RetroChess) and standalone:
+#
+#   cmake -S plugins/retroGames -B build-retroGames
+#   cmake --build build-retroGames
+#
+# Each game lives in games/<name>/ with its own <name>.cmake next to its .pri;
+# to add a game, add one include() line in the GAMES section below.
+
+cmake_minimum_required(VERSION 3.18)
+project(RetroGamesPlugin LANGUAGES CXX)
+
+set(CMAKE_CXX_STANDARD 17)
+set(CMAKE_CXX_STANDARD_REQUIRED ON)
+
+if(NOT DEFINED QT_VERSION_MAJOR)
+    find_package(Qt6 QUIET COMPONENTS Core)
+    if(Qt6_FOUND)
+        set(QT_VERSION_MAJOR 6)
+    else()
+        find_package(Qt5 COMPONENTS Core REQUIRED)
+        set(QT_VERSION_MAJOR 5)
+    endif()
+endif()
+# Multimedia: the sound effects of the games (QSoundEffect).
+find_package(Qt${QT_VERSION_MAJOR} COMPONENTS Core Gui Widgets Multimedia REQUIRED)
+
+set(CMAKE_AUTOMOC ON)
+set(CMAKE_AUTORCC ON)
+set(CMAKE_AUTOUIC ON)
+
+################################### CORE ###########################################
+# Plugin entry, GXS tunnel client, tables, lobby. Knows nothing about any game.
+
+add_library(RetroGames MODULE
+    RetroGamesPlugin.cpp
+    core/GameAvatar.cpp
+    core/GameManager.cpp
+    core/GamePlayers.cpp
+    core/GameProtocol.cpp
+    core/GameRegistry.cpp
+    core/GameSession.cpp
+    core/GameTunnelService.cpp
+    gui/GameWindow.cpp
+    gui/IncomingInviteDialog.cpp
+    gui/PlayerItemDelegate.cpp
+    gui/RetroGamesPage.cpp
+
+    RetroGamesPlugin.h
+    core/GameAvatar.h
+    core/GameIdentity.h
+    core/GameManager.h
+    core/GamePlayers.h
+    core/GameModule.h
+    core/GameProtocol.h
+    core/GameRegistry.h
+    core/GameSession.h
+    core/GameTunnelService.h
+    gui/GameWindow.h
+    gui/IncomingInviteDialog.h
+    gui/PlayerItemDelegate.h
+    gui/RetroGamesPage.h
+
+    gui/GameWindow.ui
+    gui/IncomingInviteDialog.ui
+    gui/RetroGamesPage.ui
+
+    gui/RetroGames_images.qrc
+)
+
+################################### GAMES ##########################################
+# Games register themselves with RETROGAMES_REGISTER_GAME (static objects), which
+# works because their files are compiled straight into the plugin module.
+
+# Shared by the card games (painted deck, Appearance dialog, widgets).
+include(games/common/common.cmake)
+
+include(games/onecard/onecard.cmake)
+include(games/hearts/hearts.cmake)
+include(games/rummy/rummy.cmake)
+include(games/poker/poker.cmake)
+
+################################### BUILD ##########################################
+
+set_target_properties(RetroGames PROPERTIES
+    PREFIX "lib"
+    LIBRARY_OUTPUT_DIRECTORY "${CMAKE_BINARY_DIR}/plugins"
+    RUNTIME_OUTPUT_DIRECTORY "${CMAKE_BINARY_DIR}/plugins"
+)
+
+# Resolve the RetroShare super-project root so this file works both from the
+# super-project (add_subdirectory) and standalone (cmake run in this dir),
+# as long as the plugin lives in <root>/plugins/retroGames.
+get_filename_component(RS_SUPERPROJECT_ROOT "${CMAKE_CURRENT_SOURCE_DIR}/../.." ABSOLUTE)
+
+if(WIN32)
+    target_compile_definitions(RetroGames PRIVATE WINDOWS_SYS)
+
+    # A Windows DLL has to resolve every symbol at link time, so it links
+    # against RetroShare itself: the CMake targets in the super-project, or the
+    # import libraries of a RetroShare build tree when standalone (MinGW writes
+    # libretroshare.dll.a and libretroshare-gui.dll.a).
+    if(TARGET retroshare AND TARGET retroshare-gui)
+        target_link_libraries(RetroGames PRIVATE retroshare retroshare-gui)
+    else()
+        set(RS_BUILD_DIR "${RS_SUPERPROJECT_ROOT}/Build-cmake" CACHE PATH
+            "RetroShare build directory to link against when building standalone")
+
+        find_library(RS_LIBRETROSHARE_IMPLIB NAMES retroshare
+                     HINTS "${RS_BUILD_DIR}/libretroshare" NO_DEFAULT_PATH)
+        find_library(RS_GUI_IMPLIB NAMES retroshare-gui
+                     HINTS "${RS_BUILD_DIR}/retroshare-gui" NO_DEFAULT_PATH)
+
+        if(NOT RS_LIBRETROSHARE_IMPLIB OR NOT RS_GUI_IMPLIB)
+            message(FATAL_ERROR
+                "Standalone Windows build needs the import libraries of a built "
+                "RetroShare. Looked in ${RS_BUILD_DIR} for libretroshare.dll.a and "
+                "libretroshare-gui.dll.a. Build RetroShare first, or point "
+                "-DRS_BUILD_DIR=<its build directory> at it.")
+        endif()
+
+        message(STATUS "RetroGames: standalone Windows link against ${RS_BUILD_DIR}")
+        target_link_libraries(RetroGames PRIVATE
+            "${RS_LIBRETROSHARE_IMPLIB}" "${RS_GUI_IMPLIB}")
+    endif()
+endif()
+
+target_link_libraries(RetroGames PRIVATE
+    Qt${QT_VERSION_MAJOR}::Core
+    Qt${QT_VERSION_MAJOR}::Gui
+    Qt${QT_VERSION_MAJOR}::Widgets
+    Qt${QT_VERSION_MAJOR}::Multimedia
+)
+
+target_compile_definitions(RetroGames PRIVATE RS_NO_WARN_DEPRECATED)
+
+# Must match the host build: RS_USE_CALENDAR adds a member to RsPlugInInterfaces
+# (retroshare/rsplugin.h) before mGxsTunnels, so a plugin built without it reads
+# the wrong pointer and crashes at startup. ON by default, like libretroshare.
+option(RS_USE_CALENDAR "Build against a RetroShare with the GXS Calendar service (default in CMake builds)" ON)
+if(RS_USE_CALENDAR)
+    target_compile_definitions(RetroGames PRIVATE RS_USE_CALENDAR)
+endif()
+
+target_compile_options(RetroGames PRIVATE
+    $<$<CXX_COMPILER_ID:GNU>:-Wall;-Wextra;-Wno-deprecated-declarations>
+    $<$<AND:$<CXX_COMPILER_ID:GNU>,$<VERSION_GREATER_EQUAL:$<CXX_COMPILER_VERSION>,15>>:-Wno-template-body>
+)
+
+if(RS_DEVELOPMENT_BUILD)
+    target_compile_options(RetroGames PRIVATE $<$<CXX_COMPILER_ID:GNU>:-g;-O0>)
+endif()
+
+# The plugin root first: sources include "core/…", "gui/…" and "games/…/…",
+# and the promoted widgets in the .ui files use those paths too.
+target_include_directories(RetroGames PRIVATE
+    ${CMAKE_CURRENT_SOURCE_DIR}
+    ${RS_SUPERPROJECT_ROOT}/libretroshare/src
+    ${RS_SUPERPROJECT_ROOT}/retroshare-gui/src
+    ${RS_SUPERPROJECT_ROOT}/retroshare-gui/src/gui
+    ${RS_SUPERPROJECT_ROOT}/supportlibs/rapidjson/include
+)
+
+install(TARGETS RetroGames DESTINATION lib/retroshare/plugins)
+
+################################### TESTS ##########################################
+# Engine and bot tests, plain C++ without Qt or RetroShare:
+#   cmake -B build -DRETROGAMES_BUILD_TESTS=ON && cmake --build build && ctest --test-dir build
+
+option(RETROGAMES_BUILD_TESTS "Build the engine tests of the games (no Qt needed)" OFF)
+if(RETROGAMES_BUILD_TESTS)
+    enable_testing()
+    foreach(game onecard hearts rummy poker)
+        if(game STREQUAL "onecard")
+            set(prefix OneCard)
+        else()
+            string(SUBSTRING "${game}" 0 1 first)
+            string(TOUPPER "${first}" first)
+            string(SUBSTRING "${game}" 1 -1 rest)
+            set(prefix "${first}${rest}")
+        endif()
+        add_executable(${game}_engine_test
+            tests/${game}_engine_test.cpp
+            games/${game}/${prefix}Engine.cpp
+            games/${game}/${prefix}Bot.cpp
+        )
+        set_target_properties(${game}_engine_test PROPERTIES AUTOMOC OFF AUTOUIC OFF AUTORCC OFF)
+        target_include_directories(${game}_engine_test PRIVATE games/${game})
+        add_test(NAME ${game}_engine COMMAND ${game}_engine_test)
+    endforeach()
+endif()

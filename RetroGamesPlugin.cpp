@@ -1,0 +1,128 @@
+/*******************************************************************************
+ * RetroGamesPlugin.cpp                                                        *
+ *                                                                             *
+ * Copyright (C) 2026 RetroShare Team <retroshare.project@gmail.com>           *
+ *                                                                             *
+ * This program is free software: you can redistribute it and/or modify        *
+ * it under the terms of the GNU Affero General Public License as              *
+ * published by the Free Software Foundation, either version 3 of the          *
+ * License, or (at your option) any later version.                             *
+ *                                                                             *
+ * This program is distributed in the hope that it will be useful,             *
+ * but WITHOUT ANY WARRANTY; without even the implied warranty of              *
+ * MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the                *
+ * GNU Affero General Public License for more details.                         *
+ *                                                                             *
+ * You should have received a copy of the GNU Affero General Public License    *
+ * along with this program. If not, see <https://www.gnu.org/licenses/>.       *
+ *                                                                             *
+ *******************************************************************************/
+
+#include "RetroGamesPlugin.h"
+
+#include "core/GameManager.h"
+#include "core/GameModule.h"
+#include "core/GameRegistry.h"
+#include "core/GameTunnelService.h"
+#include "gui/RetroGamesPage.h"
+
+#include <QIcon>
+#include <QMessageBox>
+#include <QObject>
+
+#include <cstdlib>
+
+#include <retroshare/rsversion.h>
+
+extern "C" {
+	// Entry point used by RetroShare's plugin loader. Keep the C linkage.
+	void *RETROSHARE_PLUGIN_provide()
+	{
+		static RetroGamesPlugin *plugin = new RetroGamesPlugin();
+		return static_cast<void *>(plugin);
+	}
+
+	uint32_t RETROSHARE_PLUGIN_revision = abs(atoi(RS_EXTRA_VERSION));
+	uint32_t RETROSHARE_PLUGIN_api = RS_PLUGIN_API_VERSION;
+}
+
+RetroGamesPlugin::RetroGamesPlugin() = default;
+
+RetroGamesPlugin::~RetroGamesPlugin()
+{
+	delete mIcon;
+}
+
+void RetroGamesPlugin::getPluginVersion(int &major, int &minor, int &build, int &svn_rev) const
+{
+	major = RS_MAJOR_VERSION;
+	minor = RS_MINOR_VERSION;
+	build = RS_MINI_VERSION;
+	svn_rev = abs(atoi(RS_EXTRA_VERSION));
+}
+
+void RetroGamesPlugin::setInterfaces(RsPlugInInterfaces &interfaces)
+{
+	GameTunnelService::instance().connectToGxsTunnelService(interfaces.mGxsTunnels);
+}
+
+void RetroGamesPlugin::stop()
+{
+	// Leave every table while the network still runs, then make the tunnel
+	// client ignore any further callback (GxsTunnel keeps a pointer to it).
+	GameManager::shutdown();
+	GameTunnelService::instance().shutdown();
+}
+
+MainPage *RetroGamesPlugin::qt_page() const
+{
+	if (!mPage) {
+		Q_INIT_RESOURCE(RetroGames_images);
+		GameManager::instance(); // start listening for invitations
+		mPage = new RetroGamesPage();
+	}
+	return mPage;
+}
+
+QIcon *RetroGamesPlugin::qt_icon() const
+{
+	if (!mIcon) {
+		Q_INIT_RESOURCE(RetroGames_images);
+		mIcon = new QIcon(QStringLiteral(":/retrogames/images/retrogames.svg"));
+	}
+	return mIcon;
+}
+
+QDialog *RetroGamesPlugin::qt_about_page() const
+{
+	static QMessageBox *about = nullptr;
+	if (!about) {
+		about = new QMessageBox();
+		QString text = QObject::tr("<h3>RetroGames</h3>"
+		                           "<p>Play card and board games with your contacts over "
+		                           "encrypted GXS tunnels. Empty seats are filled with "
+		                           "computer players.</p><p>Games:</p><ul>");
+		for (const GameModule *m : GameRegistry::instance().modules())
+			text += QStringLiteral("<li><b>%1</b> – %2</li>").arg(m->name().toHtmlEscaped(), m->description().toHtmlEscaped());
+		text += QStringLiteral("</ul>");
+		about->setWindowTitle(QObject::tr("About RetroGames"));
+		about->setText(text);
+		about->setStandardButtons(QMessageBox::Ok);
+	}
+	return about;
+}
+
+QTranslator *RetroGamesPlugin::qt_translator(QApplication *, const QString &, const QString &) const
+{
+	return nullptr;
+}
+
+std::string RetroGamesPlugin::getShortPluginDescription() const
+{
+	return "RetroGames: multiplayer card and board games with your contacts (One Card, ...).";
+}
+
+std::string RetroGamesPlugin::getPluginName() const
+{
+	return "RetroGames";
+}

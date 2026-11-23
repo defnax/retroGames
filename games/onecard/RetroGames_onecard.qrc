@@ -1,0 +1,16 @@
+<RCC>
+    <qresource prefix="/games/onecard">
+        <file>images/onecard.svg</file>
+        <file>sounds/play.wav</file>
+        <file>sounds/action.wav</file>
+        <file>sounds/wild.wav</file>
+        <file>sounds/draw.wav</file>
+        <file>sounds/penalty.wav</file>
+        <file>sounds/turn.wav</file>
+        <file>sounds/one.wav</file>
+        <file>sounds/caught.wav</file>
+        <file>sounds/shuffle.wav</file>
+        <file>sounds/win.wav</file>
+        <file>sounds/lose.wav</file>
+    </qresource>
+</RCC>

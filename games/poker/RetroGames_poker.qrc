@@ -1,0 +1,15 @@
+<RCC>
+    <qresource prefix="/games/poker">
+        <file>images/poker.svg</file>
+        <file>sounds/deal.wav</file>
+        <file>sounds/check.wav</file>
+        <file>sounds/chips.wav</file>
+        <file>sounds/raise.wav</file>
+        <file>sounds/fold.wav</file>
+        <file>sounds/allin.wav</file>
+        <file>sounds/card.wav</file>
+        <file>sounds/turn.wav</file>
+        <file>sounds/win.wav</file>
+        <file>sounds/lose.wav</file>
+    </qresource>
+</RCC>
