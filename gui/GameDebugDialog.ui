@@ -1,0 +1,382 @@
+<?xml version="1.0" ?>
+<ui version="4.0">
+ <class>GameDebugDialog</class>
+ <widget class="QDialog" name="GameDebugDialog">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>1060</width>
+    <height>620</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>RetroGames – Debug</string>
+  </property>
+  <layout class="QVBoxLayout" name="mainLayout">
+   <property name="spacing">
+    <number>8</number>
+   </property>
+   <property name="leftMargin">
+    <number>10</number>
+   </property>
+   <property name="topMargin">
+    <number>10</number>
+   </property>
+   <property name="rightMargin">
+    <number>10</number>
+   </property>
+   <property name="bottomMargin">
+    <number>10</number>
+   </property>
+   <item>
+    <widget class="QTabWidget" name="tabs">
+     <widget class="QWidget" name="tabTraffic">
+      <attribute name="title">
+       <string>Traffic</string>
+      </attribute>
+      <layout class="QVBoxLayout" name="trafficLayout">
+       <property name="spacing">
+        <number>6</number>
+       </property>
+       <property name="leftMargin">
+        <number>6</number>
+       </property>
+       <property name="topMargin">
+        <number>6</number>
+       </property>
+       <property name="rightMargin">
+        <number>6</number>
+       </property>
+       <property name="bottomMargin">
+        <number>6</number>
+       </property>
+       <item>
+        <layout class="QHBoxLayout" name="trafficBar">
+         <property name="spacing">
+          <number>6</number>
+         </property>
+         <item>
+          <widget class="QLineEdit" name="lineFilter">
+           <property name="placeholderText">
+            <string>Filter: name, table, message, note…</string>
+           </property>
+           <property name="clearButtonEnabled">
+            <bool>true</bool>
+           </property>
+          </widget>
+         </item>
+         <item>
+          <widget class="QCheckBox" name="checkProblems">
+           <property name="text">
+            <string>Only problems</string>
+           </property>
+          </widget>
+         </item>
+         <item>
+          <widget class="QCheckBox" name="checkPause">
+           <property name="text">
+            <string>Pause</string>
+           </property>
+          </widget>
+         </item>
+         <item>
+          <spacer name="trafficSpacer">
+           <property name="orientation">
+            <enum>Qt::Horizontal</enum>
+           </property>
+           <property name="sizeHint" stdset="0">
+            <size>
+             <width>10</width>
+             <height>10</height>
+            </size>
+           </property>
+          </spacer>
+         </item>
+         <item>
+          <widget class="QPushButton" name="btnCopy">
+           <property name="text">
+            <string>Copy all</string>
+           </property>
+           <property name="toolTip">
+            <string>Copy the shown lines, e.g. to send them to a developer</string>
+           </property>
+          </widget>
+         </item>
+         <item>
+          <widget class="QPushButton" name="btnClear">
+           <property name="text">
+            <string>Clear</string>
+           </property>
+          </widget>
+         </item>
+        </layout>
+       </item>
+       <item>
+        <widget class="QTreeWidget" name="treeTraffic">
+         <property name="alternatingRowColors">
+          <bool>true</bool>
+         </property>
+         <property name="rootIsDecorated">
+          <bool>false</bool>
+         </property>
+         <property name="uniformRowHeights">
+          <bool>true</bool>
+         </property>
+         <column>
+          <property name="text">
+           <string>Time</string>
+          </property>
+         </column>
+         <column>
+          <property name="text">
+           <string>What</string>
+          </property>
+         </column>
+         <column>
+          <property name="text">
+           <string>Peer</string>
+          </property>
+         </column>
+         <column>
+          <property name="text">
+           <string>Tunnel</string>
+          </property>
+         </column>
+         <column>
+          <property name="text">
+           <string>Table</string>
+          </property>
+         </column>
+         <column>
+          <property name="text">
+           <string>Message</string>
+          </property>
+         </column>
+         <column>
+          <property name="text">
+           <string>Bytes</string>
+          </property>
+         </column>
+         <column>
+          <property name="text">
+           <string>Note</string>
+          </property>
+         </column>
+        </widget>
+       </item>
+      </layout>
+     </widget>
+     <widget class="QWidget" name="tabTunnels">
+      <attribute name="title">
+       <string>Tunnels</string>
+      </attribute>
+      <layout class="QVBoxLayout" name="tunnelsLayout">
+       <property name="spacing">
+        <number>6</number>
+       </property>
+       <property name="leftMargin">
+        <number>6</number>
+       </property>
+       <property name="topMargin">
+        <number>6</number>
+       </property>
+       <property name="rightMargin">
+        <number>6</number>
+       </property>
+       <property name="bottomMargin">
+        <number>6</number>
+       </property>
+       <item>
+        <widget class="QLabel" name="labelTunnelsHelp">
+         <property name="text">
+          <string>All GXS tunnels of this RetroShare (every plugin shares them). "RetroGames" counts the tables and invitations of RetroGames using a tunnel. "Pending" packets were sent but not acknowledged by the other side yet.</string>
+         </property>
+         <property name="wordWrap">
+          <bool>true</bool>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <widget class="QTreeWidget" name="treeTunnels">
+         <property name="alternatingRowColors">
+          <bool>true</bool>
+         </property>
+         <property name="rootIsDecorated">
+          <bool>false</bool>
+         </property>
+         <property name="uniformRowHeights">
+          <bool>true</bool>
+         </property>
+         <column>
+          <property name="text">
+           <string>Tunnel</string>
+          </property>
+         </column>
+         <column>
+          <property name="text">
+           <string>Peer</string>
+          </property>
+         </column>
+         <column>
+          <property name="text">
+           <string>Own identity</string>
+          </property>
+         </column>
+         <column>
+          <property name="text">
+           <string>Side</string>
+          </property>
+         </column>
+         <column>
+          <property name="text">
+           <string>Status</string>
+          </property>
+         </column>
+         <column>
+          <property name="text">
+           <string>RetroGames</string>
+          </property>
+         </column>
+         <column>
+          <property name="text">
+           <string>Pending</string>
+          </property>
+         </column>
+         <column>
+          <property name="text">
+           <string>Packets out</string>
+          </property>
+         </column>
+         <column>
+          <property name="text">
+           <string>Packets in</string>
+          </property>
+         </column>
+         <column>
+          <property name="text">
+           <string>Bytes out</string>
+          </property>
+         </column>
+         <column>
+          <property name="text">
+           <string>Bytes in</string>
+          </property>
+         </column>
+        </widget>
+       </item>
+      </layout>
+     </widget>
+     <widget class="QWidget" name="tabTables">
+      <attribute name="title">
+       <string>Tables</string>
+      </attribute>
+      <layout class="QVBoxLayout" name="tablesLayout">
+       <property name="spacing">
+        <number>6</number>
+       </property>
+       <property name="leftMargin">
+        <number>6</number>
+       </property>
+       <property name="topMargin">
+        <number>6</number>
+       </property>
+       <property name="rightMargin">
+        <number>6</number>
+       </property>
+       <property name="bottomMargin">
+        <number>6</number>
+       </property>
+       <item>
+        <widget class="QTreeWidget" name="treeTables">
+         <property name="alternatingRowColors">
+          <bool>true</bool>
+         </property>
+         <property name="rootIsDecorated">
+          <bool>true</bool>
+         </property>
+         <property name="uniformRowHeights">
+          <bool>true</bool>
+         </property>
+         <column>
+          <property name="text">
+           <string>Table / seat</string>
+          </property>
+         </column>
+         <column>
+          <property name="text">
+           <string>Player</string>
+          </property>
+         </column>
+         <column>
+          <property name="text">
+           <string>State</string>
+          </property>
+         </column>
+         <column>
+          <property name="text">
+           <string>Tunnel</string>
+          </property>
+         </column>
+         <column>
+          <property name="text">
+           <string>Tunnel status</string>
+          </property>
+         </column>
+         <column>
+          <property name="text">
+           <string>Connected</string>
+          </property>
+         </column>
+        </widget>
+       </item>
+      </layout>
+     </widget>
+    </widget>
+   </item>
+   <item>
+    <layout class="QHBoxLayout" name="bottomLayout">
+     <property name="spacing">
+      <number>6</number>
+     </property>
+     <item>
+      <widget class="QLabel" name="labelSummary">
+       <property name="text">
+        <string/>
+       </property>
+      </widget>
+     </item>
+     <item>
+      <spacer name="bottomSpacer">
+       <property name="orientation">
+        <enum>Qt::Horizontal</enum>
+       </property>
+       <property name="sizeHint" stdset="0">
+        <size>
+         <width>10</width>
+         <height>10</height>
+        </size>
+       </property>
+      </spacer>
+     </item>
+     <item>
+      <widget class="QPushButton" name="btnClose">
+       <property name="text">
+        <string>Close</string>
+       </property>
+      </widget>
+     </item>
+    </layout>
+   </item>
+  </layout>
+ </widget>
+ <resources/>
+ <connections>
+  <connection>
+   <sender>btnClose</sender>
+   <signal>clicked()</signal>
+   <receiver>GameDebugDialog</receiver>
+   <slot>close()</slot>
+  </connection>
+ </connections>
+</ui>

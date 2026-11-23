@@ -98,6 +98,11 @@ public:
 	QString statusText() const;
 	QString title() const;
 	const QVector<SeatRecord> &seatRecords() const { return mSeats; }
+	// Debug window
+	RsGxsId ownId() const { return mOwnId; }
+	RsGxsId hostId() const { return mHost ? mOwnId : mHostId; }
+	RsGxsTunnelId hostTunnel() const { return mHostTunnel; }
+	bool confirmedByHost() const { return mHost || hostConfirmedUs(); }
 	bool canStart() const;
 	void startGame();
 	void showWindow();
@@ -107,6 +112,8 @@ public:
 	void handleTunnelStatus(const RsGxsTunnelId &tunnel, uint32_t status);
 	bool usesTunnel(const RsGxsTunnelId &tunnel) const;
 	// Guest: the host invited us again (our acceptance may have been lost).
+	// Answers on the tunnel the invitation came on.
+	void inviteRepeated(const RsGxsTunnelId &tunnel, const RsGxsId &peer);
 	void resendAccept();
 
 signals:
@@ -134,6 +141,13 @@ private:
 	void recordPlayers();
 	void updateWindow();
 	int seatOf(const RsGxsId &peer) const;
+	// Guest: talk to the host over this tunnel from now on.
+	void useHostTunnel(const RsGxsTunnelId &tunnel);
+	// Guest: until the host confirms us, repeat the acceptance and reopen a
+	// lost tunnel. Host: reopen the tunnel of an invited seat when it is gone.
+	void retryAccept();
+	void ensureTunnel(SeatRecord &seat, const RsGxsId &peer);
+	bool hostConfirmedUs() const;
 	QString seatStateText(const SeatRecord &seat) const;
 
 	const GameModule *mModule;
@@ -145,6 +159,7 @@ private:
 	RsGxsId mHostId;            // guest only
 	RsGxsTunnelId mHostTunnel;  // guest only
 	int mHostDownEpoch = 0;     // guest only
+	int mRetryTick = 0;         // guest only, see retryAccept()
 	QVector<SeatRecord> mSeats;
 	QString mEndReason;
 	QTimer mInviteTimer;

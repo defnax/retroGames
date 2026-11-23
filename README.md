@@ -5,17 +5,26 @@ its own folder and talks to the core through one small interface. The core
 handles identities, tunnels, invitations, seats and the lobby. It doesn't know
 which games exist.
 
-Games: **One Card**, **Hearts**, **Rummy** and **Texas Hold'em Poker**.
+## Games
 
-The first game is **One Card**, a card game for 2 to 4 players in the style of
-the Felgo "One Card" demo. It is written in plain Qt Widgets (no QML), and the
-cards are drawn with QPainter.
+| Game | Players | Rules |
+|------|---------|-------|
+| One Card (UNO-style) | 2–4 | [games/onecard/README.md](games/onecard/README.md) |
+| Hearts | 4 | [games/hearts/README.md](games/hearts/README.md) |
+| Rummy | 2–4 | [games/rummy/README.md](games/rummy/README.md) |
+| Texas Hold'em Poker | 2–10 | [games/poker/README.md](games/poker/README.md) |
+| Tile Rummy | 2–4 | [games/tilerummy/README.md](games/tilerummy/README.md) |
+
+All games are written in plain Qt Widgets (no QML); cards and tiles are drawn
+with QPainter, every dialog and page is a Designer `.ui` file, and sounds and
+images are self-made (AGPL like the code). Bots fill empty seats.
 
 ## Layout
 
 ```
 retroGames/
-├── RetroGames.pro            plugin project; includes one .pri per game
+├── RetroGames.pro            qmake project; includes one .pri per game
+├── CMakeLists.txt            CMake project; includes one .cmake per game
 ├── RetroGamesPlugin.*        RsPlugin entry point
 ├── core/                     no game code in here
 │   ├── GameModule.h          the interface a game implements (read this first)
@@ -31,8 +40,10 @@ retroGames/
 │   ├── hearts/               Hearts (same file pattern as below)
 │   ├── rummy/                Rummy
 │   ├── poker/                Texas Hold'em: engine, Monte Carlo bot, PokerTH-style table
+│   ├── tilerummy/            Tile Rummy: numbered tiles, drag-and-drop table and rack
 │   └── onecard/              everything about One Card
-│       ├── onecard.pri
+│       ├── README.md         the rules of the game (every game has one)
+│       ├── onecard.pri / onecard.cmake
 │       ├── OneCardEngine.*   rules (plain C++, unit tested)
 │       ├── OneCardBot.*      computer player (plain C++)
 │       ├── OneCardProtocol.* per-seat state view + actions (JSON)
@@ -41,7 +52,7 @@ retroGames/
 │       ├── OneCardWidgets.*  painted cards, hand fan, piles, opponent plates
 │       ├── OneCardColorDialog.* wild colour chooser (.ui)
 │       └── OneCardModule.cpp registration – the only link to the core
-└── tests/onecard_engine_test.cpp
+└── tests/                   one engine + bot test per game (no Qt)
 ```
 
 ## How a table works
@@ -71,86 +82,6 @@ All players need the plugin installed. Tunnels are opened with
 their last packets have been acknowledged, the same way Connect Four does it in
 RetroChess.
 
-## One Card rules
-
-* 108 cards: in each colour one 0, two each of 1–9, Skip, Reverse and Draw Two.
-  Plus 4 Wild and 4 Wild Draw Four.
-* 7 cards each. The first card turned up is always a number.
-* Play a card that matches the colour or the number/symbol, or play a Wild.
-  You may only play Wild Draw Four if you hold no card of the current colour.
-* If you can't (or don't want to) play, draw one card. If that card fits, you
-  may play it right away or keep it.
-* Skip, Reverse (works like Skip with 2 players), Draw Two and Draw Four. There
-  is no stacking.
-* Press **ONE!** before or right after you play your second-to-last card. Until
-  the next player acts, anyone can click your plate to catch you, and you then
-  draw 2. Bots catch forgetful players too.
-* Whoever empties their hand first scores the cards left in the other hands:
-  number = face value, action = 20, wild = 50. First to 500 wins. The next
-  round starts by itself after 20 s, or when the host clicks **Next round**.
-* You have 30 s per turn. After that the host draws (and keeps) a card for you.
-* Sound effects (play, action, wild, draw, penalty, your turn, ONE!, caught,
-  shuffle, win/lose) are short WAVs in `games/onecard/sounds/`, played with
-  `QSoundEffect` (`QT += multimedia`). The **Sound** button on the table turns
-  them off; the choice is remembered.
-
-## Hearts rules
-
-* Exactly 4 players (bots fill empty seats). 13 cards each.
-* Before each hand pass 3 cards: left, right, across, then no passing.
-* The 2 of clubs leads the first trick. Follow suit if you can. No hearts
-  or queen of spades on the first trick unless you hold nothing else.
-* Hearts cannot be led until a heart has been played (or you hold only hearts).
-* Each heart is 1 point, the queen of spades 13. Taking all 26 "shoots the
-  moon": everyone else gets 26. At 100 points the game ends; lowest score wins.
-* 60 s to choose the pass and 30 s per card, then the host plays for you.
-* **Appearance…** on the table: 5 card backs, 3 card face styles (classic,
-  large index, four colours) and 4 table colours; remembered per profile.
-  All cards are drawn in code (`games/common/PlayingCards.cpp`), no image
-  files. The choice is shared by all card games.
-
-## Rummy rules
-
-* 2, 3 or 4 players (bots fill empty seats). 10 cards each with 2 players,
-  7 with 3 or 4.
-* Your turn: draw from the deck or the discard pile, put down melds and lay
-  off cards on any meld on the table, then discard one card. The card you
-  took from the discard pile cannot be discarded in the same turn.
-* Melds: sets of 3–4 cards of the same rank, or runs of 3+ cards of one suit
-  (ace low A-2-3 or high Q-K-A, no wrap-around).
-* Empty your hand to win the round and score the cards left in the other
-  hands (ace 1, 2–10 face value, J/Q/K 10). Going out in one turn without
-  having melded before is a "Rummy!" and scores double. First to 100 wins.
-* The deck is reshuffled from the discard pile at most twice per round;
-  after that the round ends without a winner.
-* On the table: click the deck or the pile to draw, click cards to select
-  them, **Meld** puts a valid selection down, with one card selected the
-  melds it fits on glow (click to lay off), **Discard** / double-click / a
-  click on the pile ends the turn. 45 s per turn.
-
-## Poker rules (Texas Hold'em)
-
-* No-limit Texas Hold'em tournament for 2 to 10 players (bots fill empty
-  seats). Everybody starts with 5,000 chips; blinds start at 10/20 and go up
-  every 10 hands. Players without chips are out; the last one left wins.
-* Two hole cards each, betting before the flop, after the flop (3 cards),
-  the turn and the river. Fold, check, call, bet/raise (at least the last
-  raise) or go all-in. Heads-up the dealer posts the small blind.
-* Short all-ins create side pots. At the showdown the best five of the seven
-  cards wins; split pots share the chips.
-* The table follows PokerTH: seat boxes around a full table cloth (you at
-  the bottom) with avatar, cards, name, chips and the last action, SB/BB/D
-  pucks, a top bar with total, bets, street and hand, the board and the pot
-  in the middle, and the action bar with Fold / Check-Call / Raise / All-In,
-  quick bets (Min, ½ Pot, Pot), a raise slider and a *Check/Fold* pre-action.
-* The cloth is the green of PokerTH's default table, drawn in code. **Table…**
-  switches to the classic oval table with a wooden rail and shows bets inside
-  or next to the player boxes; **Cards…** changes cards and cloth. 30 s per decision,
-  after that the table checks or folds for you. The next hand is dealt
-  automatically after the showdown.
-* Bots estimate their chance to win with a Monte Carlo simulation and
-  compare it with the pot odds (with a bit of randomness, and the odd bluff).
-
 ## Shared card code (games/common)
 
 `PlayingCards` paints the 52-card deck, card backs and table cloths, keeps
@@ -171,7 +102,9 @@ include it; each game still has its own folder and rules.
 3. Register it in one .cpp: `RETROGAMES_REGISTER_GAME(MyModule)`.
 4. Write a `games/<name>/<name>.pri` and add one line to `RetroGames.pro`:
    `include(games/<name>/<name>.pri)`.
-5. For CMake, write the twin `games/<name>/<name>.cmake` (same files, in a
+5. Describe the rules in `games/<name>/README.md` and add the game to the
+   table at the top of this file.
+6. For CMake, write the twin `games/<name>/<name>.cmake` (same files, in a
    `target_sources(RetroGames PRIVATE …)`) and add one line to
    `CMakeLists.txt`: `include(games/<name>/<name>.cmake)`.
 
@@ -203,10 +136,6 @@ On Windows a standalone build links against a built RetroShare; it looks in
 RetroChess. Engine tests without Qt: add `-DRETROGAMES_BUILD_TESTS=ON`, then
 run `ctest --test-dir build-retroGames`.
 
-Engine test (no Qt needed):
-
-```
-cd tests
-g++ -std=c++17 -I../games/onecard onecard_engine_test.cpp ../games/onecard/OneCardEngine.cpp ../games/onecard/OneCardBot.cpp -o onecard_test && ./onecard_test
-g++ -std=c++17 -O2 -I../games/poker poker_engine_test.cpp ../games/poker/PokerEngine.cpp ../games/poker/PokerBot.cpp -o poker_test && ./poker_test
-```
+Engine tests (no Qt needed): each game's README has its g++ command, or
+with CMake `-DRETROGAMES_BUILD_TESTS=ON` and `ctest` (see above) runs them
+all.

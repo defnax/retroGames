@@ -19,6 +19,7 @@
  *******************************************************************************/
 
 #include "core/GameManager.h"
+#include "core/GameDebug.h"
 #include "core/GameIdentity.h"
 #include "core/GameProtocol.h"
 #include "core/GameRegistry.h"
@@ -165,7 +166,10 @@ void GameManager::tunnelPacket(const RsGxsTunnelId &tunnel, const RsGxsId &peer,
 
 	if (GameSession *s = mSessions.value(sid)) {
 		if (type == QLatin1String(GameProtocol::Type::Invite)) {
-			if (!s->isHost()) s->resendAccept(); // our acceptance got lost
+			if (!s->isHost()) {
+				GameDebug::instance().note(sid, tr("the host invited us again – answering on this tunnel"), peer, tunnel);
+				s->inviteRepeated(tunnel, peer); // our acceptance got lost
+			}
 			return;
 		}
 		s->handlePacket(tunnel, peer, packet);
@@ -174,7 +178,10 @@ void GameManager::tunnelPacket(const RsGxsTunnelId &tunnel, const RsGxsId &peer,
 
 	auto inv = mInvitations.find(sid);
 	if (inv != mInvitations.end()) {
-		if (peer != inv->hostId) return;
+		if (peer != inv->hostId) {
+			GameDebug::instance().note(sid, tr("ignored: invitation is from another identity"), peer, tunnel, true);
+			return;
+		}
 		if (type == QLatin1String(GameProtocol::Type::Leave)) removeInvitation(sid, true);
 		else if (type == QLatin1String(GameProtocol::Type::Invite)) {
 			// Repeated invite: our receipt may have been lost. Keep the newest
@@ -189,6 +196,7 @@ void GameManager::tunnelPacket(const RsGxsTunnelId &tunnel, const RsGxsId &peer,
 		handleInvite(tunnel, peer, own, packet);
 		return;
 	}
+	GameDebug::instance().note(sid, tr("no table or invitation with this id here (%1)").arg(type), peer, tunnel, true);
 	// A packet for a table we do not know (any more): tell the sender, once
 	// per packet type that expects an answer.
 	if (type == QLatin1String(GameProtocol::Type::Lobby) || type == QLatin1String(GameProtocol::Type::Start)
@@ -225,6 +233,7 @@ void GameManager::handleInvite(const RsGxsTunnelId &tunnel, const RsGxsId &peer,
 	else if (mInvitations.size() >= kMaxPendingInvitations) why = QStringLiteral("busy");
 
 	if (!why.isEmpty()) {
+		GameDebug::instance().note(inv.sessionId, tr("invitation declined automatically: %1").arg(why), peer, tunnel, true);
 		QJsonObject reply;
 		reply.insert(QStringLiteral("sid"), inv.sessionId);
 		reply.insert(QStringLiteral("t"), QLatin1String(GameProtocol::Type::Decline));
@@ -233,6 +242,7 @@ void GameManager::handleInvite(const RsGxsTunnelId &tunnel, const RsGxsId &peer,
 		return;
 	}
 
+	GameDebug::instance().note(inv.sessionId, tr("invitation to %1 received").arg(module->name()), peer, tunnel);
 	GameTunnelService::instance().retain(tunnel);
 	mInvitations.insert(inv.sessionId, inv);
 	sendSeen(tunnel, inv.sessionId);

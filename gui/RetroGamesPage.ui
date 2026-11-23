@@ -89,6 +89,16 @@
         </property>
        </widget>
       </item>
+      <item>
+       <widget class="QPushButton" name="btnDebug">
+        <property name="toolTip">
+         <string>Packets, tunnels and tables of RetroGames – to find out why a connection does not work</string>
+        </property>
+        <property name="text">
+         <string>Debug…</string>
+        </property>
+       </widget>
+      </item>
      </layout>
     </widget>
    </item>
@@ -113,6 +123,13 @@
       <layout class="QVBoxLayout" name="gamesLayout">
        <item>
         <widget class="QListWidget" name="listGames">
+         <property name="font">
+          <font>
+           <pointsize>11</pointsize>
+           <weight>75</weight>
+           <bold>true</bold>
+          </font>
+         </property>
          <property name="iconSize">
           <size>
            <width>48</width>

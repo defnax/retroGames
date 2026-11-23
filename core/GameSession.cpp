@@ -19,6 +19,7 @@
  *******************************************************************************/
 
 #include "core/GameSession.h"
+#include "core/GameDebug.h"
 #include "core/GameAvatar.h"
 #include "core/GameIdentity.h"
 #include "core/GamePlayers.h"
@@ -32,6 +33,7 @@
 
 namespace {
 constexpr int kInviteResendMs = 10000;   // invitations are repeated until answered
+constexpr int kAcceptResendMs = 5000;    // guest: acceptance repeated until confirmed
 constexpr int kInviteTimeoutSecs = 300;  // then the seat counts as "no answer"
 // Game running: how long a bot keeps an invited player's seat for them. The
 // first tunnel to someone can take minutes to be dug.
@@ -155,6 +157,8 @@ GameSession *GameSession::join(const GameModule *module, const GameInvitation &i
 	s->mLocalSeat = invitation.seat;
 	s->applySeatsJson(invitation.seats);
 	s->resendAccept();
+	s->mInviteTimer.setInterval(kAcceptResendMs);   // guest: repeats the acceptance
+	s->mInviteTimer.start();
 	s->createWindow();
 	return s;
 }
@@ -248,7 +252,8 @@ void GameSession::sendInvite(int index)
 
 void GameSession::resendInvites()
 {
-	if (!mHost || mPhase == Ended) { mInviteTimer.stop(); return; }
+	if (mPhase == Ended) { mInviteTimer.stop(); return; }
+	if (!mHost) { retryAccept(); return; }
 	const QDateTime now = QDateTime::currentDateTime();
 	bool changedSeats = false;
 	bool pending = false;
@@ -257,7 +262,7 @@ void GameSession::resendInvites()
 		if (!r.reservedFor.isNull()) {
 			// Game running, a bot keeps the seat warm for the invited player.
 			if (r.invitedAt.secsTo(now) > kReserveSecs) dropReservation(i, true);
-			else { sendInvite(i); pending = true; }
+			else { ensureTunnel(r, r.reservedFor); sendInvite(i); pending = true; }
 			continue;
 		}
 		if (r.state != SeatInvited) continue;
@@ -272,6 +277,7 @@ void GameSession::resendInvites()
 			r.seat.connected = false;
 			changedSeats = true;
 		} else {
+			ensureTunnel(r, r.gxs);
 			sendInvite(i);
 		}
 	}
@@ -283,6 +289,58 @@ void GameSession::resendAccept()
 {
 	if (mHost || mPhase != Waiting) return;
 	net().send(mHostTunnel, packet(GameProtocol::Type::Accept));
+}
+
+void GameSession::inviteRepeated(const RsGxsTunnelId &tunnel, const RsGxsId &peer)
+{
+	if (mHost || peer != mHostId) return;
+	useHostTunnel(tunnel);
+	resendAccept();
+}
+
+void GameSession::useHostTunnel(const RsGxsTunnelId &tunnel)
+{
+	if (mHost || tunnel.isNull() || tunnel == mHostTunnel) return;
+	GameDebug::instance().note(mId, tr("talking to the host over another tunnel from now on"), mHostId, tunnel);
+	net().retain(tunnel);
+	if (!mHostTunnel.isNull()) net().release(mHostTunnel);
+	mHostTunnel = tunnel;
+}
+
+bool GameSession::hostConfirmedUs() const
+{
+	return mLocalSeat >= 0 && mLocalSeat < mSeats.size() && mSeats[mLocalSeat].state == SeatJoined;
+}
+
+void GameSession::retryAccept()
+{
+	if (mHost || mPhase != Waiting) { mInviteTimer.stop(); return; }
+	// Confirmed: a slow check (every 3rd tick) in case the start got lost.
+	if (hostConfirmedUs() && ++mRetryTick % 3 != 0) return;
+	// Our tunnel to the host may be gone (closed by another plugin using the
+	// same identities, for instance): open one ourselves.
+	RsGxsTunnelService::GxsTunnelInfo info;
+	if (mHostTunnel.isNull() || !net().tunnelInfo(mHostTunnel, info)) {
+		GameDebug::instance().note(mId, tr("our tunnel to the host is gone – opening a new one"), mHostId, mHostTunnel, true);
+		RsGxsTunnelId tunnel;
+		if (net().openTunnel(mHostId, mOwnId, tunnel)) useHostTunnel(tunnel);
+	}
+	if (!hostConfirmedUs())
+		GameDebug::instance().note(mId, tr("the host has not confirmed us yet – sending accept again"), mHostId, mHostTunnel);
+	resendAccept();
+}
+
+void GameSession::ensureTunnel(SeatRecord &r, const RsGxsId &peer)
+{
+	if (peer.isNull()) return;
+	RsGxsTunnelService::GxsTunnelInfo info;
+	if (!r.tunnel.isNull() && net().tunnelInfo(r.tunnel, info)) return;
+	GameDebug::instance().note(mId, tr("tunnel to %1 is gone – opening a new one").arg(r.seat.name), peer, r.tunnel, true);
+	RsGxsTunnelId tunnel;
+	if (!net().openTunnel(peer, mOwnId, tunnel)) return;
+	net().retain(tunnel);
+	if (!r.tunnel.isNull()) net().release(r.tunnel);
+	r.tunnel = tunnel;
 }
 
 int GameSession::seatOf(const RsGxsId &peer) const
@@ -313,7 +371,10 @@ void GameSession::handlePacket(const RsGxsTunnelId &tunnel, const RsGxsId &peer,
 			if (reserved >= 0) {
 				if (type == QLatin1String(GameProtocol::Type::Seen)) {
 					if (!mSeats[reserved].seen) { mSeats[reserved].seen = true; updateWindow(); }
-				} else if (type == QLatin1String(GameProtocol::Type::Accept)) lateJoin(reserved, tunnel);
+				} else if (type == QLatin1String(GameProtocol::Type::Accept)) {
+					GameDebug::instance().note(mId, tr("late join: takes over the bot"), peer, tunnel);
+					lateJoin(reserved, tunnel);
+				}
 				else if (type == QLatin1String(GameProtocol::Type::Decline)
 				         || type == QLatin1String(GameProtocol::Type::Leave)) dropReservation(reserved, false);
 				return;
@@ -321,6 +382,7 @@ void GameSession::handlePacket(const RsGxsTunnelId &tunnel, const RsGxsId &peer,
 		}
 		const int idx = seatOf(peer);
 		if (idx < 0) {
+			GameDebug::instance().note(mId, tr("%1 from an identity not expected at this table").arg(type), peer, tunnel, true);
 			// Someone we no longer expect at this table.
 			if (type == QLatin1String(GameProtocol::Type::Accept) || type == QLatin1String(GameProtocol::Type::Game)) {
 				QJsonObject reply = packet(GameProtocol::Type::Leave);
@@ -345,10 +407,24 @@ void GameSession::handlePacket(const RsGxsTunnelId &tunnel, const RsGxsId &peer,
 			if (!r.seen) { r.seen = true; r.tunnelUp = true; updateWindow(); }
 		} else if (type == QLatin1String(GameProtocol::Type::Accept)) {
 			if (mPhase == Waiting && r.state == SeatInvited) {
+				GameDebug::instance().note(mId, tr("%1 joined the table").arg(r.seat.name), peer, tunnel);
 				r.state = SeatJoined;
 				broadcastSeats(GameProtocol::Type::Lobby);
 				updateWindow();
 				emit changed();
+			} else if (mPhase == Waiting && r.state == SeatJoined) {
+				// Our confirmation got lost: tell this player again.
+				GameDebug::instance().note(mId, tr("accept again – confirming once more"), peer, tunnel);
+				QJsonObject lobby = packet(GameProtocol::Type::Lobby);
+				lobby.insert(QStringLiteral("seats"), seatsJson());
+				sendTo(r, lobby);
+			} else if (mPhase == Playing && r.state == SeatJoined) {
+				// Joined, but the start never arrived.
+				GameDebug::instance().note(mId, tr("accept during the game – sending the start again"), peer, tunnel);
+				QJsonObject start = packet(GameProtocol::Type::Start);
+				start.insert(QStringLiteral("seats"), seatsJson());
+				start.insert(QStringLiteral("seat"), idx);
+				sendTo(r, start);
 			}
 		} else if (type == QLatin1String(GameProtocol::Type::Decline)) {
 			if (r.state == SeatInvited) {
@@ -369,8 +445,12 @@ void GameSession::handlePacket(const RsGxsTunnelId &tunnel, const RsGxsId &peer,
 		return;
 	}
 
-	// Guest: only the host talks to us.
-	if (peer != mHostId) return;
+	// Guest: only the host talks to us, on whichever tunnel works.
+	if (peer != mHostId) {
+		GameDebug::instance().note(mId, tr("%1 not from the host – ignored").arg(type), peer, tunnel, true);
+		return;
+	}
+	useHostTunnel(tunnel);
 	if (!mSeats.isEmpty() && !mSeats[0].seat.connected) { mSeats[0].seat.connected = true; updateWindow(); }
 
 	if (type == QLatin1String(GameProtocol::Type::Lobby)) {
@@ -380,6 +460,7 @@ void GameSession::handlePacket(const RsGxsTunnelId &tunnel, const RsGxsId &peer,
 		emit changed();
 	} else if (type == QLatin1String(GameProtocol::Type::Start)) {
 		if (mPhase != Waiting) return;
+		GameDebug::instance().note(mId, tr("the game started"), peer, tunnel);
 		const int seat = p.value(QStringLiteral("seat")).toInt(-1);
 		const QJsonArray seats = p.value(QStringLiteral("seats")).toArray();
 		if (seat <= 0 || seat >= seats.size()) return;
@@ -572,6 +653,10 @@ bool GameSession::canStart() const
 void GameSession::startGame()
 {
 	if (!canStart()) return;
+	GameDebug::instance().note(mId, tr("start pressed"));
+	for (const SeatRecord &r : mSeats)
+		if (r.state == SeatInvited)
+			GameDebug::instance().note(mId, tr("%1 has not joined (yet) – a bot keeps the seat").arg(r.seat.name), r.gxs, r.tunnel, true);
 	mInviteTimer.stop();
 
 	QVector<SeatRecord> seats;
@@ -683,6 +768,7 @@ void GameSession::leaveTable()
 void GameSession::endSession(const QString &reason)
 {
 	if (mPhase == Ended) return;
+	GameDebug::instance().note(mId, tr("table ended: %1").arg(reason));
 	mPhase = Ended;
 	mEndReason = reason;
 	mInviteTimer.stop();
@@ -709,7 +795,9 @@ QString GameSession::statusText() const
 {
 	switch (mPhase) {
 	case Waiting: {
-		if (!mHost) return tr("You're in! Waiting for the host to start the game");
+		if (!mHost)
+			return hostConfirmedUs() ? tr("You're in! Waiting for the host to start the game")
+			                         : tr("Telling %1 that you join…").arg(mSeats.isEmpty() ? QString() : mSeats[0].seat.name);
 		int invited = 0, joined = 0;
 		for (const SeatRecord &r : mSeats) {
 			if (r.state == SeatInvited) ++invited;
@@ -784,7 +872,8 @@ void GameSession::updateWindow()
 		row.avatar = GameAvatar::forId(r.seat.kind == GameSeat::Bot ? QString() : r.seat.gxsId, 80);
 		row.you = i == mLocalSeat;
 		row.name = row.you ? tr("%1 (you)").arg(r.seat.name) : r.seat.name;
-		row.state = (!mHost && row.you && mPhase == Waiting) ? tr("Joined") : seatStateText(r);
+		const bool waitingGuest = !mHost && row.you && mPhase == Waiting;
+		row.state = waitingGuest ? (hostConfirmedUs() ? tr("Joined") : tr("Confirming…")) : seatStateText(r);
 		if (!r.seat.connected && (r.state == SeatJoined || r.state == SeatHost)) row.tone = GameSeatRow::Problem;
 		else switch (r.state) {
 		case SeatHost:     row.tone = GameSeatRow::Host; break;
@@ -794,7 +883,7 @@ void GameSession::updateWindow()
 		case SeatLeft:     row.tone = GameSeatRow::Problem; break;
 		case SeatBot:      row.tone = r.reservedFor.isNull() ? GameSeatRow::Neutral : GameSeatRow::Pending; break;
 		}
-		if (!mHost && row.you && mPhase == Waiting) row.tone = GameSeatRow::Good;
+		if (waitingGuest) row.tone = hostConfirmedUs() ? GameSeatRow::Good : GameSeatRow::Pending;
 		rows.push_back(row);
 	}
 	mWindow->setSeats(rows);

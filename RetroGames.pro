@@ -34,12 +34,14 @@ QMAKE_CXXFLAGS *= -Wall
 SOURCES += \
 	RetroGamesPlugin.cpp \
 	core/GameAvatar.cpp \
+	core/GameDebug.cpp \
 	core/GameManager.cpp \
 	core/GamePlayers.cpp \
 	core/GameProtocol.cpp \
 	core/GameRegistry.cpp \
 	core/GameSession.cpp \
 	core/GameTunnelService.cpp \
+	gui/GameDebugDialog.cpp \
 	gui/GameWindow.cpp \
 	gui/IncomingInviteDialog.cpp \
 	gui/PlayerItemDelegate.cpp \
@@ -48,6 +50,7 @@ SOURCES += \
 HEADERS += \
 	RetroGamesPlugin.h \
 	core/GameAvatar.h \
+	core/GameDebug.h \
 	core/GameIdentity.h \
 	core/GameManager.h \
 	core/GamePlayers.h \
@@ -56,12 +59,14 @@ HEADERS += \
 	core/GameRegistry.h \
 	core/GameSession.h \
 	core/GameTunnelService.h \
+	gui/GameDebugDialog.h \
 	gui/GameWindow.h \
 	gui/IncomingInviteDialog.h \
 	gui/PlayerItemDelegate.h \
 	gui/RetroGamesPage.h
 
 FORMS += \
+	gui/GameDebugDialog.ui \
 	gui/GameWindow.ui \
 	gui/IncomingInviteDialog.ui \
 	gui/RetroGamesPage.ui
@@ -79,3 +84,4 @@ include(games/onecard/onecard.pri)
 include(games/hearts/hearts.pri)
 include(games/rummy/rummy.pri)
 include(games/poker/poker.pri)
+include(games/tilerummy/tilerummy.pri)

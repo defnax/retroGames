@@ -81,6 +81,13 @@ public:
 	// Same rules as RetroChess: never our own identity, never a banned one,
 	// and only on one of our own identities.
 	static bool allowedPeer(const RsGxsId &peer, const RsGxsId &own);
+	// Why allowedPeer() says no (empty when allowed), for the debug window.
+	static QString refusal(const RsGxsId &peer, const RsGxsId &own);
+
+	// Debug window
+	bool allTunnels(std::vector<RsGxsTunnelService::GxsTunnelInfo> &infos) const
+	{ return mNet && mNet->getTunnelsInfo(infos); }
+	int refs(const RsGxsTunnelId &tunnel) const { auto it = mRefs.find(tunnel); return it == mRefs.end() ? 0 : it->second; }
 
 private:
 	GameTunnelService() = default;

@@ -38,12 +38,14 @@ set(CMAKE_AUTOUIC ON)
 add_library(RetroGames MODULE
     RetroGamesPlugin.cpp
     core/GameAvatar.cpp
+    core/GameDebug.cpp
     core/GameManager.cpp
     core/GamePlayers.cpp
     core/GameProtocol.cpp
     core/GameRegistry.cpp
     core/GameSession.cpp
     core/GameTunnelService.cpp
+    gui/GameDebugDialog.cpp
     gui/GameWindow.cpp
     gui/IncomingInviteDialog.cpp
     gui/PlayerItemDelegate.cpp
@@ -51,6 +53,7 @@ add_library(RetroGames MODULE
 
     RetroGamesPlugin.h
     core/GameAvatar.h
+    core/GameDebug.h
     core/GameIdentity.h
     core/GameManager.h
     core/GamePlayers.h
@@ -59,11 +62,13 @@ add_library(RetroGames MODULE
     core/GameRegistry.h
     core/GameSession.h
     core/GameTunnelService.h
+    gui/GameDebugDialog.h
     gui/GameWindow.h
     gui/IncomingInviteDialog.h
     gui/PlayerItemDelegate.h
     gui/RetroGamesPage.h
 
+    gui/GameDebugDialog.ui
     gui/GameWindow.ui
     gui/IncomingInviteDialog.ui
     gui/RetroGamesPage.ui
@@ -82,6 +87,7 @@ include(games/onecard/onecard.cmake)
 include(games/hearts/hearts.cmake)
 include(games/rummy/rummy.cmake)
 include(games/poker/poker.cmake)
+include(games/tilerummy/tilerummy.cmake)
 
 ################################### BUILD ##########################################
 
@@ -173,9 +179,11 @@ install(TARGETS RetroGames DESTINATION lib/retroshare/plugins)
 option(RETROGAMES_BUILD_TESTS "Build the engine tests of the games (no Qt needed)" OFF)
 if(RETROGAMES_BUILD_TESTS)
     enable_testing()
-    foreach(game onecard hearts rummy poker)
+    foreach(game onecard hearts rummy poker tilerummy)
         if(game STREQUAL "onecard")
             set(prefix OneCard)
+        elseif(game STREQUAL "tilerummy")
+            set(prefix Tile)
         else()
             string(SUBSTRING "${game}" 0 1 first)
             string(TOUPPER "${first}" first)

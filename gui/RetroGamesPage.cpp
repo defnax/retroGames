@@ -21,6 +21,8 @@
 #include "gui/RetroGamesPage.h"
 #include "ui_RetroGamesPage.h"
 
+#include "gui/GameDebugDialog.h"
+
 #include "core/GameAvatar.h"
 #include "core/GameIdentity.h"
 #include "core/GameManager.h"
@@ -156,6 +158,7 @@ RetroGamesPage::RetroGamesPage(QWidget *parent)
     : MainPage(parent), ui(new Ui::RetroGamesPage)
 {
 	ui->setupUi(this);
+	connect(ui->btnDebug, &QPushButton::clicked, this, [this] { GameDebugDialog::showDialog(this); });
 	ui->splitter->setStretchFactor(0, 2);
 	ui->splitter->setStretchFactor(1, 3);
 	ui->splitter->setStretchFactor(2, 3);

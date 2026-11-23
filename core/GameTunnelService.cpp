@@ -19,6 +19,7 @@
  *******************************************************************************/
 
 #include "core/GameTunnelService.h"
+#include "core/GameDebug.h"
 #include "core/GameProtocol.h"
 
 #include <QCoreApplication>
@@ -76,8 +77,22 @@ void GameTunnelService::notifyTunnelStatus(const RsGxsTunnelId &tunnel, uint32_t
 {
 	if (mShutDown) return;
 	onGuiThread([this, tunnel, status] {
-		if (!mShutDown && mListener) mListener->tunnelStatus(tunnel, status);
+		if (mShutDown) return;
+		GameDebug::instance().status(tunnel, status);
+		if (mListener) mListener->tunnelStatus(tunnel, status);
 	});
+}
+
+QString GameTunnelService::refusal(const RsGxsId &peer, const RsGxsId &own)
+{
+	if (peer.isNull()) return QObject::tr("no remote identity on this tunnel");
+	if (own.isNull()) return QObject::tr("no own identity on this tunnel");
+	if (peer == own) return QObject::tr("the tunnel leads to ourselves");
+	if (!rsIdentity) return QObject::tr("identities are not available yet");
+	if (rsIdentity->isOwnId(peer)) return QObject::tr("the other side is one of our own identities");
+	if (!rsIdentity->isOwnId(own)) return QObject::tr("our side is not one of our identities");
+	if (rsReputations && rsReputations->isIdentityBanned(peer)) return QObject::tr("the other identity is banned");
+	return QString();
 }
 
 void GameTunnelService::receiveData(const RsGxsTunnelId &tunnel, unsigned char *data, uint32_t size)
@@ -86,19 +101,42 @@ void GameTunnelService::receiveData(const RsGxsTunnelId &tunnel, unsigned char *
 	if (data && size > 0 && size <= uint32_t(GameProtocol::kMaxPacketSize))
 		bytes = QByteArray(reinterpret_cast<const char *>(data), int(size));
 	free(data); // ownership is transferred to us by the tunnel service
-	if (mShutDown || bytes.isEmpty()) return;
+	if (mShutDown) return;
+	if (bytes.isEmpty()) {
+		onGuiThread([tunnel, size] {
+			GameDebug::instance().packet(GameDebugEntry::Drop, tunnel, RsGxsId(), QString(), QString(), int(size),
+			                             QObject::tr("empty or too big (limit %1 bytes)").arg(GameProtocol::kMaxPacketSize));
+		});
+		return;
+	}
 	onGuiThread([this, tunnel, bytes] { handlePacket(tunnel, bytes); });
 }
 
 void GameTunnelService::handlePacket(const RsGxsTunnelId &tunnel, const QByteArray &bytes)
 {
 	if (mShutDown || !mListener || !mNet) return;
+	GameDebug &debug = GameDebug::instance();
 	QJsonObject packet;
-	if (!GameProtocol::decode(bytes, packet)) return;
+	if (!GameProtocol::decode(bytes, packet)) {
+		debug.packet(GameDebugEntry::Drop, tunnel, RsGxsId(), QString(), QString(), bytes.size(),
+		             QObject::tr("not a RetroGames packet, or another protocol version"));
+		return;
+	}
+	const QString sid = packet.value(QStringLiteral("sid")).toString();
+	const QString type = packet.value(QStringLiteral("t")).toString();
 	RsGxsTunnelService::GxsTunnelInfo info;
-	if (!mNet->getTunnelInfo(tunnel, info)) return;
+	if (!mNet->getTunnelInfo(tunnel, info)) {
+		debug.packet(GameDebugEntry::Drop, tunnel, RsGxsId(), sid, type, bytes.size(),
+		             QObject::tr("RetroShare does not know this tunnel (any more)"));
+		return;
+	}
 	// destination = the remote identity, source = our own identity.
-	if (!allowedPeer(info.destination_gxs_id, info.source_gxs_id)) return;
+	if (!allowedPeer(info.destination_gxs_id, info.source_gxs_id)) {
+		debug.packet(GameDebugEntry::Drop, tunnel, info.destination_gxs_id, sid, type, bytes.size(),
+		             refusal(info.destination_gxs_id, info.source_gxs_id));
+		return;
+	}
+	debug.packet(GameDebugEntry::In, tunnel, info.destination_gxs_id, sid, type, bytes.size());
 	mListener->tunnelPacket(tunnel, info.destination_gxs_id, info.source_gxs_id, packet);
 }
 
@@ -115,18 +153,44 @@ bool GameTunnelService::openTunnel(const RsGxsId &peer, const RsGxsId &own, RsGx
 	uint32_t code = 0;
 	if (!mNet->requestSecuredTunnel(peer, own, tunnel, GameProtocol::kTunnelServiceId, code)) {
 		if (error) *error = QObject::tr("Could not open a tunnel (error %1)").arg(code);
+		GameDebug::instance().note(QString(), QObject::tr("could not open a tunnel (error %1)").arg(code), peer, tunnel, true);
 		return false;
 	}
+	RsGxsTunnelService::GxsTunnelInfo info;
+	const bool known = mNet->getTunnelInfo(tunnel, info);
+	GameDebug::instance().note(QString(), known ? QObject::tr("tunnel requested: %1").arg(GameDebug::statusText(info.tunnel_status))
+	                                             : QObject::tr("tunnel requested"), peer, tunnel);
 	return true;
 }
 
 bool GameTunnelService::send(const RsGxsTunnelId &tunnel, const QJsonObject &packet)
 {
-	if (!available() || tunnel.isNull()) return false;
+	const QString sid = packet.value(QStringLiteral("sid")).toString();
+	const QString type = packet.value(QStringLiteral("t")).toString();
+	GameDebug &debug = GameDebug::instance();
+	if (!available() || tunnel.isNull()) {
+		debug.packet(GameDebugEntry::Out, tunnel, RsGxsId(), sid, type, 0, QObject::tr("not sent: no tunnel"), true);
+		return false;
+	}
 	const QByteArray bytes = GameProtocol::encode(packet);
-	if (bytes.size() > GameProtocol::kMaxPacketSize) return false;
-	return mNet->sendData(tunnel, GameProtocol::kTunnelServiceId,
-	                      reinterpret_cast<const uint8_t *>(bytes.constData()), uint32_t(bytes.size()));
+	RsGxsTunnelService::GxsTunnelInfo info;
+	const bool known = mNet->getTunnelInfo(tunnel, info);
+	const RsGxsId peer = known ? info.destination_gxs_id : RsGxsId();
+	if (bytes.size() > GameProtocol::kMaxPacketSize) {
+		debug.packet(GameDebugEntry::Out, tunnel, peer, sid, type, bytes.size(), QObject::tr("not sent: too big"), true);
+		return false;
+	}
+	const bool ok = mNet->sendData(tunnel, GameProtocol::kTunnelServiceId,
+	                               reinterpret_cast<const uint8_t *>(bytes.constData()), uint32_t(bytes.size()));
+	QString note;
+	if (!ok) note = QObject::tr("not sent: RetroShare refused (tunnel unknown)");
+	else if (!known) note = QObject::tr("queued, tunnel unknown");
+	else if (info.tunnel_status != RsGxsTunnelService::RS_GXS_TUNNEL_STATUS_CAN_TALK)
+		note = QObject::tr("queued until the tunnel can talk (%1)").arg(GameDebug::statusText(info.tunnel_status));
+	else if (info.pending_data_packets > 0)
+		note = QObject::tr("%n packet(s) not acknowledged yet", "", int(info.pending_data_packets));
+	debug.packet(GameDebugEntry::Out, tunnel, peer, sid, type, bytes.size(), note, !ok);
+	return ok;
 }
 
 bool GameTunnelService::tunnelInfo(const RsGxsTunnelId &tunnel, RsGxsTunnelService::GxsTunnelInfo &info) const
@@ -145,6 +209,7 @@ void GameTunnelService::release(const RsGxsTunnelId &tunnel)
 	if (it == mRefs.end()) return;
 	if (--it->second > 0) return;
 	mRefs.erase(it);
+	GameDebug::instance().note(QString(), QObject::tr("tunnel not used any more, closing it in 15 s"), RsGxsId(), tunnel);
 	// Give the last packets time to arrive; a new table may also reuse it.
 	QTimer::singleShot(15000, QCoreApplication::instance(), [this, tunnel] { closeWhenFlushed(tunnel, 60); });
 }
@@ -160,5 +225,8 @@ void GameTunnelService::closeWhenFlushed(const RsGxsTunnelId &tunnel, int retrie
 		});
 		return;
 	}
+	GameDebug::instance().note(QString(), info.pending_data_packets > 0
+	                           ? QObject::tr("closing tunnel (%n packet(s) still not acknowledged)", "", int(info.pending_data_packets))
+	                           : QObject::tr("closing tunnel"), info.destination_gxs_id, tunnel);
 	mNet->closeExistingTunnel(tunnel, GameProtocol::kTunnelServiceId);
 }
