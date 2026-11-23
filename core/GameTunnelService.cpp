@@ -33,6 +33,11 @@
 #include <retroshare/rsreputations.h>
 
 namespace {
+// An unused tunnel is closed this long after its last table or invitation.
+// Not sooner: the next table between the same two identities often comes a
+// moment later and would find its tunnel being closed under it.
+constexpr int kCloseDelayMs = 5 * 60 * 1000;
+
 // Runs fn on the GUI thread. qApp is the context object, so the functor is
 // queued to the thread qApp lives in, whichever thread calls this.
 template <class Fn>
@@ -163,6 +168,27 @@ bool GameTunnelService::openTunnel(const RsGxsId &peer, const RsGxsId &own, RsGx
 	return true;
 }
 
+bool GameTunnelService::reconnect(const RsGxsTunnelId &old, const RsGxsId &peer, const RsGxsId &own,
+                                  RsGxsTunnelId &tunnel)
+{
+	if (!available()) return false;
+	RsGxsTunnelService::GxsTunnelInfo info;
+	if (!old.isNull() && mNet->getTunnelInfo(old, info)) {
+		const bool closedByPeer = info.tunnel_status == RsGxsTunnelService::RS_GXS_TUNNEL_STATUS_REMOTELY_CLOSED
+		                          && !info.is_client_side;
+		if (!closedByPeer) {
+			tunnel = old;   // working, or RetroShare is still looking for a route
+			return true;
+		}
+		// The peer closed the tunnel it had opened to us; RetroShare never
+		// reopens such a tunnel. Drop our end and dig our own.
+		GameDebug::instance().note(QString(), QObject::tr("the peer closed its tunnel to us – opening our own"),
+		                           peer, old, true);
+		mNet->closeExistingTunnel(old, GameProtocol::kTunnelServiceId);
+	}
+	return openTunnel(peer, own, tunnel);
+}
+
 bool GameTunnelService::send(const RsGxsTunnelId &tunnel, const QJsonObject &packet)
 {
 	const QString sid = packet.value(QStringLiteral("sid")).toString();
@@ -209,9 +235,9 @@ void GameTunnelService::release(const RsGxsTunnelId &tunnel)
 	if (it == mRefs.end()) return;
 	if (--it->second > 0) return;
 	mRefs.erase(it);
-	GameDebug::instance().note(QString(), QObject::tr("tunnel not used any more, closing it in 15 s"), RsGxsId(), tunnel);
+	GameDebug::instance().note(QString(), QObject::tr("tunnel not used any more, closing it in 5 minutes"), RsGxsId(), tunnel);
 	// Give the last packets time to arrive; a new table may also reuse it.
-	QTimer::singleShot(15000, QCoreApplication::instance(), [this, tunnel] { closeWhenFlushed(tunnel, 60); });
+	QTimer::singleShot(kCloseDelayMs, QCoreApplication::instance(), [this, tunnel] { closeWhenFlushed(tunnel, 60); });
 }
 
 void GameTunnelService::closeWhenFlushed(const RsGxsTunnelId &tunnel, int retries)

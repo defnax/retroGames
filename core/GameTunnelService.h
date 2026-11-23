@@ -69,6 +69,10 @@ public:
 	// Opens (or reuses) the tunnel from our identity `own` to `peer`. Packets
 	// sent before it can talk are queued by the core.
 	bool openTunnel(const RsGxsId &peer, const RsGxsId &own, RsGxsTunnelId &tunnel, QString *error = nullptr);
+	// Gets a working tunnel to peer again: keeps `old` while RetroShare still
+	// looks for a route; when the peer closed a tunnel it had opened to us,
+	// drops our end and opens our own; when old is gone, opens a new one.
+	bool reconnect(const RsGxsTunnelId &old, const RsGxsId &peer, const RsGxsId &own, RsGxsTunnelId &tunnel);
 	bool send(const RsGxsTunnelId &tunnel, const QJsonObject &packet);
 	bool tunnelInfo(const RsGxsTunnelId &tunnel, RsGxsTunnelService::GxsTunnelInfo &info) const;
 

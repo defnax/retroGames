@@ -39,6 +39,7 @@ constexpr int kInviteTimeoutSecs = 300;  // then the seat counts as "no answer"
 // first tunnel to someone can take minutes to be dug.
 constexpr int kReserveSecs = 900;
 constexpr int kLinkGraceMs = 60000;      // a lost tunnel gets this long to come back
+constexpr int kWaitGraceMs = 180000;     // in the waiting room (finding a new route takes a while)
 
 const char *const kBotNames[] = { "Ada", "Max", "Zoe", "Kai", "Lou", "Mia", "Rex", "Ivy" };
 
@@ -320,10 +321,13 @@ void GameSession::retryAccept()
 	// Our tunnel to the host may be gone (closed by another plugin using the
 	// same identities, for instance): open one ourselves.
 	RsGxsTunnelService::GxsTunnelInfo info;
-	if (mHostTunnel.isNull() || !net().tunnelInfo(mHostTunnel, info)) {
-		GameDebug::instance().note(mId, tr("our tunnel to the host is gone – opening a new one"), mHostId, mHostTunnel, true);
+	const bool known = !mHostTunnel.isNull() && net().tunnelInfo(mHostTunnel, info);
+	if (!known || info.tunnel_status == RsGxsTunnelService::RS_GXS_TUNNEL_STATUS_REMOTELY_CLOSED) {
+		GameDebug::instance().note(mId, known ? tr("our tunnel to the host was closed – reconnecting")
+		                                      : tr("our tunnel to the host is gone – opening a new one"),
+		                           mHostId, mHostTunnel, true);
 		RsGxsTunnelId tunnel;
-		if (net().openTunnel(mHostId, mOwnId, tunnel)) useHostTunnel(tunnel);
+		if (net().reconnect(mHostTunnel, mHostId, mOwnId, tunnel)) useHostTunnel(tunnel);
 	}
 	if (!hostConfirmedUs())
 		GameDebug::instance().note(mId, tr("the host has not confirmed us yet – sending accept again"), mHostId, mHostTunnel);
@@ -334,10 +338,13 @@ void GameSession::ensureTunnel(SeatRecord &r, const RsGxsId &peer)
 {
 	if (peer.isNull()) return;
 	RsGxsTunnelService::GxsTunnelInfo info;
-	if (!r.tunnel.isNull() && net().tunnelInfo(r.tunnel, info)) return;
-	GameDebug::instance().note(mId, tr("tunnel to %1 is gone – opening a new one").arg(r.seat.name), peer, r.tunnel, true);
+	const bool known = !r.tunnel.isNull() && net().tunnelInfo(r.tunnel, info);
+	if (known && info.tunnel_status != RsGxsTunnelService::RS_GXS_TUNNEL_STATUS_REMOTELY_CLOSED) return;
+	GameDebug::instance().note(mId, known ? tr("tunnel to %1 was closed – reconnecting").arg(r.seat.name)
+	                                      : tr("tunnel to %1 is gone – opening a new one").arg(r.seat.name),
+	                           peer, r.tunnel, true);
 	RsGxsTunnelId tunnel;
-	if (!net().openTunnel(peer, mOwnId, tunnel)) return;
+	if (!net().reconnect(r.tunnel, peer, mOwnId, tunnel) || tunnel == r.tunnel) return;
 	net().retain(tunnel);
 	if (!r.tunnel.isNull()) net().release(r.tunnel);
 	r.tunnel = tunnel;
@@ -501,18 +508,23 @@ void GameSession::handleTunnelStatus(const RsGxsTunnelId &tunnel, uint32_t statu
 		if (status == RsGxsTunnelService::RS_GXS_TUNNEL_STATUS_CAN_TALK) {
 			mSeats[0].seat.connected = true;
 			if (mInstance) emit mInstance->statusMessage(tr("Connected to the host again."));
-		} else if (status == RsGxsTunnelService::RS_GXS_TUNNEL_STATUS_TUNNEL_DN) {
+		} else {
+			// Down, or closed: the tunnel is shared with other plugins and may
+			// be closed by them, so only an explicit "leave" ends the table.
+			// Get a tunnel again and give the host time to come back.
+			if (status == RsGxsTunnelService::RS_GXS_TUNNEL_STATUS_REMOTELY_CLOSED) {
+				GameDebug::instance().note(mId, tr("the tunnel to the host was closed – reconnecting"), mHostId, tunnel, true);
+				RsGxsTunnelId fresh;
+				if (net().reconnect(mHostTunnel, mHostId, mOwnId, fresh)) useHostTunnel(fresh);
+			}
 			if (!mSeats[0].seat.connected) return;
 			mSeats[0].seat.connected = false;
 			const int epoch = ++mHostDownEpoch;
 			if (mInstance) emit mInstance->statusMessage(tr("Connection to the host lost, waiting for it to come back…"));
-			QTimer::singleShot(kLinkGraceMs, this, [this, epoch] {
+			QTimer::singleShot(mPhase == Waiting ? kWaitGraceMs : kLinkGraceMs, this, [this, epoch] {
 				if (mPhase != Ended && epoch == mHostDownEpoch && !mSeats.isEmpty() && !mSeats[0].seat.connected)
 					endSession(tr("The connection to the host was lost."));
 			});
-		} else if (status == RsGxsTunnelService::RS_GXS_TUNNEL_STATUS_REMOTELY_CLOSED) {
-			endSession(tr("The host closed the connection."));
-			return;
 		}
 		if (mInstance) mInstance->seatsChanged();
 		updateWindow();
@@ -524,9 +536,22 @@ void GameSession::handleTunnelStatus(const RsGxsTunnelId &tunnel, uint32_t statu
 		if (r.tunnel != tunnel) continue;
 		if (status == RsGxsTunnelService::RS_GXS_TUNNEL_STATUS_CAN_TALK) r.tunnelUp = true;
 		else if (status == RsGxsTunnelService::RS_GXS_TUNNEL_STATUS_TUNNEL_DN) r.tunnelUp = false;
+		const bool closed = status == RsGxsTunnelService::RS_GXS_TUNNEL_STATUS_REMOTELY_CLOSED;
+		if (closed) {
+			// Maybe closed by another plugin using the same identities: get a
+			// tunnel again rather than giving the player up.
+			GameDebug::instance().note(mId, tr("tunnel to %1 was closed – reconnecting").arg(r.seat.name),
+			                           r.reservedFor.isNull() ? r.gxs : r.reservedFor, tunnel, true);
+			r.tunnelUp = false;
+			RsGxsTunnelId fresh;
+			if (net().reconnect(r.tunnel, r.reservedFor.isNull() ? r.gxs : r.reservedFor, mOwnId, fresh) && fresh != r.tunnel) {
+				net().retain(fresh);
+				net().release(r.tunnel);
+				r.tunnel = fresh;
+			}
+		}
 		if (!r.reservedFor.isNull()) {
 			if (status == RsGxsTunnelService::RS_GXS_TUNNEL_STATUS_CAN_TALK) sendInvite(i);
-			else if (status == RsGxsTunnelService::RS_GXS_TUNNEL_STATUS_REMOTELY_CLOSED) dropReservation(i, false);
 			continue;
 		}
 		if (status == RsGxsTunnelService::RS_GXS_TUNNEL_STATUS_CAN_TALK) {
@@ -536,21 +561,19 @@ void GameSession::handleTunnelStatus(const RsGxsTunnelId &tunnel, uint32_t statu
 				if (mPhase == Playing) { broadcastSeats(GameProtocol::Type::Seats); if (mInstance) mInstance->seatsChanged(); }
 				else broadcastSeats(GameProtocol::Type::Lobby);
 			}
-		} else if (status == RsGxsTunnelService::RS_GXS_TUNNEL_STATUS_TUNNEL_DN) {
+		} else if (status == RsGxsTunnelService::RS_GXS_TUNNEL_STATUS_TUNNEL_DN || closed) {
 			// Before an invitation is answered the tunnel is often still being dug.
 			if (r.state != SeatJoined || !r.seat.connected) continue;
 			r.seat.connected = false;
 			const int epoch = ++r.downEpoch;
 			if (mPhase == Playing) { broadcastSeats(GameProtocol::Type::Seats); if (mInstance) mInstance->seatsChanged(); }
 			else broadcastSeats(GameProtocol::Type::Lobby);
-			QTimer::singleShot(kLinkGraceMs, this, [this, i, epoch] {
+			QTimer::singleShot(mPhase == Waiting ? kWaitGraceMs : kLinkGraceMs, this, [this, i, epoch] {
 				if (mPhase == Ended || i >= mSeats.size()) return;
 				const SeatRecord &s = mSeats[i];
 				if (s.downEpoch == epoch && !s.seat.connected && s.state == SeatJoined)
 					seatLeft(i, tr("lost the connection"));
 			});
-		} else if (status == RsGxsTunnelService::RS_GXS_TUNNEL_STATUS_REMOTELY_CLOSED) {
-			seatLeft(i, tr("closed the connection"));
 		}
 	}
 	updateWindow();
