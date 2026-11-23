@@ -42,7 +42,13 @@ IncomingInviteDialog::IncomingInviteDialog(const QString &sessionId, QWidget *pa
 	if (GameManager::instance()->invitation(sessionId, inv)) {
 		const GameModule *module = GameRegistry::instance().find(inv.gameId);
 		const QString game = module ? module->name() : inv.gameId;
-		if (module) setWindowIcon(module->icon());
+		if (module) {
+			setWindowIcon(module->icon());
+			ui->labelGameIcon->setPixmap(module->icon().pixmap(64, 64));
+			ui->labelGameIcon->setToolTip(game);
+		} else {
+			ui->labelGameIcon->hide();
+		}
 		ui->labelIcon->setPixmap(GameAvatar::forId(GameIdentity::toString(inv.hostId), 64));
 		ui->labelText->setText(tr("<b>%1</b> invites you to a table of <b>%2</b>.")
 		                       .arg(inv.hostName.toHtmlEscaped(), game.toHtmlEscaped()));

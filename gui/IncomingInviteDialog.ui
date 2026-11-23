@@ -15,7 +15,7 @@
   </property>
   <layout class="QVBoxLayout" name="mainLayout">
    <item>
-    <layout class="QHBoxLayout" name="headerLayout">
+    <layout class="QHBoxLayout" name="headerLayout" stretch="0,1,0">
      <item>
       <widget class="QLabel" name="labelIcon">
        <property name="minimumSize">
@@ -64,6 +64,28 @@
         </widget>
        </item>
       </layout>
+     </item>
+     <item alignment="Qt::AlignTop">
+      <widget class="QLabel" name="labelGameIcon">
+       <property name="toolTip">
+        <string>The game you are invited to</string>
+       </property>
+       <property name="minimumSize">
+        <size>
+         <width>64</width>
+         <height>64</height>
+        </size>
+       </property>
+       <property name="maximumSize">
+        <size>
+         <width>64</width>
+         <height>64</height>
+        </size>
+       </property>
+       <property name="alignment">
+        <set>Qt::AlignCenter</set>
+       </property>
+      </widget>
      </item>
     </layout>
    </item>
