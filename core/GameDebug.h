@@ -30,8 +30,10 @@
 
 #pragma once
 
+#include <QJsonObject>
 #include <QObject>
 #include <QString>
+#include <QStringList>
 #include <QVector>
 
 #include <retroshare/rsgxstunnel.h>
@@ -71,6 +73,17 @@ public:
 	static QString peerText(const RsGxsId &peer);
 	static QString statusText(uint32_t status);
 	static QString kindText(GameDebugEntry::Kind kind);
+	// Packet type for the log; game messages get the type of the game
+	// message and its sequence number: "game/state #12", "game/play".
+	static QString packetLabel(const QJsonObject &packet);
+
+	// Per-table debug window. sharedState() drops the keys of a game state
+	// that differ from seat to seat (own cards, legal moves, deadline, events,
+	// seq...) plus the game's privateKeys; stateHash() is the first 16 hex
+	// digits of the SHA-256 of what is left. Seats that show the same "seq"
+	// must show the same hash, otherwise their tables are out of sync.
+	static QJsonObject sharedState(const QJsonObject &state, const QStringList &privateKeys);
+	static QString stateHash(const QJsonObject &state);
 
 signals:
 	void added(const GameDebugEntry &entry);

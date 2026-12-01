@@ -52,6 +52,7 @@ GameWindow::GameWindow(QWidget *parent)
 	connect(&mDotsTimer, &QTimer::timeout, this, &GameWindow::animateWaiting);
 	mDotsTimer.start();
 	connect(ui->btnStart, &QPushButton::clicked, this, &GameWindow::startClicked);
+	connect(ui->btnDebug, &QPushButton::clicked, this, &GameWindow::debugClicked);
 	connect(ui->btnLeave, &QPushButton::clicked, this, &QWidget::close);
 }
 

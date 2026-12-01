@@ -105,6 +105,7 @@ void TileGame::receive(int fromSeat, const QJsonObject &message)
 	const TableView view = parseView(message);
 	if (!view.valid || view.seq <= mLastSeq) return;
 	mLastSeq = view.seq;
+	setDebugState(message);
 	mSyncTimer.stop();
 	if (mTable) mTable->setView(view, false);
 }
@@ -241,6 +242,7 @@ void TileGame::sendState(int seat, const std::vector<Event> &events, int error)
 	if (seat < 0 || seat >= seats.size()) return;
 	const QJsonObject view = buildView(mEngine, seat, seats, events, mSeq, deadlineLeft(), error);
 	if (seat == session()->localSeat()) {
+		setDebugState(view);
 		if (mTable) mTable->setView(parseView(view), true);
 	} else if (seats.at(seat).kind == GameSeat::Remote) {
 		session()->sendToSeat(seat, view);

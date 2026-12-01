@@ -46,6 +46,9 @@ public:
 	void receive(int fromSeat, const QJsonObject &message) override;
 	void seatsChanged() override;
 	void sessionEnded(const QString &reason) override;
+	// Only this seat gets them: left out of the state hash of the debug window.
+	QStringList debugPrivateKeys() const override
+	{ return {QStringLiteral("recv")}; }
 
 private:
 	void localAction(const QJsonObject &action);

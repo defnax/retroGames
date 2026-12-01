@@ -25,6 +25,7 @@
 #include "core/GamePlayers.h"
 #include "core/GameProtocol.h"
 #include "core/GameTunnelService.h"
+#include "gui/GameTableDebugDialog.h"
 #include "gui/GameWindow.h"
 
 #include <QUuid>
@@ -750,7 +751,41 @@ void GameSession::createInstance()
 	connect(mInstance, &GameInstance::statusMessage, this, [this](const QString &text) {
 		if (mWindow) mWindow->setStatus(text);
 	});
+	connect(mInstance, &GameInstance::debugStateChanged, this, &GameSession::logState);
 	if (mWindow) mWindow->setGameWidget(mInstance->createWidget(mWindow));
+}
+
+void GameSession::logState()
+{
+	// One line per state, kept even while the debug window is closed, so the
+	// window shows the whole table when it is opened later. A SHA-256 of a
+	// few hundred bytes per move costs nothing.
+	if (!mInstance) return;
+	const QJsonObject state = mInstance->debugState();
+	GameDebugEntry e;
+	e.msecs = QDateTime::currentMSecsSinceEpoch();
+	e.kind = GameDebugEntry::Note;
+	e.table = GameDebug::shortTable(mId);
+	e.message = QStringLiteral("state");
+	e.note = tr("seq %1, hash %2")
+	         .arg(qint64(state.value(QStringLiteral("seq")).toDouble()))
+	         .arg(GameDebug::stateHash(GameDebug::sharedState(state, mInstance->debugPrivateKeys())));
+	mStateLog.append(e);
+	if (mStateLog.size() > 1000) mStateLog.removeFirst();
+	emit stateLogged(e);
+}
+
+void GameSession::showDebugWindow()
+{
+	if (!mWindow) return;
+	if (!mDebugDialog) {
+		// Child of the table window: closed together with it.
+		mDebugDialog = new GameTableDebugDialog(this, mWindow);
+		mDebugDialog->setAttribute(Qt::WA_DeleteOnClose);
+	}
+	mDebugDialog->show();
+	mDebugDialog->raise();
+	mDebugDialog->activateWindow();
 }
 
 void GameSession::sendToSeat(int seat, const QJsonObject &message)
@@ -862,6 +897,7 @@ void GameSession::createWindow()
 	mWindow = new GameWindow;
 	mWindow->setGameIcon(mModule->icon());
 	connect(mWindow, &GameWindow::startClicked, this, &GameSession::startGame);
+	connect(mWindow, &GameWindow::debugClicked, this, &GameSession::showDebugWindow);
 	// React while the window is still intact; destroyed() is only the
 	// fallback for windows deleted some other way.
 	auto windowGone = [this] {

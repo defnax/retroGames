@@ -21,7 +21,10 @@
 #include "core/GameDebug.h"
 #include "core/GameIdentity.h"
 
+#include <QCryptographicHash>
 #include <QDateTime>
+#include <QJsonArray>
+#include <QJsonDocument>
 
 #include <iostream>
 
@@ -126,6 +129,50 @@ void GameDebug::note(const QString &table, const QString &text, const RsGxsId &p
 	e.note = text;
 	e.problem = problem;
 	add(e);
+}
+
+QString GameDebug::packetLabel(const QJsonObject &packet)
+{
+	QString label = packet.value(QStringLiteral("t")).toString();
+	const QJsonObject d = packet.value(QStringLiteral("d")).toObject();
+	const QString type = d.value(QStringLiteral("type")).toString();
+	if (!type.isEmpty()) label += QLatin1Char('/') + type;
+	if (d.contains(QStringLiteral("seq")))
+		label += QStringLiteral(" #%1").arg(qint64(d.value(QStringLiteral("seq")).toDouble()));
+	return label;
+}
+
+QJsonObject GameDebug::sharedState(const QJsonObject &state, const QStringList &privateKeys)
+{
+	// Keys every game sends that are not the same on every seat.
+	static const QStringList common = {
+	    QStringLiteral("seq"), QStringLiteral("me"), QStringLiteral("dl"), QStringLiteral("ev"),
+	    QStringLiteral("hand"), QStringLiteral("play"), QStringLiteral("drawn"), QStringLiteral("canDraw"),
+	    QStringLiteral("canPass"), QStringLiteral("canOne"), QStringLiteral("err")};
+	QJsonObject shared = state;
+	for (const QString &key : common + privateKeys) {
+		const int dot = key.indexOf(QLatin1Char('.'));
+		if (dot < 0) {
+			shared.remove(key);
+			continue;
+		}
+		const QString arrayKey = key.left(dot), field = key.mid(dot + 1);
+		QJsonArray array = shared.value(arrayKey).toArray();
+		for (int i = 0; i < array.size(); ++i) {
+			QJsonObject element = array.at(i).toObject();
+			element.remove(field);
+			array.replace(i, element);
+		}
+		if (shared.contains(arrayKey)) shared.insert(arrayKey, array);
+	}
+	return shared;
+}
+
+QString GameDebug::stateHash(const QJsonObject &state)
+{
+	if (state.isEmpty()) return QString();
+	return QString::fromLatin1(QCryptographicHash::hash(QJsonDocument(state).toJson(QJsonDocument::Compact),
+	                                                    QCryptographicHash::Sha256).toHex().left(16));
 }
 
 void GameDebug::clear()

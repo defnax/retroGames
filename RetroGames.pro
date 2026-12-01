@@ -42,6 +42,7 @@ SOURCES += \
 	core/GameSession.cpp \
 	core/GameTunnelService.cpp \
 	gui/GameDebugDialog.cpp \
+	gui/GameTableDebugDialog.cpp \
 	gui/GameWindow.cpp \
 	gui/IncomingInviteDialog.cpp \
 	gui/PlayerItemDelegate.cpp \
@@ -60,6 +61,7 @@ HEADERS += \
 	core/GameSession.h \
 	core/GameTunnelService.h \
 	gui/GameDebugDialog.h \
+	gui/GameTableDebugDialog.h \
 	gui/GameWindow.h \
 	gui/IncomingInviteDialog.h \
 	gui/PlayerItemDelegate.h \
@@ -67,6 +69,7 @@ HEADERS += \
 
 FORMS += \
 	gui/GameDebugDialog.ui \
+	gui/GameTableDebugDialog.ui \
 	gui/GameWindow.ui \
 	gui/IncomingInviteDialog.ui \
 	gui/RetroGamesPage.ui

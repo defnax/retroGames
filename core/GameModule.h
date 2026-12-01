@@ -37,6 +37,7 @@
 #include <QJsonObject>
 #include <QObject>
 #include <QString>
+#include <QStringList>
 #include <QVector>
 
 class QWidget;
@@ -99,15 +100,35 @@ public:
 	// stays visible until the user closes the window.
 	virtual void sessionEnded(const QString &reason) { Q_UNUSED(reason) }
 
+	// Debug window of the table (gui/GameTableDebugDialog): the last state
+	// this seat shows, i.e. the "state" message the host built for it.
+	QJsonObject debugState() const { return mDebugState; }
+	// Keys of that state that differ from seat to seat (own cards, legal
+	// moves...). They are left out of the state hash, so every seat shows the
+	// same hash for the same "seq" unless the tables are out of sync.
+	// "players.cards" removes "cards" from each element of "players". Comes on
+	// top of the keys every game has (see GameDebug::sharedState()).
+	virtual QStringList debugPrivateKeys() const { return QStringList(); }
+
 signals:
 	// Short text shown in the status bar of the table window.
 	void statusMessage(const QString &text);
+	// debugState() changed.
+	void debugStateChanged();
 
 protected:
 	GameSessionApi *session() const { return mSession; }
+	// Call with every state this seat shows: a guest with each state from the
+	// host it accepts, the host with the state it builds for its own seat.
+	void setDebugState(const QJsonObject &state)
+	{
+		mDebugState = state;
+		emit debugStateChanged();
+	}
 
 private:
 	GameSessionApi *mSession;
+	QJsonObject mDebugState;
 };
 
 class GameModule

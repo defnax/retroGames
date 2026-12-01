@@ -159,9 +159,15 @@ RetroGamesPage::RetroGamesPage(QWidget *parent)
 {
 	ui->setupUi(this);
 	connect(ui->btnDebug, &QPushButton::clicked, this, [this] { GameDebugDialog::showDialog(this); });
-	ui->splitter->setStretchFactor(0, 2);
-	ui->splitter->setStretchFactor(1, 3);
-	ui->splitter->setStretchFactor(2, 3);
+	// Stretch comes from the panels' size policies in the .ui: games and new
+	// table keep their width, invitations and tables get the rest. The
+	// position the user drags the splitter to is kept.
+	const QByteArray splitterState = Settings->valueFromGroup(kSettingsGroup, "PageSplitter", QByteArray()).toByteArray();
+	if (splitterState.isEmpty() || !ui->splitter->restoreState(splitterState))
+		ui->splitter->setSizes({ 240, 340, 1330 });   // shared out in this ratio
+	connect(ui->splitter, &QSplitter::splitterMoved, this, [this] {
+		Settings->setValueToGroup(kSettingsGroup, "PageSplitter", ui->splitter->saveState());
+	});
 	for (QTreeWidget *tree : { ui->treePlayers, ui->treeContacts }) {
 		tree->setItemDelegate(new PlayerItemDelegate(tree));
 		tree->setSelectionMode(QAbstractItemView::SingleSelection);

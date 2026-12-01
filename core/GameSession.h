@@ -34,8 +34,10 @@
 
 #include <retroshare/rsgxstunnel.h>
 
+#include "core/GameDebug.h"
 #include "core/GameModule.h"
 
+class GameTableDebugDialog;
 class GameWindow;
 
 struct GameInvitation
@@ -103,6 +105,12 @@ public:
 	RsGxsId hostId() const { return mHost ? mOwnId : mHostId; }
 	RsGxsTunnelId hostTunnel() const { return mHostTunnel; }
 	bool confirmedByHost() const { return mHost || hostConfirmedUs(); }
+	QString seatStateText(const SeatRecord &seat) const;
+	// Per-table debug window (gui/GameTableDebugDialog)
+	GameInstance *gameInstance() const { return mInstance; }
+	// Every state this seat showed: "seq N, hash H" (last 1000).
+	const QVector<GameDebugEntry> &stateLog() const { return mStateLog; }
+	void showDebugWindow();
 	bool canStart() const;
 	void startGame();
 	void showWindow();
@@ -120,6 +128,8 @@ signals:
 	void changed();
 	// Ended and its window closed: the manager may delete it.
 	void finished();
+	// A new entry in stateLog().
+	void stateLogged(const GameDebugEntry &entry);
 
 private:
 	GameSession(const GameModule *module, const QString &id, bool host, QObject *parent);
@@ -148,7 +158,7 @@ private:
 	void retryAccept();
 	void ensureTunnel(SeatRecord &seat, const RsGxsId &peer);
 	bool hostConfirmedUs() const;
-	QString seatStateText(const SeatRecord &seat) const;
+	void logState();
 
 	const GameModule *mModule;
 	QString mId;
@@ -166,4 +176,6 @@ private:
 	GameInstance *mInstance = nullptr;
 	QPointer<GameWindow> mWindow;
 	bool mWindowClosed = false;
+	QVector<GameDebugEntry> mStateLog;
+	QPointer<GameTableDebugDialog> mDebugDialog;
 };

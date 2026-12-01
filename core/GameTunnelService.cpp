@@ -128,7 +128,7 @@ void GameTunnelService::handlePacket(const RsGxsTunnelId &tunnel, const QByteArr
 		return;
 	}
 	const QString sid = packet.value(QStringLiteral("sid")).toString();
-	const QString type = packet.value(QStringLiteral("t")).toString();
+	const QString type = GameDebug::packetLabel(packet);
 	RsGxsTunnelService::GxsTunnelInfo info;
 	if (!mNet->getTunnelInfo(tunnel, info)) {
 		debug.packet(GameDebugEntry::Drop, tunnel, RsGxsId(), sid, type, bytes.size(),
@@ -192,7 +192,7 @@ bool GameTunnelService::reconnect(const RsGxsTunnelId &old, const RsGxsId &peer,
 bool GameTunnelService::send(const RsGxsTunnelId &tunnel, const QJsonObject &packet)
 {
 	const QString sid = packet.value(QStringLiteral("sid")).toString();
-	const QString type = packet.value(QStringLiteral("t")).toString();
+	const QString type = GameDebug::packetLabel(packet);
 	GameDebug &debug = GameDebug::instance();
 	if (!available() || tunnel.isNull()) {
 		debug.packet(GameDebugEntry::Out, tunnel, RsGxsId(), sid, type, 0, QObject::tr("not sent: no tunnel"), true);

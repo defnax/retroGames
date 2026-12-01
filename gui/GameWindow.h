@@ -63,6 +63,8 @@ public:
 
 signals:
 	void startClicked();
+	// "Debug…" button: open the debug window of this table.
+	void debugClicked();
 	// The user closed the window (it deletes itself right after).
 	void closing();
 
