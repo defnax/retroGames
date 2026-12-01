@@ -235,6 +235,7 @@ void GameTunnelService::release(const RsGxsTunnelId &tunnel)
 	if (it == mRefs.end()) return;
 	if (--it->second > 0) return;
 	mRefs.erase(it);
+	if (mShutDown) return; // exiting: no timer that outlives the plugin
 	GameDebug::instance().note(QString(), QObject::tr("tunnel not used any more, closing it in 5 minutes"), RsGxsId(), tunnel);
 	// Give the last packets time to arrive; a new table may also reuse it.
 	QTimer::singleShot(kCloseDelayMs, QCoreApplication::instance(), [this, tunnel] { closeWhenFlushed(tunnel, 60); });

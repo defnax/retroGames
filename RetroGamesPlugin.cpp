@@ -34,10 +34,47 @@
 
 #include <retroshare/rsversion.h>
 
+#ifdef _WIN32
+#  ifndef NOMINMAX
+#    define NOMINMAX
+#  endif
+#  ifndef WIN32_LEAN_AND_MEAN
+#    define WIN32_LEAN_AND_MEAN
+#  endif
+#  include <windows.h>
+#else
+#  include <dlfcn.h>
+#endif
+
+namespace {
+// RetroShare unloads plugins (dlclose / FreeLibrary) in stopPlugins(), while
+// the GUI and the network threads are still alive:
+//  - the GXS tunnel service keeps calling our RsGxsTunnelClientService (there
+//    is no way to unregister it) until its thread is stopped, tens of seconds
+//    later;
+//  - Qt still holds timers and queued calls whose functors are our code (the
+//    5-minute tunnel close, grace timers, ...), destroyed with QApplication.
+// Either one jumps into unmapped code once the library is gone: SIGSEGV on
+// exit. The process is ending anyway, so the library is simply never unloaded.
+void pinPluginModule()
+{
+#ifdef _WIN32
+	HMODULE module = nullptr;
+	GetModuleHandleExW(GET_MODULE_HANDLE_EX_FLAG_FROM_ADDRESS | GET_MODULE_HANDLE_EX_FLAG_PIN,
+	                   reinterpret_cast<LPCWSTR>(&pinPluginModule), &module);
+#else
+	Dl_info info;
+	if (dladdr(reinterpret_cast<void *>(&pinPluginModule), &info) && info.dli_fname)
+		dlopen(info.dli_fname, RTLD_NOW | RTLD_NOLOAD | RTLD_NODELETE); // handle kept on purpose
+#endif
+}
+}
+
 extern "C" {
 	// Entry point used by RetroShare's plugin loader. Keep the C linkage.
 	void *RETROSHARE_PLUGIN_provide()
 	{
+		pinPluginModule();
 		static RetroGamesPlugin *plugin = new RetroGamesPlugin();
 		return static_cast<void *>(plugin);
 	}

@@ -150,6 +150,8 @@ target_link_libraries(RetroGames PRIVATE
     Qt${QT_VERSION_MAJOR}::Widgets
     Qt${QT_VERSION_MAJOR}::Multimedia
 )
+# dladdr/dlopen pin the plugin in memory (RetroGamesPlugin.cpp); empty on Windows.
+target_link_libraries(RetroGames PRIVATE ${CMAKE_DL_LIBS})
 
 target_compile_definitions(RetroGames PRIVATE RS_NO_WARN_DEPRECATED)
 

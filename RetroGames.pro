@@ -83,6 +83,9 @@ FORMS += \
 
 RESOURCES += gui/RetroGames_images.qrc
 
+# dladdr/dlopen pin the plugin in memory (RetroGamesPlugin.cpp)
+unix:LIBS += $$QMAKE_LIBS_DYNLOAD
+
 ################################### GAMES ##########################################
 # Each game lives in games/<name>/ with its own .pri. To add a game, add one
 # line here (see README.md).
