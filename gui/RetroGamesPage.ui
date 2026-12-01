@@ -489,8 +489,27 @@
         <layout class="QHBoxLayout" name="createLayout">
          <item>
           <widget class="QPushButton" name="btnPractice">
+           <property name="minimumSize">
+            <size>
+             <width>44</width>
+             <height>40</height>
+            </size>
+           </property>
+           <property name="toolTip">
+            <string>Play against the computer – all other seats are played by bots</string>
+           </property>
            <property name="text">
-            <string>Play against the computer</string>
+            <string/>
+           </property>
+           <property name="icon">
+            <iconset resource="RetroGames_images.qrc">
+             <normaloff>:/retrogames/images/practice.svg</normaloff>:/retrogames/images/practice.svg</iconset>
+           </property>
+           <property name="iconSize">
+            <size>
+             <width>30</width>
+             <height>30</height>
+            </size>
            </property>
           </widget>
          </item>
