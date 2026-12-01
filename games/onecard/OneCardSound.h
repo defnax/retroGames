@@ -42,13 +42,12 @@ public:
 	static OneCardSound *instance();
 
 	void play(Effect effect);
-	bool enabled() const { return mEnabled; }
+	bool enabled() const;   // read live: the Settings dialog may change it
 	void setEnabled(bool enabled);
 
 private:
 	OneCardSound();
 	QSoundEffect *mEffects[EffectCount] = {};
-	bool mEnabled = true;
 };
 
 } // namespace onecard

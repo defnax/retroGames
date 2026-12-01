@@ -30,13 +30,17 @@
 #include <QSet>
 #include <QTimer>
 
+#include <functional>
+
 #include <retroshare/rsgxstunnel.h>
 
 namespace Ui { class RetroGamesPage; }
 
 class GameModule;
 class IncomingInviteDialog;
+class QPushButton;
 class QTreeWidget;
+class UserNotify;
 class QTreeWidgetItem;
 
 class RetroGamesPage : public MainPage
@@ -45,6 +49,13 @@ class RetroGamesPage : public MainPage
 public:
 	explicit RetroGamesPage(QWidget *parent = nullptr);
 	~RetroGamesPage() override;
+
+	UserNotify *createUserNotify(QObject *parent) override;
+	// Pending invitations, shown as a counter on the toolbar button.
+	unsigned int notifyCount() const { return unsigned(mNotifyCount); }
+
+signals:
+	void notifyCountChanged();
 
 private:
 	const GameModule *currentModule() const;
@@ -68,10 +79,13 @@ private:
 	void refreshInvitations();
 	void refreshTables();
 	void showInvitation(const QString &sessionId);
-	void acceptSelectedInvitation();
-	void declineSelectedInvitation();
-	void openSelectedTable();
-	void leaveSelectedTable();
+	void acceptInvitation(const QString &sessionId);
+	void openTable(const QString &sessionId);
+	void leaveTable(const QString &sessionId);
+	// Buttons shown inside a row of the invitations / tables list.
+	QWidget *rowActions(const QList<QPushButton *> &buttons);
+	void later(std::function<void()> fn);
+	static constexpr int kActionColumn = 3;
 	QList<QString> checkedContacts() const;
 	// Tunnels to ticked contacts are opened right away, so they are ready
 	// (or nearly) when the table is created.
@@ -88,4 +102,5 @@ private:
 	QList<QString> mInvited; // identities to invite, in the order they were picked
 	QMap<QString, RsGxsTunnelId> mWarmTunnels;
 	QTimer mTunnelTimer;
+	int mNotifyCount = 0;
 };

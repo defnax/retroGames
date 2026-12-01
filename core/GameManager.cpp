@@ -19,6 +19,8 @@
  *******************************************************************************/
 
 #include "core/GameManager.h"
+#include "core/GameSettings.h"
+#include "core/GamePlayers.h"
 #include "core/GameDebug.h"
 #include "core/GameIdentity.h"
 #include "core/GameProtocol.h"
@@ -231,6 +233,8 @@ void GameManager::handleInvite(const RsGxsTunnelId &tunnel, const RsGxsId &peer,
 	else if (inv.seat <= 0 || inv.seat >= inv.seats.size() || inv.seats.size() > module->maxPlayers())
 		why = QStringLiteral("invalid");
 	else if (mInvitations.size() >= kMaxPendingInvitations) why = QStringLiteral("busy");
+	else if (GameSettings::onlyMyPlayers() && !GamePlayers::instance().contains(GameIdentity::toString(peer)))
+		why = QStringLiteral("unknown");   // Settings: only invitations from "My players"
 
 	if (!why.isEmpty()) {
 		GameDebug::instance().note(inv.sessionId, tr("invitation declined automatically: %1").arg(why), peer, tunnel, true);

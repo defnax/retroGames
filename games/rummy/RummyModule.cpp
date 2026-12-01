@@ -54,6 +54,7 @@ public:
 	int minPlayers() const override { return rummy::kMinPlayers; }
 	int maxPlayers() const override { return rummy::kMaxPlayers; }
 	bool supportsBots() const override { return true; }
+	QString soundSetting() const override { return QStringLiteral("RummySound"); }
 	int protocolVersion() const override { return 1; }
 
 	GameInstance *createInstance(GameSessionApi *session, QObject *parent) const override

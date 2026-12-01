@@ -39,14 +39,17 @@ SOURCES += \
 	core/GamePlayers.cpp \
 	core/GameProtocol.cpp \
 	core/GameRegistry.cpp \
+	core/GameSettings.cpp \
 	core/GameSession.cpp \
 	core/GameTunnelService.cpp \
 	gui/GameDebugDialog.cpp \
+	gui/GameSettingsDialog.cpp \
 	gui/GameTableDebugDialog.cpp \
 	gui/GameWindow.cpp \
 	gui/IncomingInviteDialog.cpp \
 	gui/PlayerItemDelegate.cpp \
-	gui/RetroGamesPage.cpp
+	gui/RetroGamesPage.cpp \
+	gui/RetroGamesUserNotify.cpp
 
 HEADERS += \
 	RetroGamesPlugin.h \
@@ -58,17 +61,21 @@ HEADERS += \
 	core/GameModule.h \
 	core/GameProtocol.h \
 	core/GameRegistry.h \
+	core/GameSettings.h \
 	core/GameSession.h \
 	core/GameTunnelService.h \
 	gui/GameDebugDialog.h \
+	gui/GameSettingsDialog.h \
 	gui/GameTableDebugDialog.h \
 	gui/GameWindow.h \
 	gui/IncomingInviteDialog.h \
 	gui/PlayerItemDelegate.h \
-	gui/RetroGamesPage.h
+	gui/RetroGamesPage.h \
+	gui/RetroGamesUserNotify.h
 
 FORMS += \
 	gui/GameDebugDialog.ui \
+	gui/GameSettingsDialog.ui \
 	gui/GameTableDebugDialog.ui \
 	gui/GameWindow.ui \
 	gui/IncomingInviteDialog.ui \

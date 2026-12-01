@@ -90,6 +90,16 @@
        </widget>
       </item>
       <item>
+       <widget class="QPushButton" name="btnSettings">
+        <property name="toolTip">
+         <string>Invitations, players, sound effects and cards</string>
+        </property>
+        <property name="text">
+         <string>Settings…</string>
+        </property>
+       </widget>
+      </item>
+      <item>
        <widget class="QPushButton" name="btnDebug">
         <property name="toolTip">
          <string>Packets, tunnels and tables of RetroGames – to find out why a connection does not work</string>
@@ -604,38 +614,12 @@
               <string>Received</string>
              </property>
             </column>
+            <column>
+             <property name="text">
+              <string>Actions</string>
+             </property>
+            </column>
            </widget>
-          </item>
-          <item>
-           <layout class="QHBoxLayout" name="inviteButtonsLayout">
-            <item>
-             <spacer name="inviteSpacer">
-              <property name="orientation">
-               <enum>Qt::Horizontal</enum>
-              </property>
-              <property name="sizeHint" stdset="0">
-               <size>
-                <width>20</width>
-                <height>20</height>
-               </size>
-              </property>
-             </spacer>
-            </item>
-            <item>
-             <widget class="QPushButton" name="btnDeclineInvite">
-              <property name="text">
-               <string>Decline</string>
-              </property>
-             </widget>
-            </item>
-            <item>
-             <widget class="QPushButton" name="btnAcceptInvite">
-              <property name="text">
-               <string>Join</string>
-              </property>
-             </widget>
-            </item>
-           </layout>
           </item>
          </layout>
         </widget>
@@ -666,38 +650,12 @@
               <string>Status</string>
              </property>
             </column>
+            <column>
+             <property name="text">
+              <string>Actions</string>
+             </property>
+            </column>
            </widget>
-          </item>
-          <item>
-           <layout class="QHBoxLayout" name="tableButtonsLayout">
-            <item>
-             <spacer name="tableSpacer">
-              <property name="orientation">
-               <enum>Qt::Horizontal</enum>
-              </property>
-              <property name="sizeHint" stdset="0">
-               <size>
-                <width>20</width>
-                <height>20</height>
-               </size>
-              </property>
-             </spacer>
-            </item>
-            <item>
-             <widget class="QPushButton" name="btnLeaveTable">
-              <property name="text">
-               <string>Leave</string>
-              </property>
-             </widget>
-            </item>
-            <item>
-             <widget class="QPushButton" name="btnOpenTable">
-              <property name="text">
-               <string>Show</string>
-              </property>
-             </widget>
-            </item>
-           </layout>
           </item>
          </layout>
         </widget>

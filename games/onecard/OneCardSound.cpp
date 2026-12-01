@@ -20,7 +20,7 @@
 
 #include "OneCardSound.h"
 
-#include "gui/settings/rsharesettings.h"
+#include "core/GameSettings.h"
 
 #include <QSoundEffect>
 #include <QUrl>
@@ -31,7 +31,6 @@ namespace {
 const char *const kFiles[OneCardSound::EffectCount] = {
 	"play", "action", "wild", "draw", "penalty", "turn", "one", "caught", "shuffle", "win", "lose"
 };
-const QString kGroup = QStringLiteral("RetroGames");
 const QString kKey = QStringLiteral("OneCardSound");
 }
 
@@ -44,7 +43,6 @@ OneCardSound *OneCardSound::instance()
 
 OneCardSound::OneCardSound() : QObject(nullptr)
 {
-	mEnabled = Settings->valueFromGroup(kGroup, kKey, true).toBool();
 	// Load everything up front: QSoundEffect decodes asynchronously.
 	for (int i = 0; i < EffectCount; ++i) {
 		mEffects[i] = new QSoundEffect(this);
@@ -53,15 +51,19 @@ OneCardSound::OneCardSound() : QObject(nullptr)
 	}
 }
 
+bool OneCardSound::enabled() const
+{
+	return GameSettings::sound(kKey);
+}
+
 void OneCardSound::setEnabled(bool enabled)
 {
-	mEnabled = enabled;
-	Settings->setValueToGroup(kGroup, kKey, enabled);
+	GameSettings::setSound(kKey, enabled);
 }
 
 void OneCardSound::play(Effect effect)
 {
-	if (!mEnabled || effect < 0 || effect >= EffectCount) return;
+	if (!enabled() || effect < 0 || effect >= EffectCount) return;
 	mEffects[effect]->play(); // restarts it if it is still playing
 }
 

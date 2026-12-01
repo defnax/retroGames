@@ -20,7 +20,7 @@
 
 #include "PokerSound.h"
 
-#include "gui/settings/rsharesettings.h"
+#include "core/GameSettings.h"
 
 #include <QSoundEffect>
 #include <QUrl>
@@ -31,7 +31,6 @@ namespace {
 const char *const kFiles[PokerSound::EffectCount] = {
 	"deal", "check", "chips", "raise", "fold", "allin", "card", "turn", "win", "lose"
 };
-const QString kGroup = QStringLiteral("RetroGames");
 const QString kKey = QStringLiteral("PokerSound");
 }
 
@@ -43,7 +42,6 @@ PokerSound *PokerSound::instance()
 
 PokerSound::PokerSound() : QObject(nullptr)
 {
-	mEnabled = Settings->valueFromGroup(kGroup, kKey, true).toBool();
 	for (int i = 0; i < EffectCount; ++i) {
 		mEffects[i] = new QSoundEffect(this);
 		mEffects[i]->setSource(QUrl(QStringLiteral("qrc:/games/poker/sounds/%1.wav").arg(QLatin1String(kFiles[i]))));
@@ -51,15 +49,19 @@ PokerSound::PokerSound() : QObject(nullptr)
 	}
 }
 
+bool PokerSound::enabled() const
+{
+	return GameSettings::sound(kKey);
+}
+
 void PokerSound::setEnabled(bool enabled)
 {
-	mEnabled = enabled;
-	Settings->setValueToGroup(kGroup, kKey, enabled);
+	GameSettings::setSound(kKey, enabled);
 }
 
 void PokerSound::play(Effect effect)
 {
-	if (mEnabled && effect >= 0 && effect < EffectCount) mEffects[effect]->play();
+	if (enabled() && effect >= 0 && effect < EffectCount) mEffects[effect]->play();
 }
 
 } // namespace poker

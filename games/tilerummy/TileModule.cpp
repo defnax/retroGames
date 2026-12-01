@@ -54,6 +54,7 @@ public:
 	int minPlayers() const override { return tilerummy::kMinPlayers; }
 	int maxPlayers() const override { return tilerummy::kMaxPlayers; }
 	bool supportsBots() const override { return true; }
+	QString soundSetting() const override { return QStringLiteral("TileRummySound"); }
 	int protocolVersion() const override { return 1; }
 
 	GameInstance *createInstance(GameSessionApi *session, QObject *parent) const override

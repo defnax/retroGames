@@ -66,7 +66,6 @@ IncomingInviteDialog::IncomingInviteDialog(const QString &sessionId, QWidget *pa
 	connect(ui->btnDecline, &QPushButton::clicked, this, &IncomingInviteDialog::decline);
 	connect(ui->btnLater, &QPushButton::clicked, this, &QDialog::reject);
 	connect(GameManager::instance(), &GameManager::invitationsChanged, this, &IncomingInviteDialog::checkStillValid);
-	QApplication::beep();
 }
 
 IncomingInviteDialog::~IncomingInviteDialog()

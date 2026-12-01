@@ -22,16 +22,19 @@
 #include "ui_RetroGamesPage.h"
 
 #include "gui/GameDebugDialog.h"
+#include "gui/GameSettingsDialog.h"
 
 #include "core/GameAvatar.h"
 #include "core/GameIdentity.h"
 #include "core/GameManager.h"
 #include "core/GameModule.h"
 #include "core/GameRegistry.h"
+#include "core/GameSettings.h"
 #include "core/GameTunnelService.h"
 #include "core/GamePlayers.h"
 #include "gui/IncomingInviteDialog.h"
 #include "gui/PlayerItemDelegate.h"
+#include "gui/RetroGamesUserNotify.h"
 
 #include "gui/settings/rsharesettings.h"
 
@@ -40,6 +43,7 @@
 #include <QClipboard>
 #include <QCoreApplication>
 #include <QFontMetricsF>
+#include <QHBoxLayout>
 #include <QHeaderView>
 #include <QLocale>
 #include <QMenu>
@@ -158,6 +162,10 @@ RetroGamesPage::RetroGamesPage(QWidget *parent)
     : MainPage(parent), ui(new Ui::RetroGamesPage)
 {
 	ui->setupUi(this);
+	connect(ui->btnSettings, &QPushButton::clicked, this, [this] {
+		GameSettingsDialog dlg(this);
+		dlg.exec();
+	});
 	connect(ui->btnDebug, &QPushButton::clicked, this, [this] { GameDebugDialog::showDialog(this); });
 	// Stretch comes from the panels' size policies in the .ui: games and new
 	// table keep their width, invitations and tables get the rest. The
@@ -181,8 +189,23 @@ RetroGamesPage::RetroGamesPage(QWidget *parent)
 	ui->treeContacts->sortByColumn(0, Qt::AscendingOrder);
 	mTunnelTimer.setInterval(1500);
 	connect(&mTunnelTimer, &QTimer::timeout, this, &RetroGamesPage::updateTunnelStates);
-	ui->treeInvites->header()->setSectionResizeMode(QHeaderView::ResizeToContents);
-	ui->treeTables->header()->setSectionResizeMode(QHeaderView::ResizeToContents);
+	// Columns can be resized by the user; the widths are kept. The last
+	// column holds the row's buttons and takes the remaining space.
+	struct HeaderSetup { QTreeWidget *tree; const char *key; QList<int> widths; };
+	for (const HeaderSetup &h : { HeaderSetup{ ui->treeInvites, "InvitesHeader", { 170, 170, 80 } },
+	                              HeaderSetup{ ui->treeTables, "TablesHeader", { 170, 260, 200 } } }) {
+		QHeaderView *header = h.tree->header();
+		header->setSectionResizeMode(QHeaderView::Interactive);
+		header->setStretchLastSection(true);
+		header->setSectionsMovable(false);
+		const QByteArray state = Settings->valueFromGroup(kSettingsGroup, h.key, QByteArray()).toByteArray();
+		if (state.isEmpty() || !header->restoreState(state))
+			for (int i = 0; i < h.widths.size(); ++i) header->resizeSection(i, h.widths.at(i));
+		const QString key = QString::fromLatin1(h.key);
+		connect(header, &QHeaderView::sectionResized, this, [header, key] {
+			Settings->setValueToGroup(kSettingsGroup, key, header->saveState());
+		});
+	}
 	ui->checkAllIds->setChecked(Settings->valueFromGroup(kSettingsGroup, "ShowAllIds", false).toBool());
 	const int iconHeight = int(QFontMetricsF(ui->treeInvites->font()).height() * 1.5);
 	ui->treeInvites->setIconSize(QSize(iconHeight, iconHeight));
@@ -228,12 +251,12 @@ RetroGamesPage::RetroGamesPage(QWidget *parent)
 	connect(ui->btnCreate, &QPushButton::clicked, this, [this] { createTable(true); });
 	connect(ui->btnPractice, &QPushButton::clicked, this, [this] { createTable(false); });
 
-	connect(ui->btnAcceptInvite, &QPushButton::clicked, this, &RetroGamesPage::acceptSelectedInvitation);
-	connect(ui->btnDeclineInvite, &QPushButton::clicked, this, &RetroGamesPage::declineSelectedInvitation);
-	connect(ui->treeInvites, &QTreeWidget::itemDoubleClicked, this, [this] { acceptSelectedInvitation(); });
-	connect(ui->btnOpenTable, &QPushButton::clicked, this, &RetroGamesPage::openSelectedTable);
-	connect(ui->btnLeaveTable, &QPushButton::clicked, this, &RetroGamesPage::leaveSelectedTable);
-	connect(ui->treeTables, &QTreeWidget::itemDoubleClicked, this, [this] { openSelectedTable(); });
+	connect(ui->treeInvites, &QTreeWidget::itemDoubleClicked, this, [this](QTreeWidgetItem *item) {
+		if (item) acceptInvitation(item->data(0, kIdRole).toString());
+	});
+	connect(ui->treeTables, &QTreeWidget::itemDoubleClicked, this, [this](QTreeWidgetItem *item) {
+		if (item) openTable(item->data(0, kIdRole).toString());
+	});
 
 	GameManager *manager = GameManager::instance();
 	connect(manager, &GameManager::invitationsChanged, this, &RetroGamesPage::refreshInvitations);
@@ -676,16 +699,54 @@ void RetroGamesPage::refreshInvitations()
 		if (m) item->setIcon(1, m->icon());
 		item->setText(2, inv.received.toString(QStringLiteral("HH:mm")));
 		item->setData(0, kIdRole, inv.sessionId);
+		const QString sid = inv.sessionId;
+		auto *join = new QPushButton(tr("Join"));
+		join->setToolTip(tr("Join the table"));
+		connect(join, &QPushButton::clicked, this, [this, sid] { later([this, sid] { acceptInvitation(sid); }); });
+		auto *decline = new QPushButton(tr("Decline"));
+		connect(decline, &QPushButton::clicked, this, [this, sid] { later([sid] { GameManager::instance()->declineInvitation(sid); }); });
+		ui->treeInvites->setItemWidget(item, kActionColumn, rowActions({ join, decline }));
 	}
 	const int n = ui->treeInvites->topLevelItemCount();
 	ui->groupInvites->setTitle(n ? tr("Invitations (%1)").arg(n) : tr("Invitations"));
-	ui->btnAcceptInvite->setEnabled(n > 0);
-	ui->btnDeclineInvite->setEnabled(n > 0);
+	if (n != mNotifyCount) {
+		mNotifyCount = n;
+		emit notifyCountChanged();   // counter on the RetroGames toolbar button
+	}
+}
+
+// A row button must not run code that rebuilds the list (and deletes the
+// button) while its own clicked() signal is still being delivered.
+void RetroGamesPage::later(std::function<void()> fn)
+{
+	QTimer::singleShot(0, this, std::move(fn));
+}
+
+QWidget *RetroGamesPage::rowActions(const QList<QPushButton *> &buttons)
+{
+	auto *box = new QWidget;
+	auto *layout = new QHBoxLayout(box);
+	layout->setContentsMargins(2, 1, 2, 1);
+	layout->setSpacing(4);
+	for (QPushButton *b : buttons) {
+		b->setAutoDefault(false);
+		b->setFocusPolicy(Qt::NoFocus);
+		layout->addWidget(b);
+	}
+	layout->addStretch();
+	return box;
+}
+
+UserNotify *RetroGamesPage::createUserNotify(QObject *parent)
+{
+	return new RetroGamesUserNotify(this, parent);
 }
 
 void RetroGamesPage::showInvitation(const QString &sessionId)
 {
 	if (mInviteDialogs.value(sessionId)) return;
+	if (GameSettings::inviteBeep()) QApplication::beep();
+	if (!GameSettings::invitePopup()) return;   // Settings: only in the Invitations list
 	auto *dlg = new IncomingInviteDialog(sessionId, nullptr);
 	mInviteDialogs.insert(sessionId, dlg);
 	connect(dlg, &QObject::destroyed, this, [this, sessionId] { mInviteDialogs.remove(sessionId); });
@@ -693,20 +754,11 @@ void RetroGamesPage::showInvitation(const QString &sessionId)
 	dlg->raise();
 }
 
-void RetroGamesPage::acceptSelectedInvitation()
+void RetroGamesPage::acceptInvitation(const QString &sessionId)
 {
-	QTreeWidgetItem *item = ui->treeInvites->currentItem();
-	if (!item && ui->treeInvites->topLevelItemCount() == 1) item = ui->treeInvites->topLevelItem(0);
-	if (!item) return;
 	QString error;
-	if (!GameManager::instance()->acceptInvitation(item->data(0, kIdRole).toString(), &error))
+	if (!GameManager::instance()->acceptInvitation(sessionId, &error))
 		QMessageBox::warning(this, tr("RetroGames"), error);
-}
-
-void RetroGamesPage::declineSelectedInvitation()
-{
-	QTreeWidgetItem *item = ui->treeInvites->currentItem();
-	if (item) GameManager::instance()->declineInvitation(item->data(0, kIdRole).toString());
 }
 
 void RetroGamesPage::refreshTables()
@@ -721,26 +773,23 @@ void RetroGamesPage::refreshTables()
 		item->setText(1, names.join(QStringLiteral(", ")));
 		item->setText(2, s->statusText());
 		item->setData(0, kIdRole, s->sessionId());
+		const QString sid = s->sessionId();
+		auto *show = new QPushButton(tr("Show"));
+		connect(show, &QPushButton::clicked, this, [this, sid] { later([this, sid] { openTable(sid); }); });
+		auto *leave = new QPushButton(tr("Leave"));
+		connect(leave, &QPushButton::clicked, this, [this, sid] { later([this, sid] { leaveTable(sid); }); });
+		ui->treeTables->setItemWidget(item, kActionColumn, rowActions({ show, leave }));
 	}
-	const bool any = ui->treeTables->topLevelItemCount() > 0;
-	ui->btnOpenTable->setEnabled(any);
-	ui->btnLeaveTable->setEnabled(any);
 }
 
-void RetroGamesPage::openSelectedTable()
+void RetroGamesPage::openTable(const QString &sid)
 {
-	QTreeWidgetItem *item = ui->treeTables->currentItem();
-	if (!item) return;
-	const QString sid = item->data(0, kIdRole).toString();
 	for (GameSession *s : GameManager::instance()->sessions())
 		if (s->sessionId() == sid) s->showWindow();
 }
 
-void RetroGamesPage::leaveSelectedTable()
+void RetroGamesPage::leaveTable(const QString &sid)
 {
-	QTreeWidgetItem *item = ui->treeTables->currentItem();
-	if (!item) return;
-	const QString sid = item->data(0, kIdRole).toString();
 	for (GameSession *s : GameManager::instance()->sessions()) {
 		if (s->sessionId() != sid) continue;
 		if (QMessageBox::question(this, tr("RetroGames"), tr("Leave this table?")) == QMessageBox::Yes)

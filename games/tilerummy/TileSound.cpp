@@ -20,7 +20,7 @@
 
 #include "TileSound.h"
 
-#include "gui/settings/rsharesettings.h"
+#include "core/GameSettings.h"
 
 #include <QSoundEffect>
 #include <QUrl>
@@ -31,7 +31,6 @@ namespace {
 const char *const kFiles[TileSound::EffectCount] = {
 	"pick", "place", "draw", "play", "invalid", "penalty", "turn", "shuffle", "win", "lose"
 };
-const QString kGroup = QStringLiteral("RetroGames");
 const QString kKey = QStringLiteral("TileRummySound");
 }
 
@@ -43,7 +42,6 @@ TileSound *TileSound::instance()
 
 TileSound::TileSound() : QObject(nullptr)
 {
-	mEnabled = Settings->valueFromGroup(kGroup, kKey, true).toBool();
 	for (int i = 0; i < EffectCount; ++i) {
 		mEffects[i] = new QSoundEffect(this);
 		mEffects[i]->setSource(QUrl(QStringLiteral("qrc:/games/tilerummy/sounds/%1.wav").arg(QLatin1String(kFiles[i]))));
@@ -51,15 +49,19 @@ TileSound::TileSound() : QObject(nullptr)
 	}
 }
 
+bool TileSound::enabled() const
+{
+	return GameSettings::sound(kKey);
+}
+
 void TileSound::setEnabled(bool enabled)
 {
-	mEnabled = enabled;
-	Settings->setValueToGroup(kGroup, kKey, enabled);
+	GameSettings::setSound(kKey, enabled);
 }
 
 void TileSound::play(Effect effect)
 {
-	if (mEnabled && effect >= 0 && effect < EffectCount) mEffects[effect]->play();
+	if (enabled() && effect >= 0 && effect < EffectCount) mEffects[effect]->play();
 }
 
 } // namespace tilerummy

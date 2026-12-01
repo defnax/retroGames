@@ -19,6 +19,7 @@
  *******************************************************************************/
 
 #include "core/GamePlayers.h"
+#include "core/GameSettings.h"
 
 #include "gui/settings/rsharesettings.h"
 
@@ -137,6 +138,7 @@ void GamePlayers::recordGame(const QString &rawId, const QString &name)
 	if (!validId(id)) return;
 	int i = indexOf(id);
 	if (i < 0) {
+		if (!GameSettings::autoAddPlayers()) return;   // only keep track of saved players
 		SavedPlayer p;
 		p.id = id;
 		p.added = QDateTime::currentDateTime();

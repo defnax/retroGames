@@ -20,7 +20,7 @@
 
 #include "HeartsSound.h"
 
-#include "gui/settings/rsharesettings.h"
+#include "core/GameSettings.h"
 
 #include <QSoundEffect>
 #include <QUrl>
@@ -31,7 +31,6 @@ namespace {
 const char *const kFiles[HeartsSound::EffectCount] = {
 	"play", "select", "trick", "shuffle", "broken", "queen", "moon", "turn", "win", "lose"
 };
-const QString kGroup = QStringLiteral("RetroGames");
 const QString kKey = QStringLiteral("HeartsSound");
 }
 
@@ -43,7 +42,6 @@ HeartsSound *HeartsSound::instance()
 
 HeartsSound::HeartsSound() : QObject(nullptr)
 {
-	mEnabled = Settings->valueFromGroup(kGroup, kKey, true).toBool();
 	for (int i = 0; i < EffectCount; ++i) {
 		mEffects[i] = new QSoundEffect(this);
 		mEffects[i]->setSource(QUrl(QStringLiteral("qrc:/games/hearts/sounds/%1.wav").arg(QLatin1String(kFiles[i]))));
@@ -51,15 +49,19 @@ HeartsSound::HeartsSound() : QObject(nullptr)
 	}
 }
 
+bool HeartsSound::enabled() const
+{
+	return GameSettings::sound(kKey);
+}
+
 void HeartsSound::setEnabled(bool enabled)
 {
-	mEnabled = enabled;
-	Settings->setValueToGroup(kGroup, kKey, enabled);
+	GameSettings::setSound(kKey, enabled);
 }
 
 void HeartsSound::play(Effect effect)
 {
-	if (mEnabled && effect >= 0 && effect < EffectCount) mEffects[effect]->play();
+	if (enabled() && effect >= 0 && effect < EffectCount) mEffects[effect]->play();
 }
 
 } // namespace hearts

@@ -20,7 +20,7 @@
 
 #include "RummySound.h"
 
-#include "gui/settings/rsharesettings.h"
+#include "core/GameSettings.h"
 
 #include <QSoundEffect>
 #include <QUrl>
@@ -31,7 +31,6 @@ namespace {
 const char *const kFiles[RummySound::EffectCount] = {
 	"draw", "select", "meld", "layoff", "discard", "shuffle", "turn", "rummy", "win", "lose"
 };
-const QString kGroup = QStringLiteral("RetroGames");
 const QString kKey = QStringLiteral("RummySound");
 }
 
@@ -43,7 +42,6 @@ RummySound *RummySound::instance()
 
 RummySound::RummySound() : QObject(nullptr)
 {
-	mEnabled = Settings->valueFromGroup(kGroup, kKey, true).toBool();
 	for (int i = 0; i < EffectCount; ++i) {
 		mEffects[i] = new QSoundEffect(this);
 		mEffects[i]->setSource(QUrl(QStringLiteral("qrc:/games/rummy/sounds/%1.wav").arg(QLatin1String(kFiles[i]))));
@@ -51,15 +49,19 @@ RummySound::RummySound() : QObject(nullptr)
 	}
 }
 
+bool RummySound::enabled() const
+{
+	return GameSettings::sound(kKey);
+}
+
 void RummySound::setEnabled(bool enabled)
 {
-	mEnabled = enabled;
-	Settings->setValueToGroup(kGroup, kKey, enabled);
+	GameSettings::setSound(kKey, enabled);
 }
 
 void RummySound::play(Effect effect)
 {
-	if (mEnabled && effect >= 0 && effect < EffectCount) mEffects[effect]->play();
+	if (enabled() && effect >= 0 && effect < EffectCount) mEffects[effect]->play();
 }
 
 } // namespace rummy
