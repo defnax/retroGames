@@ -36,6 +36,8 @@ bool onlyMyPlayers();             // decline invitations from people not in "My 
 void setOnlyMyPlayers(bool on);
 bool autoAddPlayers();            // add the people you play with to "My players"
 void setAutoAddPlayers(bool on);
+bool tableDebug();                // "Debug…" button on the game tables (off by default)
+void setTableDebug(bool on);
 
 // Sound effects of one game; key = GameModule::soundSetting().
 bool sound(const QString &key);

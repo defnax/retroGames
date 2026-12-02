@@ -45,6 +45,8 @@ bool onlyMyPlayers() { return get(QStringLiteral("InvitesOnlyFromMyPlayers"), fa
 void setOnlyMyPlayers(bool on) { set(QStringLiteral("InvitesOnlyFromMyPlayers"), on); }
 bool autoAddPlayers() { return get(QStringLiteral("AutoAddPlayers"), true); }
 void setAutoAddPlayers(bool on) { set(QStringLiteral("AutoAddPlayers"), on); }
+bool tableDebug() { return get(QStringLiteral("TableDebugButton"), false); }
+void setTableDebug(bool on) { set(QStringLiteral("TableDebugButton"), on); }
 
 bool sound(const QString &key) { return key.isEmpty() || get(key, true); }
 void setSound(const QString &key, bool on) { if (!key.isEmpty()) set(key, on); }

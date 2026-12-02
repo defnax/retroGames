@@ -21,7 +21,10 @@
 #include "gui/GameWindow.h"
 #include "ui_GameWindow.h"
 
+#include "core/GameSettings.h"
+
 #include <QCloseEvent>
+#include <QEvent>
 #include <QGraphicsDropShadowEffect>
 #include <QHBoxLayout>
 #include <QLabel>
@@ -53,12 +56,22 @@ GameWindow::GameWindow(QWidget *parent)
 	mDotsTimer.start();
 	connect(ui->btnStart, &QPushButton::clicked, this, &GameWindow::startClicked);
 	connect(ui->btnDebug, &QPushButton::clicked, this, &GameWindow::debugClicked);
+	ui->btnDebug->setVisible(GameSettings::tableDebug());
 	connect(ui->btnLeave, &QPushButton::clicked, this, &QWidget::close);
 }
 
 GameWindow::~GameWindow()
 {
 	delete ui;
+}
+
+void GameWindow::changeEvent(QEvent *event)
+{
+	// Settings may have changed while the table was open: the "Debug…"
+	// button follows them when the window becomes active again.
+	if (event->type() == QEvent::ActivationChange && isActiveWindow())
+		ui->btnDebug->setVisible(GameSettings::tableDebug());
+	QWidget::changeEvent(event);
 }
 
 void GameWindow::setTitle(const QString &title)

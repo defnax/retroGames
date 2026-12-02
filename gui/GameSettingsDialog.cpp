@@ -27,6 +27,8 @@
 #include "games/common/CardAppearanceDialog.h"
 #include "games/common/PlayingCards.h"
 
+#include "gui/settings/rsharesettings.h"
+
 namespace {
 const int kKeyRole = Qt::UserRole + 1;
 }
@@ -39,6 +41,7 @@ GameSettingsDialog::GameSettingsDialog(QWidget *parent)
 	ui->checkBeep->setChecked(GameSettings::inviteBeep());
 	ui->checkOnlyMyPlayers->setChecked(GameSettings::onlyMyPlayers());
 	ui->checkAutoAdd->setChecked(GameSettings::autoAddPlayers());
+	ui->checkTableDebug->setChecked(GameSettings::tableDebug());
 
 	// One switch per game that has sounds.
 	for (const GameModule *m : GameRegistry::instance().modules()) {
@@ -49,7 +52,9 @@ GameSettingsDialog::GameSettingsDialog(QWidget *parent)
 		item->setCheckState(GameSettings::sound(key) ? Qt::Checked : Qt::Unchecked);
 		item->setData(kKeyRole, key);
 	}
-	ui->groupSounds->setVisible(ui->listSounds->count() > 0);
+	// No game with sounds: no "Sounds" category.
+	if (ui->listSounds->count() == 0)
+		ui->listCategories->item(ui->stackedPages->indexOf(ui->pageSounds))->setHidden(true);
 	connect(ui->btnSoundsAll, &QPushButton::clicked, this, [this] { setAllSounds(true); });
 	connect(ui->btnSoundsNone, &QPushButton::clicked, this, [this] { setAllSounds(false); });
 
@@ -57,6 +62,16 @@ GameSettingsDialog::GameSettingsDialog(QWidget *parent)
 		playingcards::loadStyle();
 		playingcards::CardAppearanceDialog dlg(this);
 		if (dlg.exec() == QDialog::Accepted) playingcards::saveStyle();
+	});
+
+	// The list on the left switches the pages (connection in the .ui); the
+	// last category shown is opened again.
+	int row = Settings->valueFromGroup(QStringLiteral("RetroGames"), QStringLiteral("SettingsPage"), 0).toInt();
+	if (row < 0 || row >= ui->listCategories->count() || ui->listCategories->item(row)->isHidden()) row = 0;
+	ui->listCategories->setCurrentRow(row);
+	ui->stackedPages->setCurrentIndex(row);
+	connect(ui->listCategories, &QListWidget::currentRowChanged, this, [](int r) {
+		if (r >= 0) Settings->setValueToGroup(QStringLiteral("RetroGames"), QStringLiteral("SettingsPage"), r);
 	});
 }
 
@@ -77,6 +92,7 @@ void GameSettingsDialog::accept()
 	GameSettings::setInviteBeep(ui->checkBeep->isChecked());
 	GameSettings::setOnlyMyPlayers(ui->checkOnlyMyPlayers->isChecked());
 	GameSettings::setAutoAddPlayers(ui->checkAutoAdd->isChecked());
+	GameSettings::setTableDebug(ui->checkTableDebug->isChecked());
 	for (int i = 0; i < ui->listSounds->count(); ++i) {
 		const QListWidgetItem *item = ui->listSounds->item(i);
 		GameSettings::setSound(item->data(kKeyRole).toString(), item->checkState() == Qt::Checked);

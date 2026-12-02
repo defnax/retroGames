@@ -63,13 +63,15 @@ public:
 
 signals:
 	void startClicked();
-	// "Debug…" button: open the debug window of this table.
+	// "Debug…" button (only shown when enabled in Settings): open the debug
+	// window of this table.
 	void debugClicked();
 	// The user closed the window (it deletes itself right after).
 	void closing();
 
 protected:
 	void closeEvent(QCloseEvent *event) override;
+	void changeEvent(QEvent *event) override;
 
 private:
 	void animateWaiting();

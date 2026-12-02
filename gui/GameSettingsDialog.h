@@ -18,8 +18,9 @@
  *                                                                             *
  *******************************************************************************/
 
-// "Settings…" of the RetroGames page (layout in GameSettingsDialog.ui):
-// invitations, players, the sound switch of every game, card appearance.
+// "Settings…" of the RetroGames page (layout in GameSettingsDialog.ui): a
+// category list on the left (General, Players, Sounds, Cards) switches
+// the pages of a stacked widget.
 // Changes are saved when the dialog is accepted.
 
 #pragma once

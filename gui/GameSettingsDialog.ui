@@ -1,4 +1,4 @@
-<?xml version="1.0" ?>
+<?xml version="1.0" encoding="UTF-8"?>
 <ui version="4.0">
  <class>GameSettingsDialog</class>
  <widget class="QDialog" name="GameSettingsDialog">
@@ -6,188 +6,376 @@
    <rect>
     <x>0</x>
     <y>0</y>
-    <width>480</width>
-    <height>560</height>
+    <width>620</width>
+    <height>440</height>
    </rect>
   </property>
   <property name="windowTitle">
-   <string>RetroGames – Settings</string>
+   <string>RetroGames Settings</string>
   </property>
   <layout class="QVBoxLayout" name="mainLayout">
-   <property name="spacing">
-    <number>10</number>
-   </property>
-   <property name="leftMargin">
-    <number>14</number>
-   </property>
-   <property name="topMargin">
-    <number>14</number>
-   </property>
-   <property name="rightMargin">
-    <number>14</number>
-   </property>
-   <property name="bottomMargin">
-    <number>14</number>
-   </property>
    <item>
-    <widget class="QGroupBox" name="groupInvites">
-     <property name="title">
-      <string>Invitations</string>
-     </property>
-     <layout class="QVBoxLayout" name="invitesLayout">
+    <layout class="QHBoxLayout" name="bodyLayout">
+     <item>
+      <widget class="QListWidget" name="listCategories">
+       <property name="sizePolicy">
+        <sizepolicy hsizetype="Fixed" vsizetype="Expanding">
+         <horstretch>0</horstretch>
+         <verstretch>0</verstretch>
+        </sizepolicy>
+       </property>
+       <property name="minimumSize">
+        <size>
+         <width>140</width>
+         <height>0</height>
+        </size>
+       </property>
+       <property name="maximumSize">
+        <size>
+         <width>140</width>
+         <height>16777215</height>
+        </size>
+       </property>
       <item>
-       <widget class="QCheckBox" name="checkPopup">
-        <property name="text">
-         <string>Show a window when an invitation arrives</string>
-        </property>
-       </widget>
+       <property name="text">
+        <string>General</string>
+       </property>
       </item>
       <item>
-       <widget class="QCheckBox" name="checkBeep">
-        <property name="text">
-         <string>Beep when an invitation arrives</string>
-        </property>
-       </widget>
+       <property name="text">
+        <string>Players</string>
+       </property>
       </item>
       <item>
-       <widget class="QCheckBox" name="checkOnlyMyPlayers">
-        <property name="text">
-         <string>Only accept invitations from "My players"</string>
-        </property>
-        <property name="toolTip">
-         <string>Invitations from anybody else are declined automatically</string>
-        </property>
-       </widget>
+       <property name="text">
+        <string>Sounds</string>
+       </property>
       </item>
       <item>
-       <widget class="QLabel" name="labelOnlyHint">
-        <property name="text">
-         <string>Others are declined automatically, the host sees a bot in that seat.</string>
-        </property>
-        <property name="wordWrap">
-         <bool>true</bool>
-        </property>
-        <property name="styleSheet">
-         <string notr="true">color: gray; margin-left: 22px;</string>
-        </property>
-       </widget>
+       <property name="text">
+        <string>Cards</string>
+       </property>
       </item>
-     </layout>
-    </widget>
-   </item>
-   <item>
-    <widget class="QGroupBox" name="groupPlayers">
-     <property name="title">
-      <string>Players</string>
-     </property>
-     <layout class="QVBoxLayout" name="playersLayout">
-      <item>
-       <widget class="QCheckBox" name="checkAutoAdd">
-        <property name="text">
-         <string>Add the people I play with to "My players" automatically</string>
+     </widget>
+     </item>
+     <item>
+      <widget class="QStackedWidget" name="stackedPages">
+      <widget class="QWidget" name="pageGeneral">
+       <layout class="QVBoxLayout" name="pageGeneralLayout">
+        <property name="leftMargin">
+         <number>12</number>
         </property>
-       </widget>
-      </item>
-     </layout>
-    </widget>
-   </item>
-   <item>
-    <widget class="QGroupBox" name="groupSounds">
-     <property name="title">
-      <string>Sound effects</string>
-     </property>
-     <layout class="QVBoxLayout" name="soundsLayout">
-      <item>
-       <widget class="QListWidget" name="listSounds">
-        <property name="iconSize">
-         <size>
-          <width>24</width>
-          <height>24</height>
-         </size>
+        <property name="topMargin">
+         <number>0</number>
         </property>
-        <property name="minimumSize">
-         <size>
-          <width>0</width>
-          <height>150</height>
-         </size>
+        <property name="rightMargin">
+         <number>0</number>
         </property>
-       </widget>
-      </item>
-      <item>
-       <layout class="QHBoxLayout" name="soundButtons">
-        <property name="spacing">
-         <number>6</number>
+        <property name="bottomMargin">
+         <number>0</number>
         </property>
         <item>
-         <widget class="QPushButton" name="btnSoundsAll">
+         <widget class="QLabel" name="titleGeneral">
           <property name="text">
-           <string>All on</string>
+           <string>General</string>
+          </property>
+          <property name="styleSheet">
+           <string notr="true">font-size: 14pt; font-weight: bold;</string>
           </property>
          </widget>
         </item>
         <item>
-         <widget class="QPushButton" name="btnSoundsNone">
+         <widget class="QCheckBox" name="checkPopup">
           <property name="text">
-           <string>All off</string>
+           <string>Show a window when an invitation arrives</string>
           </property>
          </widget>
         </item>
         <item>
-         <spacer name="soundSpacer">
+         <widget class="QLabel" name="labelPopupHint">
+          <property name="text">
+           <string>Without the window, new invitations are counted on the RetroGames button and listed on the page.</string>
+          </property>
+          <property name="wordWrap">
+           <bool>true</bool>
+          </property>
+          <property name="styleSheet">
+           <string notr="true">color: gray; margin-left: 22px;</string>
+          </property>
+         </widget>
+        </item>
+        <item>
+         <widget class="QCheckBox" name="checkBeep">
+          <property name="text">
+           <string>Beep when an invitation arrives</string>
+          </property>
+         </widget>
+        </item>
+        <item>
+         <widget class="QCheckBox" name="checkOnlyMyPlayers">
+          <property name="text">
+           <string>Only accept invitations from &quot;My players&quot;</string>
+          </property>
+          <property name="toolTip">
+           <string>Invitations from anybody else are declined automatically</string>
+          </property>
+         </widget>
+        </item>
+        <item>
+         <widget class="QLabel" name="labelOnlyHint">
+          <property name="text">
+           <string>Others are declined automatically, the host sees a bot in that seat.</string>
+          </property>
+          <property name="wordWrap">
+           <bool>true</bool>
+          </property>
+          <property name="styleSheet">
+           <string notr="true">color: gray; margin-left: 22px;</string>
+          </property>
+         </widget>
+        </item>
+        <item>
+         <widget class="QGroupBox" name="groupDebug">
+          <property name="title">
+           <string>Debug</string>
+          </property>
+          <layout class="QVBoxLayout" name="debugLayout">
+           <item>
+            <widget class="QCheckBox" name="checkTableDebug">
+             <property name="text">
+              <string>Show the &quot;Debug…&quot; button on game tables</string>
+             </property>
+             <property name="toolTip">
+              <string>Opens the debug window of a table: its packets, tunnels and game state</string>
+             </property>
+            </widget>
+           </item>
+          </layout>
+         </widget>
+        </item>
+        <item>
+         <spacer name="spacerGeneral">
           <property name="orientation">
-           <enum>Qt::Horizontal</enum>
+           <enum>Qt::Vertical</enum>
           </property>
           <property name="sizeHint" stdset="0">
            <size>
-            <width>10</width>
-            <height>10</height>
+            <width>20</width>
+            <height>40</height>
            </size>
           </property>
          </spacer>
         </item>
        </layout>
-      </item>
-     </layout>
-    </widget>
-   </item>
-   <item>
-    <widget class="QGroupBox" name="groupCards">
-     <property name="title">
-      <string>Cards</string>
-     </property>
-     <layout class="QHBoxLayout" name="cardsLayout">
-      <item>
-       <widget class="QLabel" name="labelCards">
-        <property name="text">
-         <string>Card back, card faces and table cloth of the card games.</string>
+      </widget>
+      <widget class="QWidget" name="pagePlayers">
+       <layout class="QVBoxLayout" name="pagePlayersLayout">
+        <property name="leftMargin">
+         <number>12</number>
         </property>
-        <property name="wordWrap">
-         <bool>true</bool>
+        <property name="topMargin">
+         <number>0</number>
         </property>
-       </widget>
-      </item>
-      <item>
-       <widget class="QPushButton" name="btnCards">
-        <property name="text">
-         <string>Card appearance…</string>
+        <property name="rightMargin">
+         <number>0</number>
         </property>
-       </widget>
-      </item>
-     </layout>
-    </widget>
-   </item>
-   <item>
-    <spacer name="dialogSpacer">
-     <property name="orientation">
-      <enum>Qt::Vertical</enum>
-     </property>
-     <property name="sizeHint" stdset="0">
-      <size>
-       <width>20</width>
-       <height>10</height>
-      </size>
-     </property>
-    </spacer>
+        <property name="bottomMargin">
+         <number>0</number>
+        </property>
+        <item>
+         <widget class="QLabel" name="titlePlayers">
+          <property name="text">
+           <string>Players</string>
+          </property>
+          <property name="styleSheet">
+           <string notr="true">font-size: 14pt; font-weight: bold;</string>
+          </property>
+         </widget>
+        </item>
+        <item>
+         <widget class="QCheckBox" name="checkAutoAdd">
+          <property name="text">
+           <string>Add the people I play with to &quot;My players&quot; automatically</string>
+          </property>
+         </widget>
+        </item>
+        <item>
+         <spacer name="spacerPlayers">
+          <property name="orientation">
+           <enum>Qt::Vertical</enum>
+          </property>
+          <property name="sizeHint" stdset="0">
+           <size>
+            <width>20</width>
+            <height>40</height>
+           </size>
+          </property>
+         </spacer>
+        </item>
+       </layout>
+      </widget>
+      <widget class="QWidget" name="pageSounds">
+       <layout class="QVBoxLayout" name="pageSoundsLayout">
+        <property name="leftMargin">
+         <number>12</number>
+        </property>
+        <property name="topMargin">
+         <number>0</number>
+        </property>
+        <property name="rightMargin">
+         <number>0</number>
+        </property>
+        <property name="bottomMargin">
+         <number>0</number>
+        </property>
+        <item>
+         <widget class="QLabel" name="titleSounds">
+          <property name="text">
+           <string>Sounds</string>
+          </property>
+          <property name="styleSheet">
+           <string notr="true">font-size: 14pt; font-weight: bold;</string>
+          </property>
+         </widget>
+        </item>
+        <item>
+         <widget class="QLabel" name="labelSoundsHint">
+          <property name="text">
+           <string>Sound effects of each game.</string>
+          </property>
+          <property name="wordWrap">
+           <bool>true</bool>
+          </property>
+          <property name="styleSheet">
+           <string notr="true">color: gray;</string>
+          </property>
+         </widget>
+        </item>
+        <item>
+         <widget class="QListWidget" name="listSounds">
+          <property name="iconSize">
+           <size>
+            <width>24</width>
+            <height>24</height>
+           </size>
+          </property>
+         </widget>
+        </item>
+        <item>
+         <layout class="QHBoxLayout" name="soundButtons">
+          <property name="spacing">
+           <number>6</number>
+          </property>
+          <item>
+           <widget class="QPushButton" name="btnSoundsAll">
+            <property name="text">
+             <string>All on</string>
+            </property>
+           </widget>
+          </item>
+          <item>
+           <widget class="QPushButton" name="btnSoundsNone">
+            <property name="text">
+             <string>All off</string>
+            </property>
+           </widget>
+          </item>
+          <item>
+           <spacer name="soundSpacer">
+            <property name="orientation">
+             <enum>Qt::Horizontal</enum>
+            </property>
+            <property name="sizeHint" stdset="0">
+             <size>
+              <width>10</width>
+              <height>10</height>
+             </size>
+            </property>
+           </spacer>
+          </item>
+         </layout>
+        </item>
+       </layout>
+      </widget>
+      <widget class="QWidget" name="pageCards">
+       <layout class="QVBoxLayout" name="pageCardsLayout">
+        <property name="leftMargin">
+         <number>12</number>
+        </property>
+        <property name="topMargin">
+         <number>0</number>
+        </property>
+        <property name="rightMargin">
+         <number>0</number>
+        </property>
+        <property name="bottomMargin">
+         <number>0</number>
+        </property>
+        <item>
+         <widget class="QLabel" name="titleCards">
+          <property name="text">
+           <string>Cards</string>
+          </property>
+          <property name="styleSheet">
+           <string notr="true">font-size: 14pt; font-weight: bold;</string>
+          </property>
+         </widget>
+        </item>
+        <item>
+         <widget class="QLabel" name="labelCards">
+          <property name="text">
+           <string>Card back, card faces and table cloth of the card games (One Card, Hearts, Rummy, Poker).</string>
+          </property>
+          <property name="wordWrap">
+           <bool>true</bool>
+          </property>
+          <property name="styleSheet">
+           <string notr="true">color: gray;</string>
+          </property>
+         </widget>
+        </item>
+        <item>
+         <layout class="QHBoxLayout" name="cardsButtons">
+          <item>
+           <widget class="QPushButton" name="btnCards">
+            <property name="text">
+             <string>Card appearance…</string>
+            </property>
+           </widget>
+          </item>
+          <item>
+           <spacer name="cardsSpacer">
+            <property name="orientation">
+             <enum>Qt::Horizontal</enum>
+            </property>
+            <property name="sizeHint" stdset="0">
+             <size>
+              <width>10</width>
+              <height>10</height>
+             </size>
+            </property>
+           </spacer>
+          </item>
+         </layout>
+        </item>
+        <item>
+         <spacer name="spacerCards">
+          <property name="orientation">
+           <enum>Qt::Vertical</enum>
+          </property>
+          <property name="sizeHint" stdset="0">
+           <size>
+            <width>20</width>
+            <height>40</height>
+           </size>
+          </property>
+         </spacer>
+        </item>
+       </layout>
+      </widget>
+      </widget>
+     </item>
+    </layout>
    </item>
    <item>
     <widget class="QDialogButtonBox" name="buttonBox">
@@ -211,6 +399,12 @@
    <signal>rejected()</signal>
    <receiver>GameSettingsDialog</receiver>
    <slot>reject()</slot>
+  </connection>
+  <connection>
+   <sender>listCategories</sender>
+   <signal>currentRowChanged(int)</signal>
+   <receiver>stackedPages</receiver>
+   <slot>setCurrentIndex(int)</slot>
   </connection>
  </connections>
 </ui>
