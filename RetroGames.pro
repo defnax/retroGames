@@ -17,6 +17,19 @@ greaterThan(QT_MAJOR_VERSION, 4) {
 	QT += widgets
 }
 
+############################ RetroGames own version ##############################
+# Version numbers are in retrogames_version.h.in; the git commit is read here.
+RETROGAMES_GIT_REV = 0000000
+exists($$PWD/.git/HEAD) {
+	RETROGAMES_GIT_SHA = $$cat($$PWD/.git/HEAD)
+	contains(RETROGAMES_GIT_SHA, "ref:"): RETROGAMES_GIT_SHA = $$cat($$PWD/.git/$$last(RETROGAMES_GIT_SHA))
+	!isEmpty(RETROGAMES_GIT_SHA): RETROGAMES_GIT_REV = $$str_member($$RETROGAMES_GIT_SHA, 0, 6)
+	# re-run qmake on the next "make" after a commit, pull or checkout
+	QMAKE_INTERNAL_INCLUDED_FILES += $$PWD/.git/HEAD $$PWD/.git/logs/HEAD
+}
+QMAKE_SUBSTITUTES += retrogames_version.h.in
+INCLUDEPATH += $$OUT_PWD
+
 CONFIG += qt uic qrc resources c++17
 DESTDIR = lib
 TARGET = RetroGames

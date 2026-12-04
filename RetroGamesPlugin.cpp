@@ -34,6 +34,8 @@
 
 #include <retroshare/rsversion.h>
 
+#include "retrogames_version.h"   // generated from retrogames_version.h.in
+
 #ifdef _WIN32
 #  ifndef NOMINMAX
 #    define NOMINMAX
@@ -92,10 +94,13 @@ RetroGamesPlugin::~RetroGamesPlugin()
 
 void RetroGamesPlugin::getPluginVersion(int &major, int &minor, int &build, int &svn_rev) const
 {
-	major = RS_MAJOR_VERSION;
-	minor = RS_MINOR_VERSION;
-	build = RS_MINI_VERSION;
-	svn_rev = abs(atoi(RS_EXTRA_VERSION));
+	// RetroGames' own version (retrogames_version.h.in); svn_rev is the first
+	// 7 hex digits of the git commit. RETROSHARE_PLUGIN_revision above stays
+	// the RetroShare one: it is the load compatibility check.
+	major = RETROGAMES_VERSION_MAJOR;
+	minor = RETROGAMES_VERSION_MINOR;
+	build = RETROGAMES_VERSION_BUILD;
+	svn_rev = RETROGAMES_GIT_REV_NUM;
 }
 
 void RetroGamesPlugin::setInterfaces(RsPlugInInterfaces &interfaces)
@@ -142,6 +147,10 @@ QDialog *RetroGamesPlugin::qt_about_page() const
 		for (const GameModule *m : GameRegistry::instance().modules())
 			text += QStringLiteral("<li><b>%1</b> – %2</li>").arg(m->name().toHtmlEscaped(), m->description().toHtmlEscaped());
 		text += QStringLiteral("</ul>");
+		text += QObject::tr("<p>Version %1.%2.%3 (commit %4)</p>")
+		        .arg(RETROGAMES_VERSION_MAJOR).arg(RETROGAMES_VERSION_MINOR)
+		        .arg(RETROGAMES_VERSION_BUILD)
+		        .arg(RETROGAMES_GIT_REV_NUM, 7, 16, QChar('0'));
 		about->setWindowTitle(QObject::tr("About RetroGames"));
 		about->setText(text);
 		about->setStandardButtons(QMessageBox::Ok);

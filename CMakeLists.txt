@@ -101,6 +101,24 @@ include(games/tilerummy/tilerummy.cmake)
 
 ################################### BUILD ##########################################
 
+# --- RetroGames own version (numbers in retrogames_version.h.in) -------------
+set(RETROGAMES_GIT_REV 0000000)
+find_package(Git QUIET)
+if(GIT_FOUND AND EXISTS "${CMAKE_CURRENT_SOURCE_DIR}/.git/HEAD")
+    execute_process(COMMAND "${GIT_EXECUTABLE}" rev-parse --short=7 HEAD
+                    WORKING_DIRECTORY "${CMAKE_CURRENT_SOURCE_DIR}"
+                    OUTPUT_VARIABLE RETROGAMES_GIT_REV OUTPUT_STRIP_TRAILING_WHITESPACE)
+    # re-run CMake after a commit, pull or checkout
+    set_property(DIRECTORY APPEND PROPERTY CMAKE_CONFIGURE_DEPENDS
+                 "${CMAKE_CURRENT_SOURCE_DIR}/.git/HEAD" "${CMAKE_CURRENT_SOURCE_DIR}/.git/logs/HEAD")
+endif()
+# The template uses qmake's $$RETROGAMES_GIT_REV syntax
+file(READ "${CMAKE_CURRENT_SOURCE_DIR}/retrogames_version.h.in" RETROGAMES_VERSION_H)
+string(REPLACE "$$RETROGAMES_GIT_REV" "${RETROGAMES_GIT_REV}" RETROGAMES_VERSION_H "${RETROGAMES_VERSION_H}")
+file(WRITE "${CMAKE_CURRENT_BINARY_DIR}/retrogames_version.h.tmp" "${RETROGAMES_VERSION_H}")
+configure_file("${CMAKE_CURRENT_BINARY_DIR}/retrogames_version.h.tmp"
+               "${CMAKE_CURRENT_BINARY_DIR}/retrogames_version.h" COPYONLY)
+
 set_target_properties(RetroGames PROPERTIES
     PREFIX "lib"
     LIBRARY_OUTPUT_DIRECTORY "${CMAKE_BINARY_DIR}/plugins"
@@ -176,6 +194,7 @@ endif()
 # and the promoted widgets in the .ui files use those paths too.
 target_include_directories(RetroGames PRIVATE
     ${CMAKE_CURRENT_SOURCE_DIR}
+    ${CMAKE_CURRENT_BINARY_DIR}   # generated retrogames_version.h
     ${RS_SUPERPROJECT_ROOT}/libretroshare/src
     ${RS_SUPERPROJECT_ROOT}/retroshare-gui/src
     ${RS_SUPERPROJECT_ROOT}/retroshare-gui/src/gui

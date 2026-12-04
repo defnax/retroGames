@@ -8,3 +8,6 @@ Makefile*
 object_script.*
 tests/onecard_test
 tests/onecard_test.exe
+
+# Generated from retrogames_version.h.in (in-source builds)
+retrogames_version.h
