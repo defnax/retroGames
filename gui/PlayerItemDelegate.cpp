@@ -32,11 +32,14 @@ constexpr int kRowHeight = 56;
 constexpr int kTick = 20;
 constexpr int kAvatar = 40;
 
-QColor mix(const QColor &a, const QColor &b, qreal t)
+// The same colour, see-through. Rows are painted as translucent tints over
+// whatever the list's background is: RetroShare's dark and light styles are
+// style sheets, so the palette's Base colour is not the colour on screen
+// (it stays white under the dark style).
+QColor alpha(QColor c, qreal a)
 {
-	return QColor::fromRgbF(a.redF() * (1 - t) + b.redF() * t,
-	                        a.greenF() * (1 - t) + b.greenF() * t,
-	                        a.blueF() * (1 - t) + b.blueF() * t);
+	c.setAlphaF(a);
+	return c;
 }
 }
 
@@ -54,8 +57,7 @@ void PlayerItemDelegate::paint(QPainter *p, const QStyleOptionViewItem &option, 
 	const QPalette &pal = option.palette;
 	// Fonts may be set in pixels (pointSizeF() == -1).
 	const qreal pt = option.font.pointSizeF() > 0 ? option.font.pointSizeF() : 9.0;
-	const QColor base = pal.color(QPalette::Base);
-	const QColor text = pal.color(QPalette::Text);
+	const QColor text = pal.color(QPalette::Text); // follows the style sheet
 	const QColor accent(0x2f, 0xa8, 0x4f);
 	const bool checked = index.data(Qt::CheckStateRole).toInt() == Qt::Checked;
 	const bool hover = option.state & QStyle::State_MouseOver;
@@ -63,13 +65,16 @@ void PlayerItemDelegate::paint(QPainter *p, const QStyleOptionViewItem &option, 
 
 	// Row background: soft card when hovered / selected / ticked.
 	const QRectF row = QRectF(option.rect).adjusted(3, 2, -3, -2);
-	QColor bg = base;
-	if (checked) bg = mix(base, accent, 0.10);
-	if (selected) bg = mix(bg, pal.color(QPalette::Highlight), 0.16);
-	else if (hover) bg = mix(bg, text, 0.05);
-	p->setPen(checked ? QPen(mix(base, accent, 0.45), 1) : Qt::NoPen);
-	p->setBrush(bg);
-	p->drawRoundedRect(row, 10, 10);
+	p->setPen(checked ? QPen(alpha(accent, 0.55), 1) : Qt::NoPen);
+	if (checked) {
+		p->setBrush(alpha(accent, 0.16));
+		p->drawRoundedRect(row, 10, 10);
+	}
+	if (selected || hover) {
+		p->setPen(Qt::NoPen);
+		p->setBrush(selected ? alpha(pal.color(QPalette::Highlight), 0.22) : alpha(text, 0.07));
+		p->drawRoundedRect(row, 10, 10);
+	}
 
 	// Tick circle
 	const QRectF tick(row.left() + 10, row.center().y() - kTick / 2.0, kTick, kTick);
@@ -85,7 +90,7 @@ void PlayerItemDelegate::paint(QPainter *p, const QStyleOptionViewItem &option, 
 		p->setBrush(Qt::NoBrush);
 		p->drawPath(mark);
 	} else {
-		p->setPen(QPen(mix(base, text, hover ? 0.55 : 0.35), 1.6));
+		p->setPen(QPen(alpha(text, hover ? 0.6 : 0.4), 1.6));
 		p->setBrush(Qt::NoBrush);
 		p->drawEllipse(tick);
 	}
@@ -133,14 +138,14 @@ void PlayerItemDelegate::paint(QPainter *p, const QStyleOptionViewItem &option, 
 	nameFont.setPointSizeF(pt + 0.5);
 	const bool dim = index.data(PlayerRoles::Dim).toBool();
 	p->setFont(nameFont);
-	p->setPen(dim ? mix(base, text, 0.55) : text);
+	p->setPen(dim ? alpha(text, 0.55) : text);
 	const QFontMetrics nfm(nameFont);
 	const QString name = nfm.elidedText(index.data(Qt::DisplayRole).toString(), Qt::ElideRight, int(textRect.width()));
 	p->drawText(QRectF(textRect.left(), textRect.top(), textRect.width(), textRect.height() / 2),
 	            Qt::AlignLeft | Qt::AlignBottom, name);
 
 	p->setFont(small);
-	p->setPen(mix(base, text, 0.55));
+	p->setPen(alpha(text, 0.6));
 	const QFontMetrics sfm(small);
 	const QString sub = sfm.elidedText(index.data(PlayerRoles::Subtitle).toString(), Qt::ElideRight, int(textRect.width()));
 	p->drawText(QRectF(textRect.left(), textRect.center().y() + 1, textRect.width(), textRect.height() / 2),

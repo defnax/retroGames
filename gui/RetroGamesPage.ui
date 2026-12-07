@@ -238,7 +238,7 @@
           <number>0</number>
          </property>
          <property name="styleSheet">
-          <string notr="true">QTreeWidget { border: none; background: palette(base); }</string>
+          <string notr="true">QTreeWidget { border: none; }</string>
          </property>
          <widget class="QWidget" name="tabMyPlayers">
           <attribute name="title">
