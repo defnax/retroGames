@@ -32,7 +32,11 @@
    <item>
     <widget class="hearts::HeartsFelt" name="felt" native="true">
      <property name="styleSheet">
-      <string notr="true">QLabel { color: white; }
+      <string notr="true">/* RetroShare's Standard_Dark/Light themes give every QWidget and QLabel a
+   background colour: keep the table see-through unless a rule below says otherwise. */
+.QWidget, .QFrame, QStackedWidget, QLabel { background: transparent; }
+QLabel, QStackedWidget { border: none; padding: 0px; }
+QLabel { color: white; }
 QListWidget { background: rgba(0, 0, 0, 80); color: #e6f2ea; border: 1px solid rgba(255, 255, 255, 45); border-radius: 8px; padding: 2px; }
 QPushButton { color: white; font-weight: bold; border: 2px solid rgba(255, 255, 255, 90); border-radius: 16px; padding: 6px 18px; background: rgba(0, 0, 0, 90); }
 QPushButton:hover { border-color: #ffe066; }

@@ -32,7 +32,11 @@
    <item>
     <widget class="QWidget" name="room">
      <property name="styleSheet">
-      <string notr="true">QWidget#room { background: #0b2f38; }
+      <string notr="true">/* RetroShare's Standard_Dark/Light themes give every QWidget and QLabel a
+   background colour: keep the table see-through unless a rule below says otherwise. */
+.QWidget, .QFrame, QStackedWidget, QLabel { background: transparent; }
+QLabel, QStackedWidget { border: none; padding: 0px; }
+QWidget#room { background: #0b2f38; }
 QLabel { color: #e6eef0; }
 QLabel#labelTitle { color: #ffce54; font-size: 13pt; font-weight: bold; }
 QLabel#labelLogTitle, QLabel#infoKey1, QLabel#infoKey2, QLabel#infoKey3, QLabel#infoKey4 { color: #93aab0; }

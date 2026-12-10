@@ -32,7 +32,11 @@
    <item>
     <widget class="onecard::OneCardFelt" name="felt" native="true">
      <property name="styleSheet">
-      <string notr="true">QLabel { color: white; }
+      <string notr="true">/* RetroShare's Standard_Dark/Light themes give every QWidget and QLabel a
+   background colour: keep the table see-through unless a rule below says otherwise. */
+.QWidget, .QFrame, QStackedWidget, QLabel { background: transparent; }
+QLabel, QStackedWidget { border: none; padding: 0px; }
+QLabel { color: white; }
 QListWidget {
   background: rgba(0, 0, 0, 80);
   color: #e6f2ea;

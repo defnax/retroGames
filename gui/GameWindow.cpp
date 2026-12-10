@@ -90,6 +90,7 @@ void GameWindow::setSeats(const QVector<GameSeatRow> &rows)
 		item->setForeground(0, QColor(0x9a, 0xa8, 0xa1));
 		item->setTextAlignment(0, Qt::AlignCenter);
 		item->setText(1, row.name);
+		item->setForeground(1, QColor(0x1d, 0x2b, 0x24)); // the card is white on every theme
 		item->setIcon(1, QIcon(row.avatar));
 		item->setSizeHint(1, QSize(0, 50));
 		if (row.you) {

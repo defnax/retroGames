@@ -67,7 +67,10 @@ QFrame#waitingFrame {
   background: #fbfcfb;
   border-radius: 22px;
 }
-QFrame#waitingFrame QLabel { background: transparent; }
+QFrame#waitingFrame QLabel { background: transparent; padding: 0px; }
+/* RetroShare's Standard_Dark/Light themes paint every plain QWidget: keep the
+   card's cells (status pills' row, list viewport) see-through. */
+QFrame#waitingFrame .QWidget { background: transparent; }
 QLabel#labelWaitingHeader { font-size: 17pt; font-weight: bold; color: #17382a; }
 QLabel#labelWaiting { font-size: 11pt; color: #4f6359; }
 QLabel#labelWaitingHint { color: #8a9a92; }
@@ -78,7 +81,10 @@ QTreeWidget#treeSeats {
   font-size: 11pt;
   color: #1d2b24;
 }
-QTreeWidget#treeSeats::item { padding: 5px 2px; border-bottom: 1px solid #eef2ef; }
+QTreeWidget#treeSeats::item { padding: 5px 2px; border-bottom: 1px solid #eef2ef; color: #1d2b24; }
+/* The themes colour item text, hover and selection for their own background;
+   this card is white on every theme. */
+QTreeWidget#treeSeats::item:hover, QTreeWidget#treeSeats::item:selected { background: transparent; color: #1d2b24; }
 QPushButton#btnStart {
   background: #2fa84f;
   color: white;
