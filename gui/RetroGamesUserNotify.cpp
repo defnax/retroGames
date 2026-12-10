@@ -29,14 +29,17 @@ RetroGamesUserNotify::RetroGamesUserNotify(RetroGamesPage *page, QObject *parent
 	connect(page, &RetroGamesPage::notifyCountChanged, this, &UserNotify::updateIcon);
 }
 
+// Tray / notify menu entry: the amber "something new" logo, as RetroChess does.
 QIcon RetroGamesUserNotify::getIcon()
 {
-	return QIcon(QStringLiteral(":/retrogames/images/retrogames.svg"));
+	return QIcon(QStringLiteral(":/retrogames/images/retrogames-notify.svg"));
 }
 
-QIcon RetroGamesUserNotify::getMainIcon(bool /*hasNew*/)
+// Toolbar button: amber while invitations are pending, the normal logo otherwise.
+QIcon RetroGamesUserNotify::getMainIcon(bool hasNew)
 {
-	return QIcon(QStringLiteral(":/retrogames/images/retrogames.svg"));
+	return QIcon(hasNew ? QStringLiteral(":/retrogames/images/retrogames-notify.svg")
+	                    : QStringLiteral(":/retrogames/images/retrogames.svg"));
 }
 
 unsigned int RetroGamesUserNotify::getNewCount()

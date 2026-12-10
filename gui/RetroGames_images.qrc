@@ -1,6 +1,7 @@
 <RCC>
     <qresource prefix="/retrogames">
         <file>images/retrogames.svg</file>
+        <file>images/retrogames-notify.svg</file>
         <file>images/practice.svg</file>
     </qresource>
 </RCC>
