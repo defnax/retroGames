@@ -472,6 +472,11 @@ void GameSession::handlePacket(const RsGxsTunnelId &tunnel, const RsGxsId &peer,
 		const int seat = p.value(QStringLiteral("seat")).toInt(-1);
 		const QJsonArray seats = p.value(QStringLiteral("seats")).toArray();
 		if (seat <= 0 || seat >= seats.size()) return;
+		// The game engines expect a seat count the game allows (Hearts: 4).
+		if (seats.size() < mModule->minPlayers() || seats.size() > mModule->maxPlayers()) {
+			GameDebug::instance().note(mId, tr("start ignored: %1 seats").arg(seats.size()), peer, tunnel, true);
+			return;
+		}
 		mLocalSeat = seat;
 		applySeatsJson(seats);
 		mPhase = Playing;

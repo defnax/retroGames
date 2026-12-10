@@ -187,8 +187,11 @@ void GameManager::tunnelPacket(const RsGxsTunnelId &tunnel, const RsGxsId &peer,
 		if (type == QLatin1String(GameProtocol::Type::Leave)) removeInvitation(sid, true);
 		else if (type == QLatin1String(GameProtocol::Type::Invite)) {
 			// Repeated invite: our receipt may have been lost. Keep the newest
-			// seat list (a game may have started meanwhile).
-			inv->seats = packet.value(QStringLiteral("seats")).toArray();
+			// seat list (a game may have started meanwhile), checked like the first.
+			const QJsonArray seats = packet.value(QStringLiteral("seats")).toArray();
+			const GameModule *module = GameRegistry::instance().find(inv->gameId);
+			if (module && inv->seat < seats.size() && seats.size() <= module->maxPlayers())
+				inv->seats = seats;
 			sendSeen(tunnel, sid);
 		}
 		return;
