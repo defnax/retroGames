@@ -171,6 +171,69 @@ target_link_libraries(RetroGames PRIVATE
 # dladdr/dlopen pin the plugin in memory (RetroGamesPlugin.cpp); empty on Windows.
 target_link_libraries(RetroGames PRIVATE ${CMAKE_DL_LIBS})
 
+# --- Translations (lang/*.ts, as TRANSLATIONS in RetroGames.pro) -------------
+# lrelease compiles them at build time; the .qm files go into the plugin under
+# :/lang/ (RetroGamesPlugin::qt_translator). "retrogames_lupdate" updates the
+# .ts files from the sources. Without Qt's LinguistTools the plugin builds in
+# English only.
+set(RETROGAMES_TS
+    lang/RetroGames_ca_ES.ts
+    lang/RetroGames_cs.ts
+    lang/RetroGames_da.ts
+    lang/RetroGames_de.ts
+    lang/RetroGames_el.ts
+    lang/RetroGames_es.ts
+    lang/RetroGames_fi.ts
+    lang/RetroGames_fr.ts
+    lang/RetroGames_hu.ts
+    lang/RetroGames_it.ts
+    lang/RetroGames_ja_JP.ts
+    lang/RetroGames_ko.ts
+    lang/RetroGames_nl.ts
+    lang/RetroGames_pl.ts
+    lang/RetroGames_ru.ts
+    lang/RetroGames_sv.ts
+    lang/RetroGames_tr.ts
+    lang/RetroGames_zh_CN.ts
+)
+find_package(Qt${QT_VERSION_MAJOR} QUIET COMPONENTS LinguistTools)
+if(Qt${QT_VERSION_MAJOR}LinguistTools_FOUND)
+    set_source_files_properties(${RETROGAMES_TS} PROPERTIES OUTPUT_LOCATION "${CMAKE_CURRENT_BINARY_DIR}/lang")
+    if(QT_VERSION_MAJOR EQUAL 6)
+        qt6_add_translation(RETROGAMES_QM ${RETROGAMES_TS})
+    else()
+        qt5_add_translation(RETROGAMES_QM ${RETROGAMES_TS})
+    endif()
+    set(RETROGAMES_LANG_QRC "${CMAKE_CURRENT_BINARY_DIR}/lang/RetroGames_lang.qrc")
+    set(_qrc "<RCC>\n  <qresource prefix=\"/lang\">\n")
+    foreach(_qm IN LISTS RETROGAMES_QM)
+        get_filename_component(_name "${_qm}" NAME)
+        string(APPEND _qrc "    <file alias=\"${_name}\">${_qm}</file>\n")
+    endforeach()
+    string(APPEND _qrc "  </qresource>\n</RCC>\n")
+    file(WRITE "${RETROGAMES_LANG_QRC}.tmp" "${_qrc}")
+    configure_file("${RETROGAMES_LANG_QRC}.tmp" "${RETROGAMES_LANG_QRC}" COPYONLY)
+    # Not through AUTORCC: add_resources makes rcc wait for the .qm files.
+    if(QT_VERSION_MAJOR EQUAL 6)
+        qt6_add_resources(RETROGAMES_LANG_SRC "${RETROGAMES_LANG_QRC}")
+    else()
+        qt5_add_resources(RETROGAMES_LANG_SRC "${RETROGAMES_LANG_QRC}")
+    endif()
+    set_source_files_properties("${RETROGAMES_LANG_QRC}" PROPERTIES SKIP_AUTORCC ON)
+    target_sources(RetroGames PRIVATE ${RETROGAMES_LANG_SRC} ${RETROGAMES_QM})
+
+    get_target_property(_lupdate Qt${QT_VERSION_MAJOR}::lupdate IMPORTED_LOCATION)
+    if(_lupdate)
+        add_custom_target(retrogames_lupdate
+            COMMAND "${_lupdate}" -no-obsolete -locations relative
+                    RetroGamesPlugin.cpp core gui games -ts ${RETROGAMES_TS}
+            WORKING_DIRECTORY "${CMAKE_CURRENT_SOURCE_DIR}"
+            COMMENT "Updating lang/*.ts from the sources")
+    endif()
+else()
+    message(STATUS "RetroGames: Qt LinguistTools not found, building without translations")
+endif()
+
 target_compile_definitions(RetroGames PRIVATE RS_NO_WARN_DEPRECATED)
 
 # Must match the host build: RS_USE_CALENDAR adds a member to RsPlugInInterfaces

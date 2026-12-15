@@ -27,11 +27,6 @@
 namespace tilerummy {
 
 namespace {
-QString tr(const char *text) { return QCoreApplication::translate("TileRummy", text); }
-QString tr(const char *text, const char *comment, int n)
-{
-	return QCoreApplication::translate("TileRummy", text, comment, n);   // "%n" plural forms
-}
 
 QJsonArray tileArray(const std::vector<int> &tiles)
 {
@@ -183,13 +178,13 @@ TableView parseView(const QJsonObject &o)
 QString moveError(int result)
 {
 	switch (result) {
-	case NotYourTurn: return tr("It is not your turn.");
-	case BadTiles: return tr("Tiles of the table cannot go back to your rack.");
-	case NothingPlayed: return tr("Play at least one tile of your rack, or draw.");
-	case InvalidSets: return tr("Every set on the table must be a valid group or run.");
-	case InitialTooLow: return tr("Your first play must be worth at least %1 points.").arg(kInitialMeld);
+	case NotYourTurn: return QCoreApplication::translate("TileRummy", "It is not your turn.");
+	case BadTiles: return QCoreApplication::translate("TileRummy", "Tiles of the table cannot go back to your rack.");
+	case NothingPlayed: return QCoreApplication::translate("TileRummy", "Play at least one tile of your rack, or draw.");
+	case InvalidSets: return QCoreApplication::translate("TileRummy", "Every set on the table must be a valid group or run.");
+	case InitialTooLow: return QCoreApplication::translate("TileRummy", "Your first play must be worth at least %1 points.").arg(kInitialMeld);
 	case InitialTouchesTable:
-		return tr("Before your first play of %1 points you may only use your own tiles.").arg(kInitialMeld);
+		return QCoreApplication::translate("TileRummy", "Before your first play of %1 points you may only use your own tiles.").arg(kInitialMeld);
 	}
 	return QString();
 }
@@ -197,20 +192,20 @@ QString moveError(int result)
 QString eventText(const Event &e, const TableView &v)
 {
 	auto name = [&v](int seat) {
-		if (seat == v.me) return tr("You");
+		if (seat == v.me) return QCoreApplication::translate("TileRummy", "You");
 		return seat >= 0 && seat < v.players.size() ? v.players.at(seat).name : QStringLiteral("?");
 	};
 	switch (e.type) {
 	case Event::RoundStarted:
-		return e.seat == v.me ? tr("— Round %1 — You start.").arg(e.value)
-		                      : tr("— Round %1 — %2 starts.").arg(e.value).arg(name(e.seat));
-	case Event::InitialMeld: return tr("%1 came out with %2 points.").arg(name(e.seat)).arg(e.value);
-	case Event::Played: return tr("%1 played %n tile(s).", "", e.value).arg(name(e.seat));
-	case Event::Drew: return e.seat == v.me ? QString() : tr("%1 drew a tile.").arg(name(e.seat));
-	case Event::Penalty: return tr("%1 ran out of time: %n penalty tile(s).", "", e.value).arg(name(e.seat));
-	case Event::Passed: return tr("%1 passes (the pool is empty).").arg(name(e.seat));
-	case Event::RoundWon: return tr("%1 won the round: +%2.").arg(name(e.seat)).arg(e.value);
-	case Event::Blocked: return tr("Nobody can play any more – %1 has the lowest rack: +%2.").arg(name(e.seat)).arg(e.value);
+		return e.seat == v.me ? QCoreApplication::translate("TileRummy", "— Round %1 — You start.").arg(e.value)
+		                      : QCoreApplication::translate("TileRummy", "— Round %1 — %2 starts.").arg(e.value).arg(name(e.seat));
+	case Event::InitialMeld: return QCoreApplication::translate("TileRummy", "%1 came out with %2 points.").arg(name(e.seat)).arg(e.value);
+	case Event::Played: return QCoreApplication::translate("TileRummy", "%1 played %n tile(s).", "", e.value).arg(name(e.seat));
+	case Event::Drew: return e.seat == v.me ? QString() : QCoreApplication::translate("TileRummy", "%1 drew a tile.").arg(name(e.seat));
+	case Event::Penalty: return QCoreApplication::translate("TileRummy", "%1 ran out of time: %n penalty tile(s).", "", e.value).arg(name(e.seat));
+	case Event::Passed: return QCoreApplication::translate("TileRummy", "%1 passes (the pool is empty).").arg(name(e.seat));
+	case Event::RoundWon: return QCoreApplication::translate("TileRummy", "%1 won the round: +%2.").arg(name(e.seat)).arg(e.value);
+	case Event::Blocked: return QCoreApplication::translate("TileRummy", "Nobody can play any more – %1 has the lowest rack: +%2.").arg(name(e.seat)).arg(e.value);
 	}
 	return QString();
 }

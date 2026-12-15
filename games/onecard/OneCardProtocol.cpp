@@ -28,10 +28,6 @@
 namespace onecard {
 
 namespace {
-QString tr(const char *text)
-{
-	return QCoreApplication::translate("OneCard", text);
-}
 
 QJsonArray toArray(const std::vector<int> &v)
 {
@@ -165,10 +161,10 @@ TableView parseView(const QJsonObject &o)
 QString colorName(int color)
 {
 	switch (color) {
-	case Red: return tr("Red");
-	case Yellow: return tr("Yellow");
-	case Green: return tr("Green");
-	case Blue: return tr("Blue");
+	case Red: return QCoreApplication::translate("OneCard", "Red");
+	case Yellow: return QCoreApplication::translate("OneCard", "Yellow");
+	case Green: return QCoreApplication::translate("OneCard", "Green");
+	case Blue: return QCoreApplication::translate("OneCard", "Blue");
 	}
 	return QString();
 }
@@ -179,11 +175,11 @@ QString cardName(int cardId)
 	if (!c.valid()) return QString();
 	switch (c.kind) {
 	case Number: return QStringLiteral("%1 %2").arg(colorName(c.color)).arg(c.number);
-	case Skip: return tr("%1 Skip").arg(colorName(c.color));
-	case Reverse: return tr("%1 Reverse").arg(colorName(c.color));
-	case DrawTwo: return tr("%1 Draw Two").arg(colorName(c.color));
-	case Wild: return tr("Wild");
-	case WildDrawFour: return tr("Wild Draw Four");
+	case Skip: return QCoreApplication::translate("OneCard", "%1 Skip").arg(colorName(c.color));
+	case Reverse: return QCoreApplication::translate("OneCard", "%1 Reverse").arg(colorName(c.color));
+	case DrawTwo: return QCoreApplication::translate("OneCard", "%1 Draw Two").arg(colorName(c.color));
+	case Wild: return QCoreApplication::translate("OneCard", "Wild");
+	case WildDrawFour: return QCoreApplication::translate("OneCard", "Wild Draw Four");
 	}
 	return QString();
 }
@@ -191,37 +187,37 @@ QString cardName(int cardId)
 QString eventText(const Event &e, const TableView &v)
 {
 	auto name = [&v](int seat) {
-		if (seat == v.me) return tr("You");
+		if (seat == v.me) return QCoreApplication::translate("OneCard", "You");
 		return seat >= 0 && seat < v.players.size() ? v.players.at(seat).name : QStringLiteral("?");
 	};
 	switch (e.type) {
 	case Event::RoundStarted:
-		return tr("Round %1 – %2 starts.").arg(e.count).arg(name(e.seat));
+		return QCoreApplication::translate("OneCard", "Round %1 – %2 starts.").arg(e.count).arg(name(e.seat));
 	case Event::Played:
 		if (cardFromId(e.card).isWild())
-			return tr("%1 played %2 → %3.").arg(name(e.seat), cardName(e.card), colorName(e.color));
-		return tr("%1 played %2.").arg(name(e.seat), cardName(e.card));
+			return QCoreApplication::translate("OneCard", "%1 played %2 → %3.").arg(name(e.seat), cardName(e.card), colorName(e.color));
+		return QCoreApplication::translate("OneCard", "%1 played %2.").arg(name(e.seat), cardName(e.card));
 	case Event::Drew:
-		return e.count > 0 ? tr("%1 drew a card.").arg(name(e.seat))
-		                   : tr("%1 could not draw, the deck is empty.").arg(name(e.seat));
+		return e.count > 0 ? QCoreApplication::translate("OneCard", "%1 drew a card.").arg(name(e.seat))
+		                   : QCoreApplication::translate("OneCard", "%1 could not draw, the deck is empty.").arg(name(e.seat));
 	case Event::Passed:
-		return tr("%1 passed.").arg(name(e.seat));
+		return QCoreApplication::translate("OneCard", "%1 passed.").arg(name(e.seat));
 	case Event::Skipped:
-		return tr("%1 skipped.").arg(name(e.seat));
+		return QCoreApplication::translate("OneCard", "%1 skipped.").arg(name(e.seat));
 	case Event::Reversed:
-		return tr("Direction reversed.");
+		return QCoreApplication::translate("OneCard", "Direction reversed.");
 	case Event::Penalty:
-		return tr("%1 drew %2 cards.").arg(name(e.seat)).arg(e.count);
+		return QCoreApplication::translate("OneCard", "%1 drew %2 cards.").arg(name(e.seat)).arg(e.count);
 	case Event::CalledOne:
-		return tr("%1: “ONE!”").arg(name(e.seat));
+		return QCoreApplication::translate("OneCard", "%1: “ONE!”").arg(name(e.seat));
 	case Event::Caught:
-		return tr("%1 caught %2 without ONE!").arg(name(e.count), name(e.seat));
+		return QCoreApplication::translate("OneCard", "%1 caught %2 without ONE!").arg(name(e.count), name(e.seat));
 	case Event::Reshuffled:
-		return tr("The discard pile was shuffled into the deck.");
+		return QCoreApplication::translate("OneCard", "The discard pile was shuffled into the deck.");
 	case Event::RoundWon:
-		return tr("%1 won the round (+%2 points).").arg(name(e.seat)).arg(e.count);
+		return QCoreApplication::translate("OneCard", "%1 won the round (+%2 points).").arg(name(e.seat)).arg(e.count);
 	case Event::MatchWon:
-		return tr("%1 won the match with %2 points!").arg(name(e.seat)).arg(e.count);
+		return QCoreApplication::translate("OneCard", "%1 won the match with %2 points!").arg(name(e.seat)).arg(e.count);
 	}
 	return QString();
 }

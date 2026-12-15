@@ -29,7 +29,6 @@
 namespace rummy {
 
 namespace {
-QString tr(const char *text) { return QCoreApplication::translate("Rummy", text); }
 
 QJsonArray toArray(const std::vector<int> &v)
 {
@@ -172,22 +171,22 @@ TableView parseView(const QJsonObject &o)
 QString eventText(const Event &e, const TableView &v)
 {
 	auto name = [&v](int seat) {
-		if (seat == v.me) return tr("You");
+		if (seat == v.me) return QCoreApplication::translate("Rummy", "You");
 		return seat >= 0 && seat < v.players.size() ? v.players.at(seat).name : QStringLiteral("?");
 	};
 	switch (e.type) {
-	case Event::RoundStarted: return tr("Round %1 – %2 starts.").arg(e.value).arg(name(e.seat));
-	case Event::DrewStock: return tr("%1 drew from the deck.").arg(name(e.seat));
-	case Event::DrewDiscard: return tr("%1 took %2 from the discard pile.").arg(name(e.seat), playingcards::cardName(e.card));
-	case Event::Melded: return tr("%1 put down a meld.").arg(name(e.seat));
-	case Event::LaidOff: return tr("%1 laid off %2.").arg(name(e.seat), playingcards::cardName(e.card));
-	case Event::Discarded: return tr("%1 discarded %2.").arg(name(e.seat), playingcards::cardName(e.card));
-	case Event::Reshuffled: return tr("The discard pile was shuffled into the deck.");
+	case Event::RoundStarted: return QCoreApplication::translate("Rummy", "Round %1 – %2 starts.").arg(e.value).arg(name(e.seat));
+	case Event::DrewStock: return QCoreApplication::translate("Rummy", "%1 drew from the deck.").arg(name(e.seat));
+	case Event::DrewDiscard: return QCoreApplication::translate("Rummy", "%1 took %2 from the discard pile.").arg(name(e.seat), playingcards::cardName(e.card));
+	case Event::Melded: return QCoreApplication::translate("Rummy", "%1 put down a meld.").arg(name(e.seat));
+	case Event::LaidOff: return QCoreApplication::translate("Rummy", "%1 laid off %2.").arg(name(e.seat), playingcards::cardName(e.card));
+	case Event::Discarded: return QCoreApplication::translate("Rummy", "%1 discarded %2.").arg(name(e.seat), playingcards::cardName(e.card));
+	case Event::Reshuffled: return QCoreApplication::translate("Rummy", "The discard pile was shuffled into the deck.");
 	case Event::WentOut:
-		return e.card ? tr("Rummy! %1 went out in one turn: +%2.").arg(name(e.seat)).arg(e.value)
-		              : tr("%1 went out: +%2.").arg(name(e.seat)).arg(e.value);
-	case Event::Blocked: return tr("The deck ran out – nobody wins this round.");
-	case Event::GameWon: return tr("%1 won the game with %2 points!").arg(name(e.seat)).arg(e.value);
+		return e.card ? QCoreApplication::translate("Rummy", "Rummy! %1 went out in one turn: +%2.").arg(name(e.seat)).arg(e.value)
+		              : QCoreApplication::translate("Rummy", "%1 went out: +%2.").arg(name(e.seat)).arg(e.value);
+	case Event::Blocked: return QCoreApplication::translate("Rummy", "The deck ran out – nobody wins this round.");
+	case Event::GameWon: return QCoreApplication::translate("Rummy", "%1 won the game with %2 points!").arg(name(e.seat)).arg(e.value);
 	}
 	return QString();
 }

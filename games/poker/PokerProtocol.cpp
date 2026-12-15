@@ -32,7 +32,6 @@
 namespace poker {
 
 namespace {
-QString tr(const char *text) { return QCoreApplication::translate("Poker", text); }
 
 QJsonArray toArray(const std::vector<int> &v)
 {
@@ -222,15 +221,15 @@ QString chipText(int chips)
 QString handText(int value)
 {
 	switch (handCategory(value)) {
-	case 0: return tr("High Card");
-	case 1: return tr("Pair");
-	case 2: return tr("Two Pair");
-	case 3: return tr("Three of a Kind");
-	case 4: return tr("Straight");
-	case 5: return tr("Flush");
-	case 6: return tr("Full House");
-	case 7: return tr("Four of a Kind");
-	case 8: return ((value >> 16) & 0xf) == 12 ? tr("Royal Flush") : tr("Straight Flush");
+	case 0: return QCoreApplication::translate("Poker", "High Card");
+	case 1: return QCoreApplication::translate("Poker", "Pair");
+	case 2: return QCoreApplication::translate("Poker", "Two Pair");
+	case 3: return QCoreApplication::translate("Poker", "Three of a Kind");
+	case 4: return QCoreApplication::translate("Poker", "Straight");
+	case 5: return QCoreApplication::translate("Poker", "Flush");
+	case 6: return QCoreApplication::translate("Poker", "Full House");
+	case 7: return QCoreApplication::translate("Poker", "Four of a Kind");
+	case 8: return ((value >> 16) & 0xf) == 12 ? QCoreApplication::translate("Poker", "Royal Flush") : QCoreApplication::translate("Poker", "Straight Flush");
 	}
 	return QString();
 }
@@ -238,12 +237,12 @@ QString handText(int value)
 QString actionText(int lastAction, int amount)
 {
 	switch (lastAction) {
-	case Event::PostBlind: return tr("Blind %1").arg(chipText(amount));
-	case Event::Fold: return tr("Fold");
-	case Event::Check: return tr("Check");
-	case Event::Call: return tr("Call");
-	case Event::Raise: return tr("Raise %1").arg(chipText(amount));
-	case Event::AllIn: return tr("All-In");
+	case Event::PostBlind: return QCoreApplication::translate("Poker", "Blind %1").arg(chipText(amount));
+	case Event::Fold: return QCoreApplication::translate("Poker", "Fold");
+	case Event::Check: return QCoreApplication::translate("Poker", "Check");
+	case Event::Call: return QCoreApplication::translate("Poker", "Call");
+	case Event::Raise: return QCoreApplication::translate("Poker", "Raise %1").arg(chipText(amount));
+	case Event::AllIn: return QCoreApplication::translate("Poker", "All-In");
 	}
 	return QString();
 }
@@ -251,33 +250,33 @@ QString actionText(int lastAction, int amount)
 QString eventText(const Event &e, const TableView &v)
 {
 	auto name = [&v](int seat) {
-		if (seat == v.me) return tr("You");
+		if (seat == v.me) return QCoreApplication::translate("Poker", "You");
 		return seat >= 0 && seat < v.players.size() ? v.players.at(seat).name : QStringLiteral("?");
 	};
 	auto card = [](int c) { return playingcards::cardName(c); };
 	switch (e.type) {
 	case Event::HandStarted:
-		return e.seat == v.me ? tr("— Hand %1 — You deal.").arg(e.value)
-		                      : tr("— Hand %1 — %2 deals.").arg(e.value).arg(name(e.seat));
-	case Event::BlindsUp: return tr("Blinds go up: %1 / %2.").arg(chipText(e.value), chipText(e.value2));
-	case Event::PostBlind: return tr("%1 posts the blind (%2).").arg(name(e.seat), chipText(e.value));
-	case Event::Fold: return tr("%1 folds.").arg(name(e.seat));
-	case Event::Check: return tr("%1 checks.").arg(name(e.seat));
-	case Event::Call: return tr("%1 calls %2.").arg(name(e.seat), chipText(e.value));
-	case Event::Raise: return tr("%1 raises to %2.").arg(name(e.seat), chipText(e.value));
-	case Event::AllIn: return tr("%1 is all-in (%2).").arg(name(e.seat), chipText(e.value));
-	case Event::Flop: return tr("Flop: %1 %2 %3").arg(card(e.value), card(e.value2), card(e.card));
-	case Event::Turn: return tr("Turn: %1").arg(card(e.card));
-	case Event::River: return tr("River: %1").arg(card(e.card));
+		return e.seat == v.me ? QCoreApplication::translate("Poker", "— Hand %1 — You deal.").arg(e.value)
+		                      : QCoreApplication::translate("Poker", "— Hand %1 — %2 deals.").arg(e.value).arg(name(e.seat));
+	case Event::BlindsUp: return QCoreApplication::translate("Poker", "Blinds go up: %1 / %2.").arg(chipText(e.value), chipText(e.value2));
+	case Event::PostBlind: return QCoreApplication::translate("Poker", "%1 posts the blind (%2).").arg(name(e.seat), chipText(e.value));
+	case Event::Fold: return QCoreApplication::translate("Poker", "%1 folds.").arg(name(e.seat));
+	case Event::Check: return QCoreApplication::translate("Poker", "%1 checks.").arg(name(e.seat));
+	case Event::Call: return QCoreApplication::translate("Poker", "%1 calls %2.").arg(name(e.seat), chipText(e.value));
+	case Event::Raise: return QCoreApplication::translate("Poker", "%1 raises to %2.").arg(name(e.seat), chipText(e.value));
+	case Event::AllIn: return QCoreApplication::translate("Poker", "%1 is all-in (%2).").arg(name(e.seat), chipText(e.value));
+	case Event::Flop: return QCoreApplication::translate("Poker", "Flop: %1 %2 %3").arg(card(e.value), card(e.value2), card(e.card));
+	case Event::Turn: return QCoreApplication::translate("Poker", "Turn: %1").arg(card(e.card));
+	case Event::River: return QCoreApplication::translate("Poker", "River: %1").arg(card(e.card));
 	case Event::Showdown:
-		return e.card >= 0 ? tr("%1 shows %2 %3 – %4.").arg(name(e.seat), card(e.value), card(e.value2), handText(e.card))
-		                   : tr("%1 shows %2 %3.").arg(name(e.seat), card(e.value), card(e.value2));
+		return e.card >= 0 ? QCoreApplication::translate("Poker", "%1 shows %2 %3 – %4.").arg(name(e.seat), card(e.value), card(e.value2), handText(e.card))
+		                   : QCoreApplication::translate("Poker", "%1 shows %2 %3.").arg(name(e.seat), card(e.value), card(e.value2));
 	case Event::WinPot:
-		if (e.card < 0) return tr("%1 wins %2.").arg(name(e.seat), chipText(e.value));
-		return e.value2 > 0 ? tr("%1 wins %2 from side pot %3 with %4.").arg(name(e.seat), chipText(e.value)).arg(e.value2).arg(handText(e.card))
-		                    : tr("%1 wins %2 with %3.").arg(name(e.seat), chipText(e.value), handText(e.card));
-	case Event::Eliminated: return tr("%1 is out of chips – place %2.").arg(name(e.seat)).arg(e.value);
-	case Event::GameWon: return tr("%1 won the tournament!").arg(name(e.seat));
+		if (e.card < 0) return QCoreApplication::translate("Poker", "%1 wins %2.").arg(name(e.seat), chipText(e.value));
+		return e.value2 > 0 ? QCoreApplication::translate("Poker", "%1 wins %2 from side pot %3 with %4.").arg(name(e.seat), chipText(e.value)).arg(e.value2).arg(handText(e.card))
+		                    : QCoreApplication::translate("Poker", "%1 wins %2 with %3.").arg(name(e.seat), chipText(e.value), handText(e.card));
+	case Event::Eliminated: return QCoreApplication::translate("Poker", "%1 is out of chips – place %2.").arg(name(e.seat)).arg(e.value);
+	case Event::GameWon: return QCoreApplication::translate("Poker", "%1 won the tournament!").arg(name(e.seat));
 	}
 	return QString();
 }

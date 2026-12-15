@@ -96,6 +96,41 @@ FORMS += \
 
 RESOURCES += gui/RetroGames_images.qrc
 
+# Translations: "lupdate RetroGames.pro" updates lang/*.ts from the sources;
+# the build compiles them (lrelease) and embeds the .qm files under :/lang/.
+TRANSLATIONS += \
+	lang/RetroGames_ca_ES.ts \
+	lang/RetroGames_cs.ts \
+	lang/RetroGames_da.ts \
+	lang/RetroGames_de.ts \
+	lang/RetroGames_el.ts \
+	lang/RetroGames_es.ts \
+	lang/RetroGames_fi.ts \
+	lang/RetroGames_fr.ts \
+	lang/RetroGames_hu.ts \
+	lang/RetroGames_it.ts \
+	lang/RetroGames_ja_JP.ts \
+	lang/RetroGames_ko.ts \
+	lang/RetroGames_nl.ts \
+	lang/RetroGames_pl.ts \
+	lang/RetroGames_ru.ts \
+	lang/RetroGames_sv.ts \
+	lang/RetroGames_tr.ts \
+	lang/RetroGames_zh_CN.ts
+# Only with Qt's Linguist tools (MSYS2: mingw-w64-x86_64-qt5-tools); without
+# them the plugin builds in English only.
+# MSYS2 names the tools lrelease-qt5.exe / lupdate-qt5.exe.
+exists($$[QT_HOST_BINS]/lrelease-qt5.exe)|exists($$[QT_HOST_BINS]/lrelease-qt5) {
+	QT_TOOL.lrelease.binary = $$[QT_HOST_BINS]/lrelease-qt5
+	win32: QT_TOOL.lrelease.binary = $${QT_TOOL.lrelease.binary}.exe
+}
+!isEmpty(QT_TOOL.lrelease.binary)|exists($$[QT_HOST_BINS]/lrelease)|exists($$[QT_HOST_BINS]/lrelease.exe) {
+	CONFIG += lrelease embed_translations
+	QM_FILES_RESOURCE_PREFIX = /lang
+} else {
+	message("RetroGames: lrelease not found in $$[QT_HOST_BINS], building without translations")
+}
+
 # dladdr/dlopen pin the plugin in memory (RetroGamesPlugin.cpp)
 unix:LIBS += $$QMAKE_LIBS_DYNLOAD
 

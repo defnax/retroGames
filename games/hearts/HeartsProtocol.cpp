@@ -28,7 +28,6 @@
 namespace hearts {
 
 namespace {
-QString tr(const char *text) { return QCoreApplication::translate("Hearts", text); }
 
 QJsonArray toArray(const std::vector<int> &v)
 {
@@ -162,10 +161,10 @@ TableView parseView(const QJsonObject &o)
 QString suitName(int suit)
 {
 	switch (suit) {
-	case Clubs: return tr("clubs");
-	case Diamonds: return tr("diamonds");
-	case Spades: return tr("spades");
-	case Hearts: return tr("hearts");
+	case Clubs: return QCoreApplication::translate("Hearts", "clubs");
+	case Diamonds: return QCoreApplication::translate("Hearts", "diamonds");
+	case Spades: return QCoreApplication::translate("Hearts", "spades");
+	case Hearts: return QCoreApplication::translate("Hearts", "hearts");
 	}
 	return QString();
 }
@@ -181,37 +180,37 @@ QString cardName(int card)
 QString passText(int direction)
 {
 	switch (direction) {
-	case PassLeft: return tr("Pass 3 cards to the left");
-	case PassRight: return tr("Pass 3 cards to the right");
-	case PassAcross: return tr("Pass 3 cards across");
+	case PassLeft: return QCoreApplication::translate("Hearts", "Pass 3 cards to the left");
+	case PassRight: return QCoreApplication::translate("Hearts", "Pass 3 cards to the right");
+	case PassAcross: return QCoreApplication::translate("Hearts", "Pass 3 cards across");
 	}
-	return tr("No passing this hand");
+	return QCoreApplication::translate("Hearts", "No passing this hand");
 }
 
 QString eventText(const Event &e, const TableView &v)
 {
 	auto name = [&v](int seat) {
-		if (seat == v.me) return tr("You");
+		if (seat == v.me) return QCoreApplication::translate("Hearts", "You");
 		return seat >= 0 && seat < v.players.size() ? v.players.at(seat).name : QStringLiteral("?");
 	};
 	switch (e.type) {
 	case Event::HandStarted:
-		return tr("Hand %1 – %2.").arg(e.value + 1).arg(passText(e.card).toLower());
+		return QCoreApplication::translate("Hearts", "Hand %1 – %2.").arg(e.value + 1).arg(passText(e.card).toLower());
 	case Event::PassesExchanged:
-		return tr("Cards passed.");
+		return QCoreApplication::translate("Hearts", "Cards passed.");
 	case Event::Played:
 		return QString();
 	case Event::HeartsBroken:
-		return tr("Hearts are broken!");
+		return QCoreApplication::translate("Hearts", "Hearts are broken!");
 	case Event::TrickWon:
-		return e.value > 0 ? tr("%1 took the trick (+%2).").arg(name(e.seat)).arg(e.value)
-		                   : tr("%1 took the trick.").arg(name(e.seat));
+		return e.value > 0 ? QCoreApplication::translate("Hearts", "%1 took the trick (+%2).").arg(name(e.seat)).arg(e.value)
+		                   : QCoreApplication::translate("Hearts", "%1 took the trick.").arg(name(e.seat));
 	case Event::MoonShot:
-		return tr("%1 shot the moon!").arg(name(e.seat));
+		return QCoreApplication::translate("Hearts", "%1 shot the moon!").arg(name(e.seat));
 	case Event::HandScored:
 		return QString();
 	case Event::GameWon:
-		return tr("%1 won the game with %2 points!").arg(name(e.seat)).arg(e.value);
+		return QCoreApplication::translate("Hearts", "%1 won the game with %2 points!").arg(name(e.seat)).arg(e.value);
 	}
 	return QString();
 }

@@ -28,6 +28,7 @@
 
 #include <QIcon>
 #include <QMessageBox>
+#include <QTranslator>
 #include <QObject>
 
 #include <cstdlib>
@@ -158,8 +159,21 @@ QDialog *RetroGamesPlugin::qt_about_page() const
 	return about;
 }
 
-QTranslator *RetroGamesPlugin::qt_translator(QApplication *, const QString &, const QString &) const
+QTranslator *RetroGamesPlugin::qt_translator(QApplication *, const QString &languageCode, const QString &externalDir) const
 {
+	// The texts are written in English.
+	if (languageCode.isEmpty() || languageCode == QLatin1String("en"))
+		return nullptr;
+
+	// A RetroGames_<language>.qm in RetroShare's translation folder wins over
+	// the one built into the plugin (lang/, compiled by lrelease at build time),
+	// so translators can try theirs without rebuilding. A file without any
+	// translation is not installed.
+	auto *translator = new QTranslator();
+	if ((translator->load(externalDir + QStringLiteral("/RetroGames_") + languageCode + QStringLiteral(".qm")) && !translator->isEmpty())
+	        || (translator->load(QStringLiteral(":/lang/RetroGames_") + languageCode + QStringLiteral(".qm")) && !translator->isEmpty()))
+		return translator;
+	delete translator;
 	return nullptr;
 }
 
