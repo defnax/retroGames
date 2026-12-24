@@ -195,6 +195,21 @@ set(RETROGAMES_TS
     lang/RetroGames_sv.ts
     lang/RetroGames_tr.ts
     lang/RetroGames_zh_CN.ts
+    lang/RetroGames_bg.ts
+    lang/RetroGames_cy.ts
+    lang/RetroGames_et.ts
+    lang/RetroGames_ga.ts
+    lang/RetroGames_hr.ts
+    lang/RetroGames_lt.ts
+    lang/RetroGames_lv.ts
+    lang/RetroGames_mt.ts
+    lang/RetroGames_nb.ts
+    lang/RetroGames_pt.ts
+    lang/RetroGames_ro.ts
+    lang/RetroGames_sk.ts
+    lang/RetroGames_sl.ts
+    lang/RetroGames_sr.ts
+    lang/RetroGames_zh_TW.ts
 )
 find_package(Qt${QT_VERSION_MAJOR} QUIET COMPONENTS LinguistTools)
 if(Qt${QT_VERSION_MAJOR}LinguistTools_FOUND)

@@ -116,7 +116,22 @@ TRANSLATIONS += \
 	lang/RetroGames_ru.ts \
 	lang/RetroGames_sv.ts \
 	lang/RetroGames_tr.ts \
-	lang/RetroGames_zh_CN.ts
+	lang/RetroGames_zh_CN.ts \
+	lang/RetroGames_bg.ts \
+	lang/RetroGames_cy.ts \
+	lang/RetroGames_et.ts \
+	lang/RetroGames_ga.ts \
+	lang/RetroGames_hr.ts \
+	lang/RetroGames_lt.ts \
+	lang/RetroGames_lv.ts \
+	lang/RetroGames_mt.ts \
+	lang/RetroGames_nb.ts \
+	lang/RetroGames_pt.ts \
+	lang/RetroGames_ro.ts \
+	lang/RetroGames_sk.ts \
+	lang/RetroGames_sl.ts \
+	lang/RetroGames_sr.ts \
+	lang/RetroGames_zh_TW.ts
 # Only with Qt's Linguist tools (MSYS2: mingw-w64-x86_64-qt5-tools); without
 # them the plugin builds in English only.
 # MSYS2 names the tools lrelease-qt5.exe / lupdate-qt5.exe.
