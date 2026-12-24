@@ -1,4 +1,5 @@
-<?xml version='1.0' encoding='utf-8'?>
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE TS>
 <TS version="2.1" language="sv">
     <context>
         <name>CardAppearanceDialog</name>
@@ -10,17 +11,17 @@
         <message>
             <location line="+6" />
             <source>Card back</source>
-            <translation>Kort tillbaka</translation>
+            <translation>Kortbaksida</translation>
         </message>
         <message>
             <location line="+37" />
             <source>Card faces</source>
-            <translation>Kortytor</translation>
+            <translation>Kortframsidor</translation>
         </message>
         <message>
             <location line="+31" />
             <source>Table</source>
-            <translation>Tabell</translation>
+            <translation>Bord</translation>
         </message>
     </context>
     <context>
@@ -28,7 +29,7 @@
         <message>
             <location filename="../games/common/PlayingCards.cpp" line="+619" />
             <source>NEW</source>
-            <translation>NYTT</translation>
+            <translation>NY</translation>
         </message>
     </context>
     <context>
@@ -41,12 +42,12 @@
         <message>
             <location line="+1" />
             <source>Down – looking for a route</source>
-            <translation>Ner – letar efter en rutt</translation>
+            <translation>Nere – söker en väg</translation>
         </message>
         <message>
             <location line="+1" />
             <source>Can talk</source>
-            <translation>Kan prata</translation>
+            <translation>Kan kommunicera</translation>
         </message>
         <message>
             <location line="+1" />
@@ -61,7 +62,7 @@
         <message>
             <location line="+6" />
             <source>in</source>
-            <translation>i</translation>
+            <translation>in</translation>
         </message>
         <message>
             <location line="+1" />
@@ -71,7 +72,7 @@
         <message>
             <location line="+1" />
             <source>dropped</source>
-            <translation>tappade</translation>
+            <translation>kastade</translation>
         </message>
         <message>
             <location line="+1" />
@@ -81,7 +82,7 @@
         <message>
             <location line="+1" />
             <source>note</source>
-            <translation>notera</translation>
+            <translation>anteckning</translation>
         </message>
     </context>
     <context>
@@ -89,7 +90,7 @@
         <message>
             <location filename="../gui/GameDebugDialog.ui" line="+14" />
             <source>RetroGames – Debug</source>
-            <translation>RetroGames – Debug</translation>
+            <translation>RetroGames – Felsökning</translation>
         </message>
         <message>
             <location line="+22" />
@@ -99,7 +100,7 @@
         <message>
             <location line="+26" />
             <source>Filter: name, table, message, note…</source>
-            <translation>Filter: namn, tabell, meddelande, notering...</translation>
+            <translation>Filter: namn, bord, meddelande, anteckning…</translation>
         </message>
         <message>
             <location line="+10" />
@@ -114,7 +115,7 @@
         <message>
             <location line="+20" />
             <source>Copy all</source>
-            <translation>Kopiera alla</translation>
+            <translation>Kopiera allt</translation>
         </message>
         <message>
             <location line="+3" />
@@ -152,7 +153,7 @@
         <message>
             <location line="-170" />
             <source>Table</source>
-            <translation>Tabell</translation>
+            <translation>Bord</translation>
         </message>
         <message>
             <location line="+5" />
@@ -162,12 +163,12 @@
         <message>
             <location line="+5" />
             <source>Bytes</source>
-            <translation>Bytes</translation>
+            <translation>Byte</translation>
         </message>
         <message>
             <location line="+5" />
             <source>Note</source>
-            <translation>Notera</translation>
+            <translation>Anteckning</translation>
         </message>
         <message>
             <location line="+9" />
@@ -177,7 +178,7 @@
         <message>
             <location line="+21" />
             <source>All GXS tunnels of this RetroShare (every plugin shares them). "RetroGames" counts the tables and invitations of RetroGames using a tunnel. "Pending" packets were sent but not acknowledged by the other side yet.</source>
-            <translation>Alla GXS-tunnlar i denna RetroShare (varje plugin delar dem). "RetroGames" räknar tabellerna och inbjudningarna från RetroGames med hjälp av en tunnel. "Väntande" paket har skickats men inte bekräftats av den andra sidan ännu.</translation>
+            <translation>Alla GXS-tunnlar i denna RetroShare (alla tillägg delar på dem). "RetroGames" räknar de bord och inbjudningar i RetroGames som använder en tunnel. "Väntande" är paket som har skickats men ännu inte bekräftats av andra sidan.</translation>
         </message>
         <message>
             <location line="+30" />
@@ -202,7 +203,7 @@
         <message>
             <location line="+5" />
             <source>Pending</source>
-            <translation>Väntar</translation>
+            <translation>Väntande</translation>
         </message>
         <message>
             <location line="+5" />
@@ -217,22 +218,22 @@
         <message>
             <location line="+5" />
             <source>Bytes out</source>
-            <translation>Bytes ut</translation>
+            <translation>Byte ut</translation>
         </message>
         <message>
             <location line="+5" />
             <source>Bytes in</source>
-            <translation>Byte i</translation>
+            <translation>Byte in</translation>
         </message>
         <message>
             <location line="+9" />
             <source>Tables</source>
-            <translation>Tabeller</translation>
+            <translation>Bord</translation>
         </message>
         <message>
             <location line="+31" />
             <source>Table / seat</source>
-            <translation>Bord/sits</translation>
+            <translation>Bord / plats</translation>
         </message>
         <message>
             <location line="+5" />
@@ -242,7 +243,7 @@
         <message>
             <location line="+5" />
             <source>State</source>
-            <translation>Ange</translation>
+            <translation>Tillstånd</translation>
         </message>
         <message>
             <location line="+10" />
@@ -262,24 +263,24 @@
         <message>
             <location filename="../gui/GameDebugDialog.cpp" line="+193" />
             <source>%1 packets in, %2 out, %3 dropped</source>
-            <translation>%1-paket in,%2ut,%3tappade</translation>
+            <translation>%1 paket in, %2 ut, %3 kastade</translation>
         </message>
         <message>
             <location line="+16" />
             <source>we opened it</source>
-            <translation>vi öppnade den</translation>
+            <translation>öppnad av oss</translation>
         </message>
         <message>
             <location line="+0" />
             <source>opened by the peer</source>
-            <translation>öppnas av kamraten</translation>
+            <translation>öppnad av peeren</translation>
         </message>
         <message numerus="yes">
             <location line="+2" />
             <source>used %n time(s)</source>
             <translation>
-                <numerusform>använd%ntid(er)</numerusform>
-                <numerusform>använd%ntid(er)</numerusform>
+                <numerusform>använd %n gång</numerusform>
+                <numerusform>använd %n gånger</numerusform>
             </translation>
         </message>
         <message>
@@ -305,37 +306,37 @@
         <message>
             <location line="+0" />
             <source>, NOT confirmed by the host yet</source>
-            <translation>, INTE bekräftad av värden ännu</translation>
+            <translation>, ännu INTE bekräftad av värden</translation>
         </message>
         <message>
             <location line="+8" />
             <source>Seat %1%2</source>
-            <translation>Säte%1%2</translation>
+            <translation>Plats %1%2</translation>
         </message>
         <message>
             <location line="+0" />
             <source> (we)</source>
-            <translation>(vi)</translation>
+            <translation> (vi)</translation>
         </message>
         <message>
             <location line="+3" />
             <source>, kept for %1</source>
-            <translation>, bevarad för %1</translation>
+            <translation>, sparad i %1</translation>
         </message>
         <message>
             <location line="+2" />
             <source>, invitation arrived</source>
-            <translation>, inbjudan anlände</translation>
+            <translation>, inbjudan har kommit</translation>
         </message>
         <message>
             <location line="+0" />
             <source>, tunnel up, no receipt yet</source>
-            <translation>, tunnel upp, inget kvitto ännu</translation>
+            <translation>, tunnel uppe, inget kvitto än</translation>
         </message>
         <message>
             <location line="+0" />
             <source>, tunnel not up</source>
-            <translation>, tunnel inte upp</translation>
+            <translation>, tunnel inte uppe</translation>
         </message>
         <message>
             <location line="+6" />
@@ -350,7 +351,7 @@
         <message>
             <location line="+6" />
             <source>Invitation %1 %2</source>
-            <translation>Inbjudan%1%2</translation>
+            <translation>Inbjudan %1 %2</translation>
         </message>
         <message>
             <location line="+1" />
@@ -360,7 +361,7 @@
         <message>
             <location line="+1" />
             <source>received %1</source>
-            <translation>fick %1</translation>
+            <translation>mottagen %1</translation>
         </message>
         <message>
             <location line="+6" />
@@ -373,7 +374,7 @@
         <message>
             <location filename="../core/GameManager.cpp" line="+95" />
             <source>GXS tunnels are not available yet.</source>
-            <translation>GXS-tunnlar är inte tillgängliga ännu.</translation>
+            <translation>GXS-tunnlar är inte tillgängliga än.</translation>
         </message>
         <message>
             <location line="+4" />
@@ -383,12 +384,12 @@
         <message>
             <location line="+4" />
             <source>%1 allows at most %2 players.</source>
-            <translation>%1 tillåter högst %2-spelare.</translation>
+            <translation>%1 tillåter högst %2 spelare.</translation>
         </message>
         <message>
             <location line="+4" />
             <source>Invite at least %1 players.</source>
-            <translation>Bjud in minst %1-spelare.</translation>
+            <translation>Bjud in minst %1 spelare.</translation>
         </message>
         <message>
             <location line="+12" />
@@ -403,27 +404,27 @@
         <message>
             <location line="+47" />
             <source>the host invited us again – answering on this tunnel</source>
-            <translation>värden bjöd in oss igen – svarade på den här tunneln</translation>
+            <translation>värden bjöd in oss igen – svarar på denna tunnel</translation>
         </message>
         <message>
             <location line="+12" />
             <source>ignored: invitation is from another identity</source>
-            <translation>ignoreras: inbjudan kommer från en annan identitet</translation>
+            <translation>ignorerad: inbjudan kommer från en annan identitet</translation>
         </message>
         <message>
             <location line="+20" />
             <source>no table or invitation with this id here (%1)</source>
-            <translation>ingen tabell eller inbjudan med detta ID här (%1)</translation>
+            <translation>inget bord eller inbjudan med detta id här (%1)</translation>
         </message>
         <message>
             <location line="+39" />
             <source>invitation declined automatically: %1</source>
-            <translation>inbjudan avvisades automatiskt: %1</translation>
+            <translation>inbjudan avböjd automatiskt: %1</translation>
         </message>
         <message>
             <location line="+9" />
             <source>invitation to %1 received</source>
-            <translation>inbjudan till%1mottagen</translation>
+            <translation>inbjudan till %1 mottagen</translation>
         </message>
     </context>
     <context>
@@ -431,12 +432,12 @@
         <message>
             <location filename="../core/GameSession.cpp" line="+306" />
             <source>talking to the host over another tunnel from now on</source>
-            <translation>pratar med värden över en annan tunnel från och med nu</translation>
+            <translation>pratar med värden via en annan tunnel från och med nu</translation>
         </message>
         <message>
             <location line="+21" />
             <source>our tunnel to the host was closed – reconnecting</source>
-            <translation>vår tunnel till värden stängdes – återansluter</translation>
+            <translation>vår tunnel till värden stängdes – ansluter igen</translation>
         </message>
         <message>
             <location line="+1" />
@@ -446,43 +447,43 @@
         <message>
             <location line="+6" />
             <source>the host has not confirmed us yet – sending accept again</source>
-            <translation>värden har inte bekräftat oss ännu – skickar acceptera igen</translation>
+            <translation>värden har inte bekräftat oss än – skickar accept igen</translation>
         </message>
         <message>
             <location line="+10" />
             <location line="+205" />
             <source>tunnel to %1 was closed – reconnecting</source>
-            <translation>tunneln till%1stängdes – återansluter</translation>
+            <translation>tunneln till %1 stängdes – ansluter igen</translation>
         </message>
         <message>
             <location line="-204" />
             <source>tunnel to %1 is gone – opening a new one</source>
-            <translation>tunneln till%1är borta – öppnar en ny</translation>
+            <translation>tunneln till %1 är borta – öppnar en ny</translation>
         </message>
         <message>
             <location line="+38" />
             <source>late join: takes over the bot</source>
-            <translation>sen gå med: tar över boten</translation>
+            <translation>sen anslutning: tar över efter boten</translation>
         </message>
         <message>
             <location line="+10" />
             <source>%1 from an identity not expected at this table</source>
-            <translation>%1 från en identitet som inte förväntas vid denna tabell</translation>
+            <translation>%1 från en identitet som inte väntas vid detta bord</translation>
         </message>
         <message>
             <location line="+25" />
             <source>%1 joined the table</source>
-            <translation>%1 gick med i bordet</translation>
+            <translation>%1 satte sig vid bordet</translation>
         </message>
         <message>
             <location line="+7" />
             <source>accept again – confirming once more</source>
-            <translation>acceptera igen – bekräftar en gång till</translation>
+            <translation>accept igen – bekräftar en gång till</translation>
         </message>
         <message>
             <location line="+6" />
             <source>accept during the game – sending the start again</source>
-            <translation>acceptera under spelet – skickar starten igen</translation>
+            <translation>accept under spelet – skickar start igen</translation>
         </message>
         <message>
             <location line="+17" />
@@ -492,27 +493,27 @@
         <message>
             <location line="+10" />
             <source>%1 not from the host – ignored</source>
-            <translation>%1 inte från värden – ignoreras</translation>
+            <translation>%1 inte från värden – ignorerat</translation>
         </message>
         <message>
             <location line="+13" />
             <source>the game started</source>
-            <translation>spelet började</translation>
+            <translation>spelet har startat</translation>
         </message>
         <message>
             <location line="+6" />
             <source>start ignored: %1 seats</source>
-            <translation>start ignoreras:%1platser</translation>
+            <translation>start ignorerad: %1 platser</translation>
         </message>
         <message>
             <location line="+23" />
             <source>The game started without you.</source>
-            <translation>Spelet började utan dig.</translation>
+            <translation>Spelet startade utan dig.</translation>
         </message>
         <message>
             <location line="+2" />
             <source>The invitation expired.</source>
-            <translation>Inbjudan gick ut.</translation>
+            <translation>Inbjudan har gått ut.</translation>
         </message>
         <message>
             <location line="+2" />
@@ -527,22 +528,22 @@
         <message>
             <location line="+6" />
             <source>the tunnel to the host was closed – reconnecting</source>
-            <translation>tunneln till värden stängdes – återansluter</translation>
+            <translation>tunneln till värden stängdes – ansluter igen</translation>
         </message>
         <message>
             <location line="+7" />
             <source>Connection to the host lost, waiting for it to come back…</source>
-            <translation>Anslutningen till värden förlorade, väntar på att den ska komma tillbaka...</translation>
+            <translation>Anslutningen till värden bröts, väntar på att den kommer tillbaka…</translation>
         </message>
         <message>
             <location line="+3" />
             <source>The connection to the host was lost.</source>
-            <translation>Anslutningen till värden förlorades.</translation>
+            <translation>Anslutningen till värden bröts.</translation>
         </message>
         <message>
             <location line="+49" />
             <source>lost the connection</source>
-            <translation>förlorade anslutningen</translation>
+            <translation>tappade anslutningen</translation>
         </message>
         <message>
             <location line="+21" />
@@ -552,12 +553,12 @@
         <message>
             <location line="+8" />
             <source>%1 %2 – a bot plays on.</source>
-            <translation>%1%2– en bot spelar vidare.</translation>
+            <translation>%1 %2 – en bot spelar vidare.</translation>
         </message>
         <message>
             <location line="+38" />
             <source>%1 joined and takes over from the bot.</source>
-            <translation>%1 gick med och tar över från boten.</translation>
+            <translation>%1 har anslutit och tar över efter boten.</translation>
         </message>
         <message>
             <location line="+37" />
@@ -567,12 +568,12 @@
         <message>
             <location line="+3" />
             <source>%1 has not joined (yet) – a bot keeps the seat</source>
-            <translation>%1 har inte gått med (ännu) – en bot behåller plats</translation>
+            <translation>%1 har inte anslutit (än) – en bot håller platsen</translation>
         </message>
         <message>
             <location line="+87" />
             <source>seq %1, hash %2</source>
-            <translation>seq%1, hash %2</translation>
+            <translation>seq %1, hash %2</translation>
         </message>
         <message>
             <location line="+47" />
@@ -587,7 +588,7 @@
         <message>
             <location line="+7" />
             <source>table ended: %1</source>
-            <translation>tabellen avslutad: %1</translation>
+            <translation>bord avslutat: %1</translation>
         </message>
         <message>
             <location line="+19" />
@@ -597,32 +598,32 @@
         <message>
             <location line="+1" />
             <source>%1 – %2's table</source>
-            <translation>%1 – %2:s tabell</translation>
+            <translation>%1 – bordet hos %2</translation>
         </message>
         <message>
             <location line="+8" />
             <source>You're in! Waiting for the host to start the game</source>
-            <translation>Du är med! Väntar på att värden ska starta spelet</translation>
+            <translation>Du är med! Väntar på att värden startar spelet</translation>
         </message>
         <message>
             <location line="+1" />
             <source>Telling %1 that you join…</source>
-            <translation>Berättar för%1att du går med...</translation>
+            <translation>Berättar för %1 att du är med…</translation>
         </message>
         <message>
             <location line="+7" />
             <source>%1 joined, waiting for %2 more</source>
-            <translation>%1 gick med och väntade på%2mer</translation>
+            <translation>%1 är med, väntar på %2 till</translation>
         </message>
         <message>
             <location line="+1" />
             <source>Everyone is here – start when you're ready!</source>
-            <translation>Alla är här – börja när du är redo!</translation>
+            <translation>Alla är här – starta när du är redo!</translation>
         </message>
         <message>
             <location line="+1" />
             <source>Nobody else is coming – the computer fills the seats!</source>
-            <translation>Ingen annan kommer – datorn fyller platserna!</translation>
+            <translation>Ingen mer kommer – datorn fyller platserna!</translation>
         </message>
         <message>
             <location line="+2" />
@@ -632,7 +633,7 @@
         <message>
             <location line="+8" />
             <source>Connection lost…</source>
-            <translation>Anslutning förlorad...</translation>
+            <translation>Anslutningen bröts…</translation>
         </message>
         <message>
             <location line="+2" />
@@ -642,23 +643,23 @@
         <message>
             <location line="+2" />
             <source>Invitation received, deciding…</source>
-            <translation>Inbjudan mottagen, beslutar...</translation>
+            <translation>Inbjudan mottagen, funderar…</translation>
         </message>
         <message>
             <location line="+1" />
             <source>Invitation sent…</source>
-            <translation>Inbjudan har skickats...</translation>
+            <translation>Inbjudan skickad…</translation>
         </message>
         <message>
             <location line="+0" />
             <source>Connecting to %1…</source>
-            <translation>Ansluter till%1…</translation>
+            <translation>Ansluter till %1…</translation>
         </message>
         <message>
             <location line="+1" />
             <location line="+52" />
             <source>Joined</source>
-            <translation>Gick med</translation>
+            <translation>Med</translation>
         </message>
         <message>
             <location line="-51" />
@@ -668,12 +669,12 @@
         <message>
             <location line="+0" />
             <source>Declined</source>
-            <translation>Avvisade</translation>
+            <translation>Avböjd</translation>
         </message>
         <message>
             <location line="+1" />
             <source>Left – bot plays</source>
-            <translation>Vänster – bot spelar</translation>
+            <translation>Lämnade – bot spelar</translation>
         </message>
         <message>
             <location line="+2" />
@@ -683,7 +684,7 @@
         <message>
             <location line="+1" />
             <source>Bot until %1 joins</source>
-            <translation>Bot tills%1går med</translation>
+            <translation>Bot tills %1 ansluter</translation>
         </message>
         <message>
             <location line="+1" />
@@ -703,7 +704,7 @@
         <message>
             <location line="+2" />
             <source>Confirming…</source>
-            <translation>Bekräftar...</translation>
+            <translation>Bekräftar…</translation>
         </message>
     </context>
     <context>
@@ -711,7 +712,7 @@
         <message>
             <location filename="../gui/GameSettingsDialog.ui" line="+14" />
             <source>RetroGames Settings</source>
-            <translation>RetroGames Inställningar</translation>
+            <translation>RetroGames-inställningar</translation>
         </message>
         <message>
             <location line="+27" />
@@ -729,7 +730,7 @@
             <location line="-137" />
             <location line="+183" />
             <source>Sounds</source>
-            <translation>Låter</translation>
+            <translation>Ljud</translation>
         </message>
         <message>
             <location line="-178" />
@@ -755,62 +756,62 @@
         <message>
             <location line="+7" />
             <source>Only accept invitations from "My players"</source>
-            <translation>Acceptera endast inbjudningar från "Mina spelare"</translation>
+            <translation>Acceptera bara inbjudningar från "Mina spelare"</translation>
         </message>
         <message>
             <location line="+3" />
             <source>Invitations from anybody else are declined automatically</source>
-            <translation>Inbjudningar från någon annan avvisas automatiskt</translation>
+            <translation>Inbjudningar från alla andra avböjs automatiskt</translation>
         </message>
         <message>
             <location line="+7" />
             <source>Others are declined automatically, the host sees a bot in that seat.</source>
-            <translation>Andra avvisas automatiskt, värden ser en bot i den plats.</translation>
+            <translation>Andra avböjs automatiskt, värden ser en bot på den platsen.</translation>
         </message>
         <message>
             <location line="+13" />
             <source>Debug</source>
-            <translation>Felsök</translation>
+            <translation>Felsökning</translation>
         </message>
         <message>
             <location line="+6" />
             <source>Show the "Debug…" button on game tables</source>
-            <translation>Visa knappen "Debug..." på spelbord</translation>
+            <translation>Visa knappen "Felsök…" vid spelborden</translation>
         </message>
         <message>
             <location line="+3" />
             <source>Opens the debug window of a table: its packets, tunnels and game state</source>
-            <translation>Öppnar felsökningsfönstret för en tabell: dess paket, tunnlar och speltillstånd</translation>
+            <translation>Öppnar felsökningsfönstret för ett bord: dess paket, tunnlar och speltillstånd</translation>
         </message>
         <message>
             <location line="+49" />
             <source>Add the people I play with to "My players" automatically</source>
-            <translation>Lägg till personerna jag spelar med till "Mina spelare" automatiskt</translation>
+            <translation>Lägg automatiskt till dem jag spelar med i "Mina spelare"</translation>
         </message>
         <message>
             <location line="+46" />
             <source>Sound effects of each game.</source>
-            <translation>Ljudeffekter av varje spel.</translation>
+            <translation>Ljudeffekter för varje spel.</translation>
         </message>
         <message>
             <location line="+28" />
             <source>All on</source>
-            <translation>Allt på</translation>
+            <translation>Alla på</translation>
         </message>
         <message>
             <location line="+7" />
             <source>All off</source>
-            <translation>Allt avstängt</translation>
+            <translation>Alla av</translation>
         </message>
         <message>
             <location line="+48" />
             <source>Card back, card faces and table cloth of the card games (One Card, Hearts, Rummy, Poker).</source>
-            <translation>Kortbaksida, kortsidor och duk för kortspelen (ett kort, hjärtan, rummy, poker).</translation>
+            <translation>Kortbaksida, kortframsidor och bordsduk för kortspelen (One Card, Hjärter, Rummy, Poker).</translation>
         </message>
         <message>
             <location line="+15" />
             <source>Card appearance…</source>
-            <translation>Kortets utseende...</translation>
+            <translation>Kortens utseende…</translation>
         </message>
     </context>
     <context>
@@ -818,7 +819,7 @@
         <message>
             <location filename="../gui/GameTableDebugDialog.ui" line="+14" />
             <source>Table debug</source>
-            <translation>Tabellfelsökning</translation>
+            <translation>Bordsfelsökning</translation>
         </message>
         <message>
             <location line="+29" />
@@ -828,7 +829,7 @@
         <message>
             <location line="+17" />
             <source>Table:</source>
-            <translation>Tabell:</translation>
+            <translation>Bord:</translation>
         </message>
         <message>
             <location line="+17" />
@@ -838,17 +839,17 @@
         <message>
             <location line="+17" />
             <source>State:</source>
-            <translation>Ange:</translation>
+            <translation>Tillstånd:</translation>
         </message>
         <message>
             <location line="+3" />
             <source>Sequence number of the last state this seat shows and the hash of the part of it every seat sees. Seats at the same sequence number must show the same hash; a different hash means the tables are out of sync.</source>
-            <translation>Sekvensnummer för det senaste tillståndet som denna plats visar och hashen för den del av den varje plats ser. Platser med samma sekvensnummer måste visa samma hash; en annan hash betyder att tabellerna är osynkroniserade.</translation>
+            <translation>Sekvensnumret för det senaste tillståndet som denna plats visar och hashen för den del av det som alla platser ser. Platser med samma sekvensnummer måste visa samma hash; en annan hash betyder att borden inte är synkroniserade.</translation>
         </message>
         <message>
             <location line="+13" />
             <source>font-weight: 600;</source>
-            <translation>teckensnittsvikt: 600;</translation>
+            <translation>font-weight: 600;</translation>
         </message>
         <message>
             <location line="+26" />
@@ -863,12 +864,12 @@
         <message>
             <location line="+7" />
             <source>Show a line for every state this seat received (seq and hash)</source>
-            <translation>Visa en rad för varje tillstånd som denna plats fick (seq och hash)</translation>
+            <translation>Visa en rad för varje tillstånd som denna plats har tagit emot (seq och hash)</translation>
         </message>
         <message>
             <location line="+3" />
             <source>States</source>
-            <translation>Stater</translation>
+            <translation>Tillstånd</translation>
         </message>
         <message>
             <location line="+35" />
@@ -899,34 +900,34 @@
         <message>
             <location line="+5" />
             <source>Bytes</source>
-            <translation>Bytes</translation>
+            <translation>Byte</translation>
         </message>
         <message>
             <location line="+5" />
             <source>Note</source>
-            <translation>Notera</translation>
+            <translation>Anteckning</translation>
         </message>
         <message>
             <location line="+9" />
             <location line="+93" />
             <location filename="../gui/GameTableDebugDialog.cpp" line="+167" />
             <source>State</source>
-            <translation>Ange</translation>
+            <translation>Tillstånd</translation>
         </message>
         <message>
             <location line="-72" />
             <source>The last state the host sent to this seat (for the host: the state of its own seat). Own cards and legal moves are only in the state of their seat, so they are not part of the hash.</source>
-            <translation>Det sista tillståndet som värden skickade till denna plats (för värden: tillståndet för sin egen plats). Egna kort och lagliga drag är bara i sitt säte, så de är inte en del av hashen.</translation>
+            <translation>Det senaste tillståndet som värden skickade till denna plats (för värden: tillståndet för den egna platsen). Egna kort och tillåtna drag finns bara i tillståndet för den egna platsen, så de ingår inte i hashen.</translation>
         </message>
         <message>
             <location line="+21" />
             <source>Seats</source>
-            <translation>Säten</translation>
+            <translation>Platser</translation>
         </message>
         <message>
             <location line="+31" />
             <source>Seat</source>
-            <translation>Säte</translation>
+            <translation>Plats</translation>
         </message>
         <message>
             <location line="+5" />
@@ -936,7 +937,7 @@
         <message>
             <location line="+5" />
             <source>Kind</source>
-            <translation>Snäll</translation>
+            <translation>Typ</translation>
         </message>
         <message>
             <location line="+5" />
@@ -966,7 +967,7 @@
         <message>
             <location line="+7" />
             <source>Copy game, table, seats, state and events, e.g. to send them to a developer</source>
-            <translation>Kopiera spel, bord, platser, stat och evenemang, t.ex. för att skicka dem till en utvecklare</translation>
+            <translation>Kopiera spel, bord, platser, tillstånd och händelser, t.ex. för att skicka dem till en utvecklare</translation>
         </message>
         <message>
             <location line="+3" />
@@ -981,7 +982,7 @@
         <message>
             <location line="+3" />
             <source>Save report…</source>
-            <translation>Spara rapport...</translation>
+            <translation>Spara rapport…</translation>
         </message>
         <message>
             <location line="+20" />
@@ -996,12 +997,12 @@
         <message>
             <location line="+113" />
             <source>%1 (%2, protocol %3)</source>
-            <translation>%1 (%2, protokoll%3)</translation>
+            <translation>%1 (%2, protokoll %3)</translation>
         </message>
         <message>
             <location line="+6" />
             <source>seat %1</source>
-            <translation>säte %1</translation>
+            <translation>plats %1</translation>
         </message>
         <message>
             <location line="+2" />
@@ -1011,27 +1012,27 @@
         <message>
             <location line="+1" />
             <source>guest of %1 as %2, %3</source>
-            <translation>gäst hos%1som%2, %3</translation>
+            <translation>gäst hos %1 som %2, %3</translation>
         </message>
         <message>
             <location line="+4" />
             <source> – tunnel to the host %1: %2</source>
-            <translation>– tunnel till värden%1: %2</translation>
+            <translation> – tunnel till värden %1: %2</translation>
         </message>
         <message>
             <location line="+9" />
             <source>no game state yet</source>
-            <translation>inget spelläge ännu</translation>
+            <translation>inget speltillstånd än</translation>
         </message>
         <message>
             <location line="+1" />
             <source>seq %1 · hash %2</source>
-            <translation>seq%1· hash %2</translation>
+            <translation>seq %1 · hash %2</translation>
         </message>
         <message>
             <location line="+19" />
             <source>No game state yet: the game has not started, or this seat has not received a state from the host.</source>
-            <translation>Inget spelläge ännu: spelet har inte startat, eller så har denna plats inte fått något tillstånd från värden.</translation>
+            <translation>Inget speltillstånd än: spelet har inte startat, eller så har denna plats inte fått något tillstånd från värden.</translation>
         </message>
         <message>
             <location line="+14" />
@@ -1051,7 +1052,7 @@
         <message>
             <location line="+11" />
             <source>Created: %1</source>
-            <translation>Skapad: %1</translation>
+            <translation>Skapat: %1</translation>
         </message>
         <message>
             <location line="+1" />
@@ -1061,7 +1062,7 @@
         <message>
             <location line="+1" />
             <source>Table: %1</source>
-            <translation>Tabell: %1</translation>
+            <translation>Bord: %1</translation>
         </message>
         <message>
             <location line="+1" />
@@ -1076,12 +1077,12 @@
         <message>
             <location line="+1" />
             <source>Seats:</source>
-            <translation>Säten:</translation>
+            <translation>Platser:</translation>
         </message>
         <message>
             <location line="+7" />
             <source>State (as shown by this seat):</source>
-            <translation>Ange (som visas av denna plats):</translation>
+            <translation>Tillstånd (som denna plats visar det):</translation>
         </message>
         <message>
             <location line="+1" />
@@ -1091,7 +1092,7 @@
         <message>
             <location line="+14" />
             <source>Save table debug report</source>
-            <translation>Spara tabellfelsökningsrapport</translation>
+            <translation>Spara bordets felsökningsrapport</translation>
         </message>
         <message>
             <location line="+1" />
@@ -1120,12 +1121,12 @@
         <message>
             <location line="+7" />
             <source>Waiting for players…</source>
-            <translation>Väntar på spelare...</translation>
+            <translation>Väntar på spelare…</translation>
         </message>
         <message>
             <location line="+52" />
             <source>Seat</source>
-            <translation>Säte</translation>
+            <translation>Plats</translation>
         </message>
         <message>
             <location line="+5" />
@@ -1150,12 +1151,12 @@
         <message>
             <location line="+91" />
             <source>State, sequence number and state hash of this table, its seats and every message of the table. Players looking at the same sequence number must see the same hash.</source>
-            <translation>Tillstånd, sekvensnummer och tillståndshash för denna tabell, dess platser och varje meddelande i bordet. Spelare som tittar på samma sekvensnummer måste se samma hash.</translation>
+            <translation>Tillstånd, sekvensnummer och tillståndshash för detta bord, dess platser och alla bordets meddelanden. Spelare som tittar på samma sekvensnummer måste se samma hash.</translation>
         </message>
         <message>
             <location line="+3" />
             <source>Debug…</source>
-            <translation>Felsök...</translation>
+            <translation>Felsök…</translation>
         </message>
         <message>
             <location line="+7" />
@@ -1171,7 +1172,7 @@
         <message>
             <location line="+17" />
             <source>Leave this table?</source>
-            <translation>Lämna det här bordet?</translation>
+            <translation>Lämna detta bord?</translation>
         </message>
     </context>
     <context>
@@ -1179,52 +1180,52 @@
         <message>
             <location filename="../games/hearts/HeartsModule.cpp" line="+41" />
             <source>Hearts</source>
-            <translation>Hjärtan</translation>
+            <translation>Hjärter</translation>
         </message>
         <message>
             <location line="+3" />
             <source>The classic trick-taking card game for 4 players. Pass three cards, avoid hearts and the queen of spades – or take them all and shoot the moon! Lowest score wins.</source>
-            <translation>Det klassiska kortspelet för 4 spelare. Passera tre kort, undvik hjärtan och spaderdrottningen – eller ta alla och skjut månen! Lägsta poäng vinner.</translation>
+            <translation>Det klassiska stickspelet för 4 spelare. Skicka vidare tre kort, undvik hjärter och spader dam – eller ta allihop och skjut månen! Lägst poäng vinner.</translation>
         </message>
         <message>
             <location filename="../games/hearts/HeartsProtocol.cpp" line="+164" />
             <source>clubs</source>
-            <translation>klubbar</translation>
+            <translation>klöver</translation>
         </message>
         <message>
             <location line="+1" />
             <source>diamonds</source>
-            <translation>diamanter</translation>
+            <translation>ruter</translation>
         </message>
         <message>
             <location line="+1" />
             <source>spades</source>
-            <translation>spadar</translation>
+            <translation>spader</translation>
         </message>
         <message>
             <location line="+1" />
             <source>hearts</source>
-            <translation>hjärtan</translation>
+            <translation>hjärter</translation>
         </message>
         <message>
             <location line="+16" />
             <source>Pass 3 cards to the left</source>
-            <translation>Passera 3 kort till vänster</translation>
+            <translation>Skicka 3 kort åt vänster</translation>
         </message>
         <message>
             <location line="+1" />
             <source>Pass 3 cards to the right</source>
-            <translation>Passera 3 kort till höger</translation>
+            <translation>Skicka 3 kort åt höger</translation>
         </message>
         <message>
             <location line="+1" />
             <source>Pass 3 cards across</source>
-            <translation>Passera 3 kort över</translation>
+            <translation>Skicka 3 kort över bordet</translation>
         </message>
         <message>
             <location line="+2" />
             <source>No passing this hand</source>
-            <translation>Ingen passerar denna hand</translation>
+            <translation>Inga kort skickas denna giv</translation>
         </message>
         <message>
             <location line="+6" />
@@ -1234,27 +1235,27 @@
         <message>
             <location line="+5" />
             <source>Hand %1 – %2.</source>
-            <translation>Hand%1–%2.</translation>
+            <translation>Giv %1 – %2.</translation>
         </message>
         <message>
             <location line="+2" />
             <source>Cards passed.</source>
-            <translation>Kort passerade.</translation>
+            <translation>Korten har skickats.</translation>
         </message>
         <message>
             <location line="+4" />
             <source>Hearts are broken!</source>
-            <translation>Hjärtan är krossade!</translation>
+            <translation>Hjärter är brutna!</translation>
         </message>
         <message>
             <location line="+2" />
             <source>%1 took the trick (+%2).</source>
-            <translation>%1 tog tricket (+%2).</translation>
+            <translation>%1 tog sticket (+%2).</translation>
         </message>
         <message>
             <location line="+1" />
             <source>%1 took the trick.</source>
-            <translation>%1 tog tricket.</translation>
+            <translation>%1 tog sticket.</translation>
         </message>
         <message>
             <location line="+2" />
@@ -1264,7 +1265,7 @@
         <message>
             <location line="+4" />
             <source>%1 won the game with %2 points!</source>
-            <translation>%1 vann spelet med%2poäng!</translation>
+            <translation>%1 vann spelet med %2 poäng!</translation>
         </message>
     </context>
     <context>
@@ -1272,27 +1273,27 @@
         <message>
             <location filename="../games/hearts/HeartsTable.ui" line="+14" />
             <source>Hearts</source>
-            <translation>Hjärtan</translation>
+            <translation>Hjärter</translation>
         </message>
         <message>
             <location line="+153" />
             <source>Pass 3 cards</source>
-            <translation>Passera 3 kort</translation>
+            <translation>Skicka 3 kort</translation>
         </message>
         <message>
             <location line="+63" />
             <source>Hand over</source>
-            <translation>Överlämna</translation>
+            <translation>Given är slut</translation>
         </message>
         <message>
             <location line="+44" />
             <source>Next hand</source>
-            <translation>Nästa hand</translation>
+            <translation>Nästa giv</translation>
         </message>
         <message>
             <location line="+112" />
             <source>Appearance…</source>
-            <translation>Utseende...</translation>
+            <translation>Utseende…</translation>
         </message>
         <message>
             <location line="+3" />
@@ -1330,7 +1331,7 @@
         <message>
             <location line="+61" />
             <source>Join table</source>
-            <translation>Gå med i tabellen</translation>
+            <translation>Sätt dig vid bordet</translation>
         </message>
         <message>
             <location line="+27" />
@@ -1345,12 +1346,12 @@
         <message>
             <location line="+20" />
             <source>Decline</source>
-            <translation>Avvisa</translation>
+            <translation>Avböj</translation>
         </message>
         <message>
             <location filename="../gui/IncomingInviteDialog.cpp" line="+53" />
             <source>&lt;b&gt;%1&lt;/b&gt; invites you to a table of &lt;b&gt;%2&lt;/b&gt;.</source>
-            <translation>&lt;b&gt;%1&lt;/b&gt; bjuder in till ett bord med&lt;b&gt;%2 &lt;/b&gt;.</translation>
+            <translation>&lt;b&gt;%1&lt;/b&gt; bjuder in dig till ett bord med &lt;b&gt;%2&lt;/b&gt;.</translation>
         </message>
         <message>
             <location line="+5" />
@@ -1360,7 +1361,7 @@
         <message>
             <location line="+4" />
             <source>Seats: %1</source>
-            <translation>Säten: %1</translation>
+            <translation>Platser: %1</translation>
         </message>
     </context>
     <context>
@@ -1368,12 +1369,12 @@
         <message>
             <location filename="../games/onecard/OneCardModule.cpp" line="+42" />
             <source>One Card</source>
-            <translation>Ett kort</translation>
+            <translation>One Card</translation>
         </message>
         <message>
             <location line="+3" />
             <source>Fast card game for 2 to 4 players. Match the colour or the symbol, hit the next player with Skip, Reverse and Draw cards, and don't forget to call ONE!</source>
-            <translation>Snabbt kortspel för 2 till 4 spelare. Matcha färgen eller symbolen, slå nästa spelare med Hoppa över, Reverse och Dra kort, och glöm inte att syna EN!</translation>
+            <translation>Snabbt kortspel för 2 till 4 spelare. Matcha färgen eller symbolen, sätt dit nästa spelare med Hoppa över-, Byt riktning- och Dra-kort, och glöm inte att ropa ONE!</translation>
         </message>
         <message>
             <location filename="../games/onecard/OneCardProtocol.cpp" line="+164" />
@@ -1403,22 +1404,22 @@
         <message>
             <location line="+1" />
             <source>%1 Reverse</source>
-            <translation>%1 Omvänd</translation>
+            <translation>%1 Byt riktning</translation>
         </message>
         <message>
             <location line="+1" />
             <source>%1 Draw Two</source>
-            <translation>%1 Draw Two</translation>
+            <translation>%1 Dra två</translation>
         </message>
         <message>
             <location line="+1" />
             <source>Wild</source>
-            <translation>Vild</translation>
+            <translation>Välj färg</translation>
         </message>
         <message>
             <location line="+1" />
             <source>Wild Draw Four</source>
-            <translation>Wild Draw Four</translation>
+            <translation>Välj färg dra fyra</translation>
         </message>
         <message>
             <location line="+8" />
@@ -1428,17 +1429,17 @@
         <message>
             <location line="+5" />
             <source>Round %1 – %2 starts.</source>
-            <translation>Omgången%1–%2startar.</translation>
+            <translation>Runda %1 – %2 börjar.</translation>
         </message>
         <message>
             <location line="+3" />
             <source>%1 played %2 → %3.</source>
-            <translation>%1 spelade%2→%3.</translation>
+            <translation>%1 spelade %2 → %3.</translation>
         </message>
         <message>
             <location line="+1" />
             <source>%1 played %2.</source>
-            <translation>%1 spelade%2.</translation>
+            <translation>%1 spelade %2.</translation>
         </message>
         <message>
             <location line="+2" />
@@ -1448,52 +1449,52 @@
         <message>
             <location line="+1" />
             <source>%1 could not draw, the deck is empty.</source>
-            <translation>%1 kunde inte rita, kortleken är tom.</translation>
+            <translation>%1 kunde inte dra, högen är tom.</translation>
         </message>
         <message>
             <location line="+2" />
             <source>%1 passed.</source>
-            <translation>%1 godkänd.</translation>
+            <translation>%1 passade.</translation>
         </message>
         <message>
             <location line="+2" />
             <source>%1 skipped.</source>
-            <translation>%1 hoppade över.</translation>
+            <translation>%1 hoppades över.</translation>
         </message>
         <message>
             <location line="+2" />
             <source>Direction reversed.</source>
-            <translation>Omvänd riktning.</translation>
+            <translation>Riktningen är ändrad.</translation>
         </message>
         <message>
             <location line="+2" />
             <source>%1 drew %2 cards.</source>
-            <translation>%1 drog %2-kort.</translation>
+            <translation>%1 drog %2 kort.</translation>
         </message>
         <message>
             <location line="+2" />
             <source>%1: “ONE!”</source>
-            <translation>%1 : "EN!"</translation>
+            <translation>%1: “ONE!”</translation>
         </message>
         <message>
             <location line="+2" />
             <source>%1 caught %2 without ONE!</source>
-            <translation>%1 fångade%2utan EN!</translation>
+            <translation>%1 ertappade %2 utan ONE!</translation>
         </message>
         <message>
             <location line="+2" />
             <source>The discard pile was shuffled into the deck.</source>
-            <translation>Avkastningshögen blandades in i däcket.</translation>
+            <translation>Slänghögen blandades in i högen.</translation>
         </message>
         <message>
             <location line="+2" />
             <source>%1 won the round (+%2 points).</source>
-            <translation>%1 vann omgången (+%2poäng).</translation>
+            <translation>%1 vann rundan (+%2 poäng).</translation>
         </message>
         <message>
             <location line="+2" />
             <source>%1 won the match with %2 points!</source>
-            <translation>%1 vann matchen med%2poäng!</translation>
+            <translation>%1 vann matchen med %2 poäng!</translation>
         </message>
     </context>
     <context>
@@ -1534,17 +1535,17 @@
         <message>
             <location filename="../games/onecard/OneCardTable.ui" line="+14" />
             <source>One Card</source>
-            <translation>Ett kort</translation>
+            <translation>One Card</translation>
         </message>
         <message>
             <location line="+182" />
             <source>Round over</source>
-            <translation>Runda över</translation>
+            <translation>Rundan är slut</translation>
         </message>
         <message>
             <location line="+41" />
             <source>Next round</source>
-            <translation>Nästa omgång</translation>
+            <translation>Nästa runda</translation>
         </message>
         <message>
             <location line="+60" />
@@ -1559,7 +1560,7 @@
         <message>
             <location line="+52" />
             <source>Keep card</source>
-            <translation>Behåll kort</translation>
+            <translation>Behåll kortet</translation>
         </message>
         <message>
             <location line="+3" />
@@ -1569,22 +1570,22 @@
         <message>
             <location line="+7" />
             <source>Draw</source>
-            <translation>Rita</translation>
+            <translation>Dra</translation>
         </message>
         <message>
             <location line="+3" />
             <source>Draw a card (or click the deck)</source>
-            <translation>Dra ett kort (eller klicka på leken)</translation>
+            <translation>Dra ett kort (eller klicka på högen)</translation>
         </message>
         <message>
             <location line="+13" />
             <source>ONE!</source>
-            <translation>EN!</translation>
+            <translation>ONE!</translation>
         </message>
         <message>
             <location line="+3" />
             <source>Call ONE before or right after playing your second-to-last card</source>
-            <translation>Ring ONE före eller direkt efter att du har spelat ditt näst sista kort</translation>
+            <translation>Ropa ONE innan eller direkt efter att du spelat ditt näst sista kort</translation>
         </message>
     </context>
     <context>
@@ -1592,12 +1593,12 @@
         <message>
             <location filename="../gui/PlayerItemDelegate.cpp" line="+109" />
             <source>Ready</source>
-            <translation>Klar</translation>
+            <translation>Redo</translation>
         </message>
         <message>
             <location line="+0" />
             <source>Connecting…</source>
-            <translation>Ansluter...</translation>
+            <translation>Ansluter…</translation>
         </message>
     </context>
     <context>
@@ -1618,7 +1619,7 @@
         <message>
             <location line="+3" />
             <source>No-limit Texas Hold'em tournament for 2 to 10 players, with a table in the style of PokerTH. Everybody starts with 5,000 chips, the blinds go up every 10 hands – the last player with chips wins.</source>
-            <translation>No-limit Texas Hold'em-turnering för 2 till 10 spelare, med ett bord i stil med PokerTH. Alla börjar med 5 000 marker, mörkarna går upp var 10:e händer – den sista spelaren med marker vinner.</translation>
+            <translation>No-limit Texas Hold'em-turnering för 2 till 10 spelare, med ett bord i PokerTH-stil. Alla börjar med 5 000 marker, blinds höjs var 10:e giv – den sista spelaren med marker vinner.</translation>
         </message>
         <message>
             <location filename="../games/poker/PokerProtocol.cpp" line="+224" />
@@ -1638,37 +1639,37 @@
         <message>
             <location line="+1" />
             <source>Three of a Kind</source>
-            <translation>Three of a Kind</translation>
+            <translation>Triss</translation>
         </message>
         <message>
             <location line="+1" />
             <source>Straight</source>
-            <translation>Rak</translation>
+            <translation>Stege</translation>
         </message>
         <message>
             <location line="+1" />
             <source>Flush</source>
-            <translation>Spola</translation>
+            <translation>Färg</translation>
         </message>
         <message>
             <location line="+1" />
             <source>Full House</source>
-            <translation>Fullt hus</translation>
+            <translation>Kåk</translation>
         </message>
         <message>
             <location line="+1" />
             <source>Four of a Kind</source>
-            <translation>Fyra lika</translation>
+            <translation>Fyrtal</translation>
         </message>
         <message>
             <location line="+1" />
             <source>Royal Flush</source>
-            <translation>Royal Flush</translation>
+            <translation>Royal flush</translation>
         </message>
         <message>
             <location line="+0" />
             <source>Straight Flush</source>
-            <translation>Straight Flush</translation>
+            <translation>Färgstege</translation>
         </message>
         <message>
             <location line="+8" />
@@ -1678,17 +1679,17 @@
         <message>
             <location line="+1" />
             <source>Fold</source>
-            <translation>Vik</translation>
+            <translation>Lägg dig</translation>
         </message>
         <message>
             <location line="+1" />
             <source>Check</source>
-            <translation>Kontrollera</translation>
+            <translation>Checka</translation>
         </message>
         <message>
             <location line="+1" />
             <source>Call</source>
-            <translation>Ring</translation>
+            <translation>Syna</translation>
         </message>
         <message>
             <location line="+1" />
@@ -1698,7 +1699,7 @@
         <message>
             <location line="+1" />
             <source>All-In</source>
-            <translation>All-In</translation>
+            <translation>All-in</translation>
         </message>
         <message>
             <location line="+8" />
@@ -1708,42 +1709,42 @@
         <message>
             <location line="+6" />
             <source>— Hand %1 — You deal.</source>
-            <translation>— Hand%1— Du delar.</translation>
+            <translation>— Giv %1 — Du ger.</translation>
         </message>
         <message>
             <location line="+1" />
             <source>— Hand %1 — %2 deals.</source>
-            <translation>— Hand%1—%2erbjudanden.</translation>
+            <translation>— Giv %1 — %2 ger.</translation>
         </message>
         <message>
             <location line="+1" />
             <source>Blinds go up: %1 / %2.</source>
-            <translation>Blinds går upp:%1/%2.</translation>
+            <translation>Blinds höjs: %1 / %2.</translation>
         </message>
         <message>
             <location line="+1" />
             <source>%1 posts the blind (%2).</source>
-            <translation>%1 lägger ut mörken (%2).</translation>
+            <translation>%1 lägger blind (%2).</translation>
         </message>
         <message>
             <location line="+1" />
             <source>%1 folds.</source>
-            <translation>%1 veck.</translation>
+            <translation>%1 lägger sig.</translation>
         </message>
         <message>
             <location line="+1" />
             <source>%1 checks.</source>
-            <translation>%1 kontrollerar.</translation>
+            <translation>%1 checkar.</translation>
         </message>
         <message>
             <location line="+1" />
             <source>%1 calls %2.</source>
-            <translation>%1 anropar%2.</translation>
+            <translation>%1 synar %2.</translation>
         </message>
         <message>
             <location line="+1" />
             <source>%1 raises to %2.</source>
-            <translation>%1 höjer till%2.</translation>
+            <translation>%1 höjer till %2.</translation>
         </message>
         <message>
             <location line="+1" />
@@ -1753,12 +1754,12 @@
         <message>
             <location line="+1" />
             <source>Flop: %1 %2 %3</source>
-            <translation>Flop:%1%2 %3</translation>
+            <translation>Flop: %1 %2 %3</translation>
         </message>
         <message>
             <location line="+1" />
             <source>Turn: %1</source>
-            <translation>Sväng: %1</translation>
+            <translation>Turn: %1</translation>
         </message>
         <message>
             <location line="+1" />
@@ -1768,32 +1769,32 @@
         <message>
             <location line="+2" />
             <source>%1 shows %2 %3 – %4.</source>
-            <translation>%1 visar%2%3 –%4.</translation>
+            <translation>%1 visar %2 %3 – %4.</translation>
         </message>
         <message>
             <location line="+1" />
             <source>%1 shows %2 %3.</source>
-            <translation>%1 visar%2%3 .</translation>
+            <translation>%1 visar %2 %3.</translation>
         </message>
         <message>
             <location line="+2" />
             <source>%1 wins %2.</source>
-            <translation>%1 vinner%2.</translation>
+            <translation>%1 vinner %2.</translation>
         </message>
         <message>
             <location line="+1" />
             <source>%1 wins %2 from side pot %3 with %4.</source>
-            <translation>%1 vinner%2från sidopotten%3med %4.</translation>
+            <translation>%1 vinner %2 från sidopott %3 med %4.</translation>
         </message>
         <message>
             <location line="+1" />
             <source>%1 wins %2 with %3.</source>
-            <translation>%1 vinner%2med %3.</translation>
+            <translation>%1 vinner %2 med %3.</translation>
         </message>
         <message>
             <location line="+1" />
             <source>%1 is out of chips – place %2.</source>
-            <translation>%1 har slut på marker – placera%2.</translation>
+            <translation>%1 har slut på marker – plats %2.</translation>
         </message>
         <message>
             <location line="+1" />
@@ -1811,32 +1812,32 @@
         <message>
             <location line="+21" />
             <source>Table</source>
-            <translation>Tabell</translation>
+            <translation>Bord</translation>
         </message>
         <message>
             <location line="+6" />
             <source>Default – seat boxes on a full table cloth</source>
-            <translation>Standard – sittlådor på en hel duk</translation>
+            <translation>Standard – spelarrutor på en hel bordsduk</translation>
         </message>
         <message>
             <location line="+7" />
             <source>Classic – oval table with a wooden rail</source>
-            <translation>Klassiskt – ovalt bord med träskena</translation>
+            <translation>Klassisk – ovalt bord med träkant</translation>
         </message>
         <message>
             <location line="+10" />
             <source>Bet display</source>
-            <translation>Insatsvisning</translation>
+            <translation>Visning av insatser</translation>
         </message>
         <message>
             <location line="+6" />
             <source>Bet inside the player box</source>
-            <translation>Satsa i spelarboxen</translation>
+            <translation>Insats inuti spelarrutan</translation>
         </message>
         <message>
             <location line="+7" />
             <source>Bet next to the player box</source>
-            <translation>Satsa bredvid spelarrutan</translation>
+            <translation>Insats bredvid spelarrutan</translation>
         </message>
     </context>
     <context>
@@ -1855,12 +1856,12 @@
         <message>
             <location line="+125" />
             <source>Check/Fold</source>
-            <translation>Kontrollera/vik</translation>
+            <translation>Checka/Lägg dig</translation>
         </message>
         <message>
             <location line="+3" />
             <source>When your turn comes: check if you can, otherwise fold</source>
-            <translation>När din tur kommer: kolla om du kan, annars vik</translation>
+            <translation>När det blir din tur: checka om du kan, annars lägg dig</translation>
         </message>
         <message>
             <location line="+25" />
@@ -1875,42 +1876,42 @@
         <message>
             <location line="+7" />
             <source>½ Pot</source>
-            <translation>½ Pot</translation>
+            <translation>½ pott</translation>
         </message>
         <message>
             <location line="+3" />
             <source>Raise half the pot</source>
-            <translation>Höj halva grytan</translation>
+            <translation>Höj med halva potten</translation>
         </message>
         <message>
             <location line="+7" />
             <source>Pot</source>
-            <translation>Kruka</translation>
+            <translation>Pott</translation>
         </message>
         <message>
             <location line="+3" />
             <source>Raise the size of the pot</source>
-            <translation>Höj storleken på potten</translation>
+            <translation>Höj med pottens storlek</translation>
         </message>
         <message>
             <location line="+39" />
             <source>Fold</source>
-            <translation>Vik</translation>
+            <translation>Lägg dig</translation>
         </message>
         <message>
             <location line="+3" />
             <source>Give up this hand</source>
-            <translation>Ge upp den här handen</translation>
+            <translation>Ge upp denna giv</translation>
         </message>
         <message>
             <location line="+7" />
             <source>Check</source>
-            <translation>Kontrollera</translation>
+            <translation>Checka</translation>
         </message>
         <message>
             <location line="+3" />
             <source>Check, or call the current bet</source>
-            <translation>Kontrollera, eller syna den aktuella insatsen</translation>
+            <translation>Checka, eller syna aktuell insats</translation>
         </message>
         <message>
             <location line="+7" />
@@ -1920,22 +1921,22 @@
         <message>
             <location line="+3" />
             <source>Bet or raise the amount on the left</source>
-            <translation>Satsa eller höj beloppet till vänster</translation>
+            <translation>Satsa eller höj med beloppet till vänster</translation>
         </message>
         <message>
             <location line="+7" />
             <source>All-In</source>
-            <translation>All-In</translation>
+            <translation>All-in</translation>
         </message>
         <message>
             <location line="+3" />
             <source>Put all your chips in</source>
-            <translation>Lägg alla dina marker i</translation>
+            <translation>Satsa alla dina marker</translation>
         </message>
         <message>
             <location line="+64" />
             <source>Hand</source>
-            <translation>Hand</translation>
+            <translation>Giv</translation>
         </message>
         <message>
             <location line="+7" />
@@ -1948,7 +1949,7 @@
         <message>
             <location line="-41" />
             <source>Blinds</source>
-            <translation>Persienner</translation>
+            <translation>Blinds</translation>
         </message>
         <message>
             <location line="+17" />
@@ -1968,22 +1969,22 @@
         <message>
             <location line="+15" />
             <source>Table…</source>
-            <translation>Tabell…</translation>
+            <translation>Bord…</translation>
         </message>
         <message>
             <location line="+3" />
             <source>Table layout, bet display, PokerTH table style</source>
-            <translation>Bordslayout, insatsvisning, PokerTH-tabellstil</translation>
+            <translation>Bordslayout, visning av insatser, PokerTH-bordsstil</translation>
         </message>
         <message>
             <location line="+7" />
             <source>Cards…</source>
-            <translation>Kort...</translation>
+            <translation>Kort…</translation>
         </message>
         <message>
             <location line="+3" />
             <source>Card back, card faces and table cloth</source>
-            <translation>Kortbaksida, kortytor och duk</translation>
+            <translation>Kortbaksida, kortframsidor och bordsduk</translation>
         </message>
         <message>
             <location line="+7" />
@@ -2001,12 +2002,12 @@
         <message>
             <location filename="../RetroGamesPlugin.cpp" line="+144" />
             <source>&lt;h3&gt;RetroGames&lt;/h3&gt;&lt;p&gt;Play card and board games with your contacts over encrypted GXS tunnels. Empty seats are filled with computer players.&lt;/p&gt;&lt;p&gt;Games:&lt;/p&gt;&lt;ul&gt;</source>
-            <translation>&lt;h3&gt; RetroGames&lt;/h3&gt;&lt;p&gt; Spela kort- och brädspel med dina kontakter över krypterade GXS-tunnlar. Tomma platser är fyllda med datorspelare.&lt;/p&gt;&lt;p&gt; Spel:&lt;/p&gt;&lt;ul&gt;</translation>
+            <translation>&lt;h3&gt;RetroGames&lt;/h3&gt;&lt;p&gt;Spela kort- och brädspel med dina kontakter via krypterade GXS-tunnlar. Tomma platser fylls med datorspelare.&lt;/p&gt;&lt;p&gt;Spel:&lt;/p&gt;&lt;ul&gt;</translation>
         </message>
         <message>
             <location line="+7" />
             <source>&lt;p&gt;Version %1.%2.%3 (commit %4)&lt;/p&gt;</source>
-            <translation>&lt;p&gt; Version%1.%2.%3(commit%4) &lt;/p&gt;</translation>
+            <translation>&lt;p&gt;Version %1.%2.%3 (commit %4)&lt;/p&gt;</translation>
         </message>
         <message>
             <location line="+4" />
@@ -2021,7 +2022,7 @@
         <message>
             <location filename="../core/GameTunnelService.cpp" line="+93" />
             <source>no remote identity on this tunnel</source>
-            <translation>ingen fjärridentitet på den här tunneln</translation>
+            <translation>ingen fjärridentitet på denna tunnel</translation>
         </message>
         <message>
             <location line="+1" />
@@ -2036,12 +2037,12 @@
         <message>
             <location line="+1" />
             <source>identities are not available yet</source>
-            <translation>identiteter är inte tillgängliga ännu</translation>
+            <translation>identiteter är inte tillgängliga än</translation>
         </message>
         <message>
             <location line="+1" />
             <source>the other side is one of our own identities</source>
-            <translation>den andra sidan är en av våra egna identiteter</translation>
+            <translation>andra sidan är en av våra egna identiteter</translation>
         </message>
         <message>
             <location line="+1" />
@@ -2051,22 +2052,22 @@
         <message>
             <location line="+1" />
             <source>the other identity is banned</source>
-            <translation>den andra identiteten är förbjuden</translation>
+            <translation>den andra identiteten är bannlyst</translation>
         </message>
         <message>
             <location line="+14" />
             <source>empty or too big (limit %1 bytes)</source>
-            <translation>tom eller för stor (begränsa%1byte)</translation>
+            <translation>tomt eller för stort (gräns %1 byte)</translation>
         </message>
         <message>
             <location line="+14" />
             <source>not a RetroGames packet, or another protocol version</source>
-            <translation>inte ett RetroGames-paket eller någon annan protokollversion</translation>
+            <translation>inte ett RetroGames-paket, eller en annan protokollversion</translation>
         </message>
         <message>
             <location line="+8" />
             <source>RetroShare does not know this tunnel (any more)</source>
-            <translation>RetroShare känner inte till den här tunneln (längre)</translation>
+            <translation>RetroShare känner inte till denna tunnel (längre)</translation>
         </message>
         <message>
             <location line="+16" />
@@ -2081,17 +2082,17 @@
         <message>
             <location line="+5" />
             <source>Could not open a tunnel (error %1)</source>
-            <translation>Kunde inte öppna en tunnel (fel%1)</translation>
+            <translation>Kunde inte öppna en tunnel (fel %1)</translation>
         </message>
         <message>
             <location line="+1" />
             <source>could not open a tunnel (error %1)</source>
-            <translation>kunde inte öppna en tunnel (fel%1)</translation>
+            <translation>kunde inte öppna en tunnel (fel %1)</translation>
         </message>
         <message>
             <location line="+5" />
             <source>tunnel requested: %1</source>
-            <translation>begärd tunnel: %1</translation>
+            <translation>tunnel begärd: %1</translation>
         </message>
         <message>
             <location line="+1" />
@@ -2101,7 +2102,7 @@
         <message>
             <location line="+18" />
             <source>the peer closed its tunnel to us – opening our own</source>
-            <translation>kamraten stängde sin tunnel för oss – öppnade vår egen</translation>
+            <translation>peeren stängde sin tunnel till oss – öppnar vår egen</translation>
         </message>
         <message>
             <location line="+13" />
@@ -2111,48 +2112,48 @@
         <message>
             <location line="+8" />
             <source>not sent: too big</source>
-            <translation>inte skickat: för stor</translation>
+            <translation>inte skickat: för stort</translation>
         </message>
         <message>
             <location line="+6" />
             <source>not sent: RetroShare refused (tunnel unknown)</source>
-            <translation>inte skickat: RetroShare vägrade (tunnel okänd)</translation>
+            <translation>inte skickat: RetroShare vägrade (okänd tunnel)</translation>
         </message>
         <message>
             <location line="+1" />
             <source>queued, tunnel unknown</source>
-            <translation>köad, tunnel okänd</translation>
+            <translation>i kö, okänd tunnel</translation>
         </message>
         <message>
             <location line="+2" />
             <source>queued until the tunnel can talk (%1)</source>
-            <translation>i kö tills tunneln kan prata (%1)</translation>
+            <translation>i kö tills tunneln kan kommunicera (%1)</translation>
         </message>
         <message numerus="yes">
             <location line="+2" />
             <source>%n packet(s) not acknowledged yet</source>
             <translation>
-                <numerusform>%n-paketet/paketen har inte bekräftats ännu</numerusform>
-                <numerusform>%n-paketet/paketen har inte bekräftats ännu</numerusform>
+                <numerusform>%n paket ännu inte bekräftat</numerusform>
+                <numerusform>%n paket ännu inte bekräftade</numerusform>
             </translation>
         </message>
         <message>
             <location line="+22" />
             <source>tunnel not used any more, closing it in 5 minutes</source>
-            <translation>tunneln används inte längre, stänger den på 5 minuter</translation>
+            <translation>tunneln används inte längre, stängs om 5 minuter</translation>
         </message>
         <message numerus="yes">
             <location line="+17" />
             <source>closing tunnel (%n packet(s) still not acknowledged)</source>
             <translation>
-                <numerusform>stängning av tunneln ( %n-paket fortfarande inte kvitterade)</numerusform>
-                <numerusform>stängning av tunneln ( %n-paket fortfarande inte kvitterade)</numerusform>
+                <numerusform>stänger tunnel (%n paket fortfarande inte bekräftat)</numerusform>
+                <numerusform>stänger tunnel (%n paket fortfarande inte bekräftade)</numerusform>
             </translation>
         </message>
         <message>
             <location line="+1" />
             <source>closing tunnel</source>
-            <translation>stängningstunnel</translation>
+            <translation>stänger tunnel</translation>
         </message>
         <message>
             <location filename="../gui/GameDebugDialog.cpp" line="-237" />
@@ -2162,22 +2163,22 @@
         <message>
             <location line="+1" />
             <source>invited</source>
-            <translation>inbjudna</translation>
+            <translation>inbjuden</translation>
         </message>
         <message>
             <location line="+1" />
             <source>joined</source>
-            <translation>gick med</translation>
+            <translation>med</translation>
         </message>
         <message>
             <location line="+1" />
             <source>declined / no answer</source>
-            <translation>avvisade / inget svar</translation>
+            <translation>avböjt / inget svar</translation>
         </message>
         <message>
             <location line="+1" />
             <source>left</source>
-            <translation>vänster</translation>
+            <translation>lämnade</translation>
         </message>
         <message>
             <location line="+1" />
@@ -2201,7 +2202,7 @@
             <location line="+1" />
             <location filename="../gui/GameTableDebugDialog.cpp" line="+1" />
             <source>ended</source>
-            <translation>slutade</translation>
+            <translation>avslutat</translation>
         </message>
         <message>
             <location line="+7" />
@@ -2219,8 +2220,8 @@
             <location filename="../gui/GameTableDebugDialog.cpp" line="+3" />
             <source>, %n not acknowledged</source>
             <translation>
-                <numerusform>,%ninte bekräftad</numerusform>
-                <numerusform>,%ninte bekräftad</numerusform>
+                <numerusform>, %n inte bekräftat</numerusform>
+                <numerusform>, %n inte bekräftade</numerusform>
             </translation>
         </message>
         <message>
@@ -2236,17 +2237,17 @@
         <message>
             <location filename="../gui/RetroGamesPage.cpp" line="+76" />
             <source>today</source>
-            <translation>idag</translation>
+            <translation>i dag</translation>
         </message>
         <message>
             <location line="+1" />
             <source>yesterday</source>
-            <translation>igår</translation>
+            <translation>i går</translation>
         </message>
         <message>
             <location line="+1" />
             <source>%1 days ago</source>
-            <translation>%1 dagar sedan</translation>
+            <translation>för %1 dagar sedan</translation>
         </message>
         <message>
             <location line="+68" />
@@ -2256,12 +2257,12 @@
         <message>
             <location filename="../games/common/PlayingCards.cpp" line="-606" />
             <source>Blue lattice</source>
-            <translation>Blå galler</translation>
+            <translation>Blått gitter</translation>
         </message>
         <message>
             <location line="+1" />
             <source>Red lattice</source>
-            <translation>Rött galler</translation>
+            <translation>Rött gitter</translation>
         </message>
         <message>
             <location line="+1" />
@@ -2276,7 +2277,7 @@
         <message>
             <location line="+1" />
             <source>Starry night</source>
-            <translation>Stjärnklar natt</translation>
+            <translation>Stjärnnatt</translation>
         </message>
         <message>
             <location line="+8" />
@@ -2311,7 +2312,7 @@
         <message>
             <location line="+1" />
             <source>Dark wood</source>
-            <translation>Mörk trä</translation>
+            <translation>Mörkt trä</translation>
         </message>
     </context>
     <context>
@@ -2323,7 +2324,7 @@
             <location line="+87" />
             <location line="+34" />
             <source>RetroGames</source>
-            <translation>Retrospel</translation>
+            <translation>RetroGames</translation>
         </message>
         <message>
             <location line="+26" />
@@ -2333,17 +2334,17 @@
         <message>
             <location line="+3" />
             <source>Settings…</source>
-            <translation>Inställningar...</translation>
+            <translation>Inställningar…</translation>
         </message>
         <message>
             <location line="+7" />
             <source>Packets, tunnels and tables of RetroGames – to find out why a connection does not work</source>
-            <translation>Paket, tunnlar och tabeller för RetroGames – för att ta reda på varför en anslutning inte fungerar</translation>
+            <translation>Paket, tunnlar och bord i RetroGames – för att ta reda på varför en anslutning inte fungerar</translation>
         </message>
         <message>
             <location line="+3" />
             <source>Debug…</source>
-            <translation>Felsök...</translation>
+            <translation>Felsök…</translation>
         </message>
         <message>
             <location line="+35" />
@@ -2353,7 +2354,7 @@
         <message>
             <location line="+58" />
             <source>New table</source>
-            <translation>Ny tabell</translation>
+            <translation>Nytt bord</translation>
         </message>
         <message>
             <location line="+8" />
@@ -2363,7 +2364,7 @@
         <message>
             <location line="+19" />
             <source>Tick the players to invite – empty seats are played by the computer:</source>
-            <translation>Kryssa för spelarna som ska bjudas in – tomma platser spelas av datorn:</translation>
+            <translation>Bocka för spelarna du vill bjuda in – tomma platser spelas av datorn:</translation>
         </message>
         <message>
             <location line="+17" />
@@ -2380,12 +2381,12 @@
         <message>
             <location line="-119" />
             <source>&lt;p align="center"&gt;&lt;b&gt;No players yet&lt;/b&gt;&lt;br/&gt;Everyone you play with is added here automatically.&lt;br/&gt;Add more from &lt;i&gt;All identities&lt;/i&gt; or paste an identity ID below.&lt;/p&gt;</source>
-            <translation>&lt;p align="center"&gt;&lt;b&gt;Inga spelare ännu&lt;/b&gt;&lt;br/&gt; Alla du spelar med läggs till här automatiskt.&lt;br/&gt;Lägg till mer från&lt;i&gt;Alla identiteter&lt;/i&gt;eller klistra in ett identitets-ID nedan. &lt;/p&gt;</translation>
+            <translation>&lt;p align="center"&gt;&lt;b&gt;Inga spelare än&lt;/b&gt;&lt;br/&gt;Alla du spelar med läggs till här automatiskt.&lt;br/&gt;Lägg till fler från &lt;i&gt;Alla identiteter&lt;/i&gt; eller klistra in ett identitets-ID nedan.&lt;/p&gt;</translation>
         </message>
         <message>
             <location line="+18" />
             <source>Paste an identity ID to add a player…</source>
-            <translation>Klistra in ett identitets-ID för att lägga till en spelare...</translation>
+            <translation>Klistra in ett identitets-ID för att lägga till en spelare…</translation>
         </message>
         <message>
             <location line="+10" />
@@ -2400,7 +2401,7 @@
         <message>
             <location line="+3" />
             <source>Remove the selected player from this list</source>
-            <translation>Ta bort den valda spelaren från den här listan</translation>
+            <translation>Ta bort den valda spelaren från listan</translation>
         </message>
         <message>
             <location line="+10" />
@@ -2410,7 +2411,7 @@
         <message>
             <location line="+20" />
             <source>Search by name or ID…</source>
-            <translation>Sök på namn eller ID...</translation>
+            <translation>Sök på namn eller ID…</translation>
         </message>
         <message>
             <location line="+10" />
@@ -2426,22 +2427,22 @@
             <location line="+55" />
             <location filename="../gui/RetroGamesPage.cpp" line="+127" />
             <source>Add to my players</source>
-            <translation>Lägg till mina spelare</translation>
+            <translation>Lägg till i mina spelare</translation>
         </message>
         <message>
             <location line="+25" />
             <source>Seats:</source>
-            <translation>Säten:</translation>
+            <translation>Platser:</translation>
         </message>
         <message>
             <location line="+46" />
             <source>Play against the computer – all other seats are played by bots</source>
-            <translation>Spela mot datorn – alla andra platser spelas av bots</translation>
+            <translation>Spela mot datorn – alla andra platser spelas av botar</translation>
         </message>
         <message>
             <location line="+39" />
             <source>Create table and invite</source>
-            <translation>Skapa tabell och bjud in</translation>
+            <translation>Skapa bord och bjud in</translation>
         </message>
         <message>
             <location line="+40" />
@@ -2463,7 +2464,7 @@
         <message>
             <location line="-26" />
             <source>Received</source>
-            <translation>Mottaget</translation>
+            <translation>Mottagen</translation>
         </message>
         <message>
             <location line="+5" />
@@ -2490,7 +2491,7 @@
             <location filename="../gui/RetroGamesPage.cpp" line="-432" />
             <location line="+75" />
             <source>GXS tunnels not ready yet</source>
-            <translation>GXS-tunnlar inte klara ännu</translation>
+            <translation>GXS-tunnlar är inte redo än</translation>
         </message>
         <message>
             <location line="-32" />
@@ -2500,7 +2501,7 @@
         <message>
             <location line="+1" />
             <source>%1 to %2 players</source>
-            <translation>%1 till%2spelare</translation>
+            <translation>%1 till %2 spelare</translation>
         </message>
         <message numerus="yes">
             <location line="+44" />
@@ -2513,17 +2514,17 @@
         <message>
             <location line="+0" />
             <source>last played %1</source>
-            <translation>senast spelade %1</translation>
+            <translation>senast spelat %1</translation>
         </message>
         <message>
             <location line="+2" />
             <source>Added %1 · no games yet</source>
-            <translation>Lade till%1· inga spel ännu</translation>
+            <translation>Tillagd %1 · inga spel än</translation>
         </message>
         <message>
             <location line="+2" />
             <source>In your players</source>
-            <translation>I dina spelare</translation>
+            <translation>Bland dina spelare</translation>
         </message>
         <message>
             <location line="+8" />
@@ -2543,7 +2544,7 @@
         <message>
             <location line="+1" />
             <source>Contact</source>
-            <translation>Kontakta</translation>
+            <translation>Kontakt</translation>
         </message>
         <message>
             <location line="+0" />
@@ -2560,7 +2561,7 @@
         <message>
             <location line="-9" />
             <source>Paste the identity ID (32 hexadecimal characters) of the player to add.</source>
-            <translation>Klistra in identitets-ID (32 hexadecimala tecken) för spelaren att lägga till.</translation>
+            <translation>Klistra in identitets-ID:t (32 hexadecimala tecken) för spelaren som ska läggas till.</translation>
         </message>
         <message>
             <location line="+5" />
@@ -2570,7 +2571,7 @@
         <message>
             <location line="+4" />
             <source>This player is already in your list.</source>
-            <translation>Den här spelaren finns redan i din lista.</translation>
+            <translation>Denna spelare finns redan i din lista.</translation>
         </message>
         <message>
             <location line="+16" />
@@ -2595,30 +2596,30 @@
         <message>
             <location line="+20" />
             <source>&lt;span style='color:#c0392b'&gt;%1 has at most %2 players.&lt;/span&gt;</source>
-            <translation>&lt;span style='color:#c0392b'&gt;%1har som mest %2-spelare. &lt;/span&gt;</translation>
+            <translation>&lt;span style='color:#c0392b'&gt;%1 har högst %2 spelare.&lt;/span&gt;</translation>
         </message>
         <message>
             <location line="+32" />
             <source>&lt;span style='color:gray'&gt;Nobody invited yet – click players above to invite them.&lt;/span&gt;</source>
-            <translation>&lt;span style='color:gray'&gt; Ingen har bjudit in ännu – klicka på spelare ovan för att bjuda in dem. &lt;/span&gt;</translation>
+            <translation>&lt;span style='color:gray'&gt;Ingen inbjuden än – klicka på spelare ovan för att bjuda in dem.&lt;/span&gt;</translation>
         </message>
         <message>
             <location line="+5" />
             <source>&lt;b&gt;Invited:&lt;/b&gt; %1</source>
-            <translation>&lt;b&gt; Inbjuden:&lt;/b&gt;%1</translation>
+            <translation>&lt;b&gt;Inbjudna:&lt;/b&gt; %1</translation>
         </message>
         <message numerus="yes">
             <location line="+87" />
             <source>You + %n invited</source>
             <translation>
-                <numerusform>Du +%ninbjudna</numerusform>
-                <numerusform>Du +%ninbjudna</numerusform>
+                <numerusform>Du + %n inbjuden</numerusform>
+                <numerusform>Du + %n inbjudna</numerusform>
             </translation>
         </message>
         <message>
             <location line="+5" />
             <source>You + %1 invited + %2 computer</source>
-            <translation>Du +%1inbjuden +%2dator</translation>
+            <translation>Du + %1 inbjudna + %2 dator</translation>
         </message>
         <message>
             <location line="+46" />
@@ -2628,12 +2629,12 @@
         <message>
             <location line="+1" />
             <source>Join the table</source>
-            <translation>Gå med i bordet</translation>
+            <translation>Sätt dig vid bordet</translation>
         </message>
         <message>
             <location line="+2" />
             <source>Decline</source>
-            <translation>Avvisa</translation>
+            <translation>Avböj</translation>
         </message>
         <message>
             <location line="+5" />
@@ -2653,7 +2654,7 @@
         <message>
             <location line="+16" />
             <source>Leave this table?</source>
-            <translation>Lämna det här bordet?</translation>
+            <translation>Lämna detta bord?</translation>
         </message>
     </context>
     <context>
@@ -2666,7 +2667,7 @@
         <message>
             <location line="+3" />
             <source>Classic Rummy for 2 to 4 players. Draw, build sets and runs, lay off on any meld on the table and be the first to empty your hand – go out in one turn for a double-scoring "Rummy!"</source>
-            <translation>Klassisk Rummy för 2 till 4 spelare. Rita, bygg uppsättningar och körningar, lägg av på vilken blandning som helst på bordet och var den första att tömma din hand – gå ut i en sväng för ett dubbelt poäng "Rummy!"</translation>
+            <translation>Klassisk rummy för 2 till 4 spelare. Dra, bygg grupper och serier, lägg till på valfri kombination på bordet och var först med att tömma handen – gå ut på en tur för ett dubbelräknat "Rummy!"</translation>
         </message>
         <message>
             <location filename="../games/rummy/RummyProtocol.cpp" line="+174" />
@@ -2676,42 +2677,42 @@
         <message>
             <location line="+4" />
             <source>Round %1 – %2 starts.</source>
-            <translation>Omgången%1–%2startar.</translation>
+            <translation>Runda %1 – %2 börjar.</translation>
         </message>
         <message>
             <location line="+1" />
             <source>%1 drew from the deck.</source>
-            <translation>%1 drog från däck.</translation>
+            <translation>%1 drog från högen.</translation>
         </message>
         <message>
             <location line="+1" />
             <source>%1 took %2 from the discard pile.</source>
-            <translation>%1 tog%2från kasseringshögen.</translation>
+            <translation>%1 tog %2 från slänghögen.</translation>
         </message>
         <message>
             <location line="+1" />
             <source>%1 put down a meld.</source>
-            <translation>%1 lade ner en blandning.</translation>
+            <translation>%1 lade ut en kombination.</translation>
         </message>
         <message>
             <location line="+1" />
             <source>%1 laid off %2.</source>
-            <translation>%1 permitterade%2.</translation>
+            <translation>%1 lade till %2.</translation>
         </message>
         <message>
             <location line="+1" />
             <source>%1 discarded %2.</source>
-            <translation>%1 kasserade%2.</translation>
+            <translation>%1 slängde %2.</translation>
         </message>
         <message>
             <location line="+1" />
             <source>The discard pile was shuffled into the deck.</source>
-            <translation>Avkastningshögen blandades in i däcket.</translation>
+            <translation>Slänghögen blandades in i högen.</translation>
         </message>
         <message>
             <location line="+2" />
             <source>Rummy! %1 went out in one turn: +%2.</source>
-            <translation>Rummy! %1gick ut i ett varv: +%2.</translation>
+            <translation>Rummy! %1 gick ut på en tur: +%2.</translation>
         </message>
         <message>
             <location line="+1" />
@@ -2721,12 +2722,12 @@
         <message>
             <location line="+1" />
             <source>The deck ran out – nobody wins this round.</source>
-            <translation>Kortleken tog slut – ingen vinner den här omgången.</translation>
+            <translation>Högen tog slut – ingen vinner denna runda.</translation>
         </message>
         <message>
             <location line="+1" />
             <source>%1 won the game with %2 points!</source>
-            <translation>%1 vann spelet med%2poäng!</translation>
+            <translation>%1 vann spelet med %2 poäng!</translation>
         </message>
     </context>
     <context>
@@ -2739,32 +2740,32 @@
         <message>
             <location line="+185" />
             <source>Round over</source>
-            <translation>Runda över</translation>
+            <translation>Rundan är slut</translation>
         </message>
         <message>
             <location line="+44" />
             <source>Next round</source>
-            <translation>Nästa omgång</translation>
+            <translation>Nästa runda</translation>
         </message>
         <message>
             <location line="+112" />
             <source>Sort by rank</source>
-            <translation>Sortera efter rang</translation>
+            <translation>Sortera efter valör</translation>
         </message>
         <message>
             <location line="+3" />
             <source>Order the hand by suit or by rank</source>
-            <translation>Beställ handen efter färg eller efter rang</translation>
+            <translation>Sortera handen efter färg eller valör</translation>
         </message>
         <message>
             <location line="+7" />
             <source>Meld</source>
-            <translation>Meld</translation>
+            <translation>Lägg ut</translation>
         </message>
         <message>
             <location line="+3" />
             <source>Put the selected cards down as a set or a run</source>
-            <translation>Lägg ner de valda korten som ett set eller en körning</translation>
+            <translation>Lägg ut de valda korten som en grupp eller serie</translation>
         </message>
         <message>
             <location line="+13" />
@@ -2779,7 +2780,7 @@
         <message>
             <location line="+13" />
             <source>Appearance…</source>
-            <translation>Utseende...</translation>
+            <translation>Utseende…</translation>
         </message>
         <message>
             <location line="+3" />
@@ -2802,12 +2803,12 @@
         <message>
             <location filename="../games/tilerummy/TileModule.cpp" line="+41" />
             <source>Tile Rummy</source>
-            <translation>Kakel Rummy</translation>
+            <translation>Brickrummy</translation>
         </message>
         <message>
             <location line="+3" />
             <source>The rummy game with numbered tiles for 2 to 4 players. Build groups and runs, come out with 30 points, then rearrange the whole table to get rid of your tiles. First with an empty rack wins the round.</source>
-            <translation>Rummyspelet med numrerade brickor för 2 till 4 spelare. Bygg grupper och körningar, kom ut med 30 poäng, arrangera sedan om hela bordet för att bli av med dina brickor. Först med ett tomt ställ vinner omgången.</translation>
+            <translation>Rummyspelet med numrerade brickor för 2 till 4 spelare. Bygg grupper och serier, kom ut med 30 poäng och bygg sedan om hela bordet för att bli av med dina brickor. Först med tom brickhållare vinner rundan.</translation>
         </message>
         <message>
             <location filename="../games/tilerummy/TileProtocol.cpp" line="+181" />
@@ -2817,27 +2818,27 @@
         <message>
             <location line="+1" />
             <source>Tiles of the table cannot go back to your rack.</source>
-            <translation>Bordsplattor kan inte gå tillbaka till ditt ställ.</translation>
+            <translation>Brickor från bordet kan inte gå tillbaka till din brickhållare.</translation>
         </message>
         <message>
             <location line="+1" />
             <source>Play at least one tile of your rack, or draw.</source>
-            <translation>Spela minst en bricka i ditt rack, eller rita.</translation>
+            <translation>Spela minst en bricka från din brickhållare, eller dra.</translation>
         </message>
         <message>
             <location line="+1" />
             <source>Every set on the table must be a valid group or run.</source>
-            <translation>Varje set på bordet måste vara en giltig grupp eller körning.</translation>
+            <translation>Varje kombination på bordet måste vara en giltig grupp eller serie.</translation>
         </message>
         <message>
             <location line="+1" />
             <source>Your first play must be worth at least %1 points.</source>
-            <translation>Ditt första spel måste vara värt minst%1poäng.</translation>
+            <translation>Din första utläggning måste vara värd minst %1 poäng.</translation>
         </message>
         <message>
             <location line="+2" />
             <source>Before your first play of %1 points you may only use your own tiles.</source>
-            <translation>Innan ditt första spel med %1-poäng får du bara använda dina egna brickor.</translation>
+            <translation>Före din första utläggning på %1 poäng får du bara använda dina egna brickor.</translation>
         </message>
         <message>
             <location line="+8" />
@@ -2847,53 +2848,53 @@
         <message>
             <location line="+5" />
             <source>— Round %1 — You start.</source>
-            <translation>— Round%1— Du börjar.</translation>
+            <translation>— Runda %1 — Du börjar.</translation>
         </message>
         <message>
             <location line="+1" />
             <source>— Round %1 — %2 starts.</source>
-            <translation>— Omgång%1—%2startar.</translation>
+            <translation>— Runda %1 — %2 börjar.</translation>
         </message>
         <message>
             <location line="+1" />
             <source>%1 came out with %2 points.</source>
-            <translation>%1 kom ut med%2poäng.</translation>
+            <translation>%1 kom ut med %2 poäng.</translation>
         </message>
         <message numerus="yes">
             <location line="+1" />
             <source>%1 played %n tile(s).</source>
             <translation>
-                <numerusform>%1 spelade %n-brickor.</numerusform>
-                <numerusform>%1 spelade %n-brickor.</numerusform>
+                <numerusform>%1 spelade %n bricka.</numerusform>
+                <numerusform>%1 spelade %n brickor.</numerusform>
             </translation>
         </message>
         <message>
             <location line="+1" />
             <source>%1 drew a tile.</source>
-            <translation>%1 ritade en bricka.</translation>
+            <translation>%1 drog en bricka.</translation>
         </message>
         <message numerus="yes">
             <location line="+1" />
             <source>%1 ran out of time: %n penalty tile(s).</source>
             <translation>
-                <numerusform>%1 tog slut:%nstraffbrickor.</numerusform>
-                <numerusform>%1 tog slut:%nstraffbrickor.</numerusform>
+                <numerusform>%1 fick slut på tid: %n straffbricka.</numerusform>
+                <numerusform>%1 fick slut på tid: %n straffbrickor.</numerusform>
             </translation>
         </message>
         <message>
             <location line="+1" />
             <source>%1 passes (the pool is empty).</source>
-            <translation>%1 passerar (poolen är tom).</translation>
+            <translation>%1 passar (poolen är tom).</translation>
         </message>
         <message>
             <location line="+1" />
             <source>%1 won the round: +%2.</source>
-            <translation>%1 vann omgången: +%2.</translation>
+            <translation>%1 vann rundan: +%2.</translation>
         </message>
         <message>
             <location line="+1" />
             <source>Nobody can play any more – %1 has the lowest rack: +%2.</source>
-            <translation>Ingen kan spela längre –%1har det lägsta racket: +%2.</translation>
+            <translation>Ingen kan spela längre – %1 har lägst på brickhållaren: +%2.</translation>
         </message>
     </context>
     <context>
@@ -2902,12 +2903,12 @@
             <location filename="../games/tilerummy/TileTable.ui" line="+14" />
             <location line="+514" />
             <source>Tile Rummy</source>
-            <translation>Kakel Rummy</translation>
+            <translation>Brickrummy</translation>
         </message>
         <message>
             <location line="-203" />
             <source>Next round</source>
-            <translation>Nästa omgång</translation>
+            <translation>Nästa runda</translation>
         </message>
         <message>
             <location line="+128" />
@@ -2917,7 +2918,7 @@
         <message>
             <location line="+3" />
             <source>Sort your rack by number (groups)</source>
-            <translation>Sortera ditt ställ efter antal (grupper)</translation>
+            <translation>Sortera brickhållaren efter tal (grupper)</translation>
         </message>
         <message>
             <location line="+7" />
@@ -2927,7 +2928,7 @@
         <message>
             <location line="+3" />
             <source>Sort your rack by colour and number (runs)</source>
-            <translation>Sortera ditt ställ efter färg och antal (körningar)</translation>
+            <translation>Sortera brickhållaren efter färg och tal (serier)</translation>
         </message>
         <message>
             <location line="+7" />
@@ -2942,7 +2943,7 @@
         <message>
             <location line="+7" />
             <source>Draw</source>
-            <translation>Rita</translation>
+            <translation>Dra</translation>
         </message>
         <message>
             <location line="+3" />
@@ -2970,7 +2971,7 @@
         <message>
             <location line="+17" />
             <source>Your score</source>
-            <translation>Din poäng</translation>
+            <translation>Dina poäng</translation>
         </message>
         <message>
             <location line="+17" />
@@ -2985,7 +2986,7 @@
         <message>
             <location line="+10" />
             <source>Drag tiles from your rack onto the table. Shift + drag moves a whole set. Drop a tile on another one to push the row aside.</source>
-            <translation>Dra brickor från ditt ställ till bordet. Skift + dra flyttar en hel uppsättning. Släpp en bricka på en annan för att skjuta raden åt sidan.</translation>
+            <translation>Dra brickor från brickhållaren till bordet. Skift + dra flyttar en hel kombination. Släpp en bricka på en annan för att skjuta raden åt sidan.</translation>
         </message>
         <message>
             <location line="+18" />
@@ -3003,12 +3004,12 @@
         <message>
             <location filename="../games/hearts/HeartsGame.cpp" line="+88" />
             <source>Hearts needs exactly 4 seats.</source>
-            <translation>Hearts behöver exakt 4 platser.</translation>
+            <translation>Hjärter kräver exakt 4 platser.</translation>
         </message>
         <message>
             <location line="+5" />
             <source>Cards are dealt. Good luck!</source>
-            <translation>Kort delas ut. Lycka till!</translation>
+            <translation>Korten är givna. Lycka till!</translation>
         </message>
     </context>
     <context>
@@ -3016,7 +3017,7 @@
         <message>
             <location filename="../games/hearts/HeartsWidgets.cpp" line="+145" />
             <source>NEW</source>
-            <translation>NYTT</translation>
+            <translation>NY</translation>
         </message>
     </context>
     <context>
@@ -3024,12 +3025,12 @@
         <message>
             <location line="+160" />
             <source>%1 pts</source>
-            <translation>%1 pts</translation>
+            <translation>%1 p</translation>
         </message>
         <message>
             <location line="+1" />
             <source>+%1 this hand</source>
-            <translation>+%1denna hand</translation>
+            <translation>+%1 denna giv</translation>
         </message>
         <message>
             <location line="+1" />
@@ -3044,7 +3045,7 @@
         <message>
             <location line="+11" />
             <source>✓ passed</source>
-            <translation>✓ godkänd</translation>
+            <translation>✓ skickat</translation>
         </message>
     </context>
     <context>
@@ -3064,7 +3065,7 @@
         <message>
             <location line="+6" />
             <source>Waiting for the host to deal the cards…</source>
-            <translation>Väntar på att värden ska dela ut korten...</translation>
+            <translation>Väntar på att värden ger korten…</translation>
         </message>
         <message>
             <location line="+10" />
@@ -3075,17 +3076,17 @@
         <message>
             <location line="-108" />
             <source>&lt;b&gt;Hand %1&lt;/b&gt;&lt;br/&gt;%2&lt;br/&gt;Your score: &lt;b&gt;%3&lt;/b&gt;</source>
-            <translation>&lt;b&gt; Hand%1&lt;/b&gt;&lt;br/&gt;%2&lt;br/&gt;Din poäng:&lt;b&gt;%3 &lt;/b&gt;</translation>
+            <translation>&lt;b&gt;Giv %1&lt;/b&gt;&lt;br/&gt;%2&lt;br/&gt;Dina poäng: &lt;b&gt;%3&lt;/b&gt;</translation>
         </message>
         <message>
             <location line="+2" />
             <source> (+%1)</source>
-            <translation>(+%1)</translation>
+            <translation> (+%1)</translation>
         </message>
         <message>
             <location line="+1" />
             <source>&lt;br/&gt;&lt;span style='color:#ff7a8a'&gt;♥ Hearts broken&lt;/span&gt;</source>
-            <translation>&lt;br/&gt;&lt;span style='color:#ff7a8a'&gt;♥ Hjärtan trasiga &lt;/span&gt;</translation>
+            <translation>&lt;br/&gt;&lt;span style='color:#ff7a8a'&gt;♥ Hjärter brutna&lt;/span&gt;</translation>
         </message>
         <message>
             <location line="+49" />
@@ -3095,35 +3096,35 @@
         <message>
             <location line="+1" />
             <source>Your pass</source>
-            <translation>Ditt pass</translation>
+            <translation>Du skickar</translation>
         </message>
         <message>
             <location line="+5" />
             <source>%1  Pass to %2</source>
-            <translation>%1 Passera till %2</translation>
+            <translation>%1  Skicka till %2</translation>
         </message>
         <message numerus="yes">
             <location line="+2" />
             <source>Select %n more card(s)</source>
             <translation>
-                <numerusform>Välj%nfler kort</numerusform>
-                <numerusform>Välj%nfler kort</numerusform>
+                <numerusform>Välj %n kort till</numerusform>
+                <numerusform>Välj %n kort till</numerusform>
             </translation>
         </message>
         <message>
             <location line="+2" />
             <source>Waiting for the others to pass…</source>
-            <translation>Väntar på att de andra ska passera...</translation>
+            <translation>Väntar på att de andra skickar…</translation>
         </message>
         <message>
             <location line="+6" />
             <source>You take the trick</source>
-            <translation>Du tar tricket</translation>
+            <translation>Du tar sticket</translation>
         </message>
         <message>
             <location line="+0" />
             <source>%1 takes the trick</source>
-            <translation>%1 tar tricket</translation>
+            <translation>%1 tar sticket</translation>
         </message>
         <message>
             <location line="+2" />
@@ -3133,17 +3134,17 @@
         <message>
             <location line="+1" />
             <source>Lead the 2 of clubs</source>
-            <translation>Led de 2 av klubbarna</translation>
+            <translation>Spela ut klöver 2</translation>
         </message>
         <message>
             <location line="+1" />
             <source>Your lead</source>
-            <translation>Din ledning</translation>
+            <translation>Du spelar ut</translation>
         </message>
         <message>
             <location line="+2" />
             <source>%1 is playing…</source>
-            <translation>%1 spelar...</translation>
+            <translation>%1 spelar…</translation>
         </message>
         <message>
             <location line="+16" />
@@ -3168,7 +3169,7 @@
         <message>
             <location line="+2" />
             <source>Hand %1 over</source>
-            <translation>Räck%1över</translation>
+            <translation>Giv %1 är slut</translation>
         </message>
         <message>
             <location line="+9" />
@@ -3178,7 +3179,7 @@
         <message>
             <location line="+0" />
             <source>This hand</source>
-            <translation>Denna hand</translation>
+            <translation>Denna giv</translation>
         </message>
         <message>
             <location line="+0" />
@@ -3188,7 +3189,7 @@
         <message>
             <location line="+11" />
             <source>&lt;br/&gt;The game ends when someone reaches %1 points – lowest score wins.</source>
-            <translation>&lt;br/&gt; Spelet slutar när någon når%1poäng – lägsta poäng vinner.</translation>
+            <translation>&lt;br/&gt;Spelet slutar när någon når %1 poäng – lägst poäng vinner.</translation>
         </message>
         <message>
             <location line="+4" />
@@ -3198,22 +3199,22 @@
         <message>
             <location line="+0" />
             <source>Next hand</source>
-            <translation>Nästa hand</translation>
+            <translation>Nästa giv</translation>
         </message>
         <message>
             <location line="+12" />
             <source>Next hand in %1 s</source>
-            <translation>Nästa hand i%1s</translation>
+            <translation>Nästa giv om %1 s</translation>
         </message>
         <message>
             <location line="+1" />
             <source>Waiting for the host…</source>
-            <translation>Väntar på värden...</translation>
+            <translation>Väntar på värden…</translation>
         </message>
         <message>
             <location line="+2" />
             <source>Waiting for the host to start a new game…</source>
-            <translation>Väntar på att värden ska starta ett nytt spel...</translation>
+            <translation>Väntar på att värden startar ett nytt spel…</translation>
         </message>
     </context>
     <context>
@@ -3221,12 +3222,12 @@
         <message>
             <location filename="../games/onecard/OneCardGame.cpp" line="+91" />
             <source>One Card needs 2 to 4 players.</source>
-            <translation>Ett kort behöver 2 till 4 spelare.</translation>
+            <translation>One Card kräver 2 till 4 spelare.</translation>
         </message>
         <message>
             <location line="+3" />
             <source>Cards are dealt. Good luck!</source>
-            <translation>Kort delas ut. Lycka till!</translation>
+            <translation>Korten är givna. Lycka till!</translation>
         </message>
     </context>
     <context>
@@ -3246,7 +3247,7 @@
         <message>
             <location line="+7" />
             <source>Waiting for the host to deal the cards…</source>
-            <translation>Väntar på att värden ska dela ut korten...</translation>
+            <translation>Väntar på att värden ger korten…</translation>
         </message>
         <message>
             <location line="+66" />
@@ -3261,12 +3262,12 @@
         <message>
             <location line="+2" />
             <source>%1's turn</source>
-            <translation>%1 tur</translation>
+            <translation>Tur: %1</translation>
         </message>
         <message>
             <location line="+2" />
             <source>&lt;b&gt;Round %1&lt;/b&gt;&lt;br/&gt;First to %2 points&lt;br/&gt;Your score: %3</source>
-            <translation>&lt;b&gt; Omgång%1&lt;/b&gt;&lt;br/&gt;Först till%2poäng&lt;br/&gt;Din poäng: %3</translation>
+            <translation>&lt;b&gt;Runda %1&lt;/b&gt;&lt;br/&gt;Först till %2 poäng&lt;br/&gt;Dina poäng: %3</translation>
         </message>
         <message>
             <location line="+92" />
@@ -3287,17 +3288,17 @@
         <message>
             <location line="+2" />
             <source>You won the round!</source>
-            <translation>Du vann omgången!</translation>
+            <translation>Du vann rundan!</translation>
         </message>
         <message>
             <location line="+0" />
             <source>%1 won the round</source>
-            <translation>%1 vann omgången</translation>
+            <translation>%1 vann rundan</translation>
         </message>
         <message>
             <location line="+7" />
             <source>+%1 points for %2</source>
-            <translation>+%1poäng för %2</translation>
+            <translation>+%1 poäng till %2</translation>
         </message>
         <message>
             <location line="+14" />
@@ -3307,22 +3308,22 @@
         <message>
             <location line="+0" />
             <source>Next round</source>
-            <translation>Nästa omgång</translation>
+            <translation>Nästa runda</translation>
         </message>
         <message>
             <location line="+11" />
             <source>Next round starts in %1 s</source>
-            <translation>Nästa omgång börjar om%1s</translation>
+            <translation>Nästa runda börjar om %1 s</translation>
         </message>
         <message>
             <location line="+1" />
             <source>Waiting for the host…</source>
-            <translation>Väntar på värden...</translation>
+            <translation>Väntar på värden…</translation>
         </message>
         <message>
             <location line="+2" />
             <source>Waiting for the host to start a new match…</source>
-            <translation>Väntar på att värden ska starta en ny match...</translation>
+            <translation>Väntar på att värden startar en ny match…</translation>
         </message>
     </context>
     <context>
@@ -3330,20 +3331,20 @@
         <message>
             <location filename="../games/onecard/OneCardWidgets.cpp" line="+625" />
             <source>%1 forgot to call ONE – click to catch!</source>
-            <translation>%1 glömde ringa ONE – klicka för att fånga!</translation>
+            <translation>%1 glömde att ropa ONE – klicka för att ertappa!</translation>
         </message>
         <message numerus="yes">
             <location line="+89" />
             <source>%n card(s)</source>
             <translation>
-                <numerusform>%n-kort</numerusform>
-                <numerusform>%n-kort</numerusform>
+                <numerusform>%n kort</numerusform>
+                <numerusform>%n kort</numerusform>
             </translation>
         </message>
         <message>
             <location line="+0" />
             <source>%1 pts</source>
-            <translation>%1 pts</translation>
+            <translation>%1 p</translation>
         </message>
         <message>
             <location line="+1" />
@@ -3358,12 +3359,12 @@
         <message>
             <location line="+13" />
             <source>Catch!</source>
-            <translation>Fånga!</translation>
+            <translation>Ertappad!</translation>
         </message>
         <message>
             <location line="+0" />
             <source>ONE!</source>
-            <translation>EN!</translation>
+            <translation>ONE!</translation>
         </message>
     </context>
     <context>
@@ -3371,7 +3372,7 @@
         <message>
             <location line="-177" />
             <source>Draw (%1)</source>
-            <translation>Rita (%1)</translation>
+            <translation>Dra (%1)</translation>
         </message>
     </context>
     <context>
@@ -3379,12 +3380,12 @@
         <message>
             <location filename="../games/poker/PokerGame.cpp" line="+68" />
             <source>Poker needs 2 to 10 players.</source>
-            <translation>Poker behöver 2 till 10 spelare.</translation>
+            <translation>Poker kräver 2 till 10 spelare.</translation>
         </message>
         <message>
             <location line="+4" />
             <source>Shuffle up and deal!</source>
-            <translation>Blanda upp och deal!</translation>
+            <translation>Blanda och ge!</translation>
         </message>
     </context>
     <context>
@@ -3405,7 +3406,7 @@
             <location line="+6" />
             <location line="+142" />
             <source>Waiting for the host to deal…</source>
-            <translation>Väntar på att värden ska dela...</translation>
+            <translation>Väntar på att värden ger…</translation>
         </message>
         <message>
             <location line="-131" />
@@ -3418,8 +3419,8 @@
             <location line="-95" />
             <source>in %n hand(s)</source>
             <translation>
-                <numerusform>i%nhand(ar)</numerusform>
-                <numerusform>i%nhand(ar)</numerusform>
+                <numerusform>om %n giv</numerusform>
+                <numerusform>om %n givar</numerusform>
             </translation>
         </message>
         <message>
@@ -3430,32 +3431,32 @@
         <message>
             <location line="+4" />
             <source>Finished in place %1</source>
-            <translation>Färdig på plats %1</translation>
+            <translation>Slutade på plats %1</translation>
         </message>
         <message>
             <location line="+1" />
             <source>Your hand: &lt;b&gt;%1&lt;/b&gt;</source>
-            <translation>Din hand:&lt;b&gt;%1 &lt;/b&gt;</translation>
+            <translation>Din hand: &lt;b&gt;%1&lt;/b&gt;</translation>
         </message>
         <message>
             <location line="+2" />
             <source>Your cards: %1 %2</source>
-            <translation>Dina kort:%1%2</translation>
+            <translation>Dina kort: %1 %2</translation>
         </message>
         <message>
             <location line="+14" />
             <source>Check</source>
-            <translation>Kontrollera</translation>
+            <translation>Checka</translation>
         </message>
         <message>
             <location line="+1" />
             <source>Call %1 (all-in)</source>
-            <translation>Ring%1(allt-in)</translation>
+            <translation>Syna %1 (all-in)</translation>
         </message>
         <message>
             <location line="+1" />
             <source>Call %1</source>
-            <translation>Ring %1</translation>
+            <translation>Syna %1</translation>
         </message>
         <message>
             <location line="+1" />
@@ -3466,7 +3467,7 @@
         <message>
             <location line="-42" />
             <source>All-In</source>
-            <translation>All-In</translation>
+            <translation>All-in</translation>
         </message>
         <message>
             <location line="+16" />
@@ -3496,17 +3497,17 @@
         <message>
             <location line="+1" />
             <source>%1 is thinking…</source>
-            <translation>%1 tänker...</translation>
+            <translation>%1 tänker…</translation>
         </message>
         <message>
             <location line="+1" />
             <source>Hand over</source>
-            <translation>Överlämna</translation>
+            <translation>Given är slut</translation>
         </message>
         <message>
             <location line="+1" />
             <source>Tournament over</source>
-            <translation>Turnering över</translation>
+            <translation>Turneringen är slut</translation>
         </message>
         <message>
             <location line="+16" />
@@ -3541,27 +3542,27 @@
         <message>
             <location line="+0" />
             <source>Chips</source>
-            <translation>Chips</translation>
+            <translation>Marker</translation>
         </message>
         <message>
             <location line="+12" />
             <source>Waiting for the host to start a new tournament…</source>
-            <translation>Väntar på att värden ska starta en ny turnering...</translation>
+            <translation>Väntar på att värden startar en ny turnering…</translation>
         </message>
         <message>
             <location line="+9" />
             <source>Your turn – %1 s</source>
-            <translation>Din tur –%1s</translation>
+            <translation>Din tur – %1 s</translation>
         </message>
         <message>
             <location line="+4" />
             <source>Next hand in %1 s</source>
-            <translation>Nästa hand i%1s</translation>
+            <translation>Nästa giv om %1 s</translation>
         </message>
         <message>
             <location line="+0" />
             <source>Dealing…</source>
-            <translation>Handlar...</translation>
+            <translation>Ger…</translation>
         </message>
     </context>
     <context>
@@ -3569,17 +3570,17 @@
         <message>
             <location filename="../games/poker/PokerWidgets.cpp" line="+216" />
             <source>Waiting for the host to deal…</source>
-            <translation>Väntar på att värden ska dela...</translation>
+            <translation>Väntar på att värden ger…</translation>
         </message>
         <message>
             <location line="+110" />
             <source>Pot %1</source>
-            <translation>Pot %1</translation>
+            <translation>Pott %1</translation>
         </message>
         <message>
             <location line="+4" />
             <source>Pre-Flop</source>
-            <translation>Före floppen</translation>
+            <translation>Pre-flop</translation>
         </message>
         <message>
             <location line="+1" />
@@ -3591,13 +3592,13 @@
             <location line="-332" />
             <location line="+333" />
             <source>Turn</source>
-            <translation>Vrid</translation>
+            <translation>Turn</translation>
         </message>
         <message>
             <location line="-332" />
             <location line="+333" />
             <source>River</source>
-            <translation>Flod</translation>
+            <translation>River</translation>
         </message>
         <message>
             <location line="-332" />
@@ -3609,35 +3610,35 @@
             <location line="-332" />
             <location line="+333" />
             <source>Game over</source>
-            <translation>Game över</translation>
+            <translation>Spelet är slut</translation>
         </message>
         <message>
             <location line="-252" />
             <location line="+357" />
             <source>Out · place %1</source>
-            <translation>Ut · placera %1</translation>
+            <translation>Ute · plats %1</translation>
         </message>
         <message>
             <location line="-357" />
             <location line="+357" />
             <source>Out</source>
-            <translation>Ut</translation>
+            <translation>Ute</translation>
         </message>
         <message>
             <location line="-335" />
             <location line="+314" />
             <source>+%1</source>
-            <translation>+ %1</translation>
+            <translation>+%1</translation>
         </message>
         <message>
             <location line="-101" />
             <source>Total: </source>
-            <translation>Totalt:</translation>
+            <translation>Totalt: </translation>
         </message>
         <message>
             <location line="+7" />
             <source>Bets: %1</source>
-            <translation>Satsningar: %1</translation>
+            <translation>Insatser: %1</translation>
         </message>
         <message>
             <location line="+5" />
@@ -3647,7 +3648,7 @@
         <message>
             <location line="+13" />
             <source>Blinds: %1/%2   Hand: %3</source>
-            <translation>Blinds:%1/%2Hand: %3</translation>
+            <translation>Blinds: %1/%2   Giv: %3</translation>
         </message>
         <message>
             <location line="+191" />
@@ -3665,7 +3666,7 @@
         <message>
             <location filename="../games/rummy/RummyWidgets.cpp" line="+250" />
             <source>Melds will appear here</source>
-            <translation>Meddelanden kommer att visas här</translation>
+            <translation>Kombinationer visas här</translation>
         </message>
     </context>
     <context>
@@ -3673,12 +3674,12 @@
         <message>
             <location filename="../games/rummy/RummyGame.cpp" line="+90" />
             <source>Rummy needs 2 to 4 players.</source>
-            <translation>Rummy behöver 2 till 4 spelare.</translation>
+            <translation>Rummy kräver 2 till 4 spelare.</translation>
         </message>
         <message>
             <location line="+4" />
             <source>Cards are dealt. Good luck!</source>
-            <translation>Kort delas ut. Lycka till!</translation>
+            <translation>Korten är givna. Lycka till!</translation>
         </message>
     </context>
     <context>
@@ -3686,17 +3687,17 @@
         <message>
             <location filename="../games/rummy/RummyWidgets.cpp" line="-116" />
             <source>Deck (%1)</source>
-            <translation>Däck (%1)</translation>
+            <translation>Hög (%1)</translation>
         </message>
         <message>
             <location line="+2" />
             <source>Discard here</source>
-            <translation>Kasta här</translation>
+            <translation>Släng här</translation>
         </message>
         <message>
             <location line="+0" />
             <source>Discard pile</source>
-            <translation>Kasta högen</translation>
+            <translation>Slänghög</translation>
         </message>
     </context>
     <context>
@@ -3711,7 +3712,7 @@
             <location line="-34" />
             <location line="+34" />
             <source>Sort by rank</source>
-            <translation>Sortera efter rang</translation>
+            <translation>Sortera efter valör</translation>
         </message>
         <message>
             <location line="+16" />
@@ -3728,7 +3729,7 @@
         <message>
             <location line="+6" />
             <source>Waiting for the host to deal the cards…</source>
-            <translation>Väntar på att värden ska dela ut korten...</translation>
+            <translation>Väntar på att värden ger korten…</translation>
         </message>
         <message>
             <location line="+12" />
@@ -3739,20 +3740,20 @@
         <message>
             <location line="-122" />
             <source>&lt;b&gt;Round %1&lt;/b&gt;&lt;br/&gt;First to %2 points&lt;br/&gt;Your score: &lt;b&gt;%3&lt;/b&gt;</source>
-            <translation>&lt;b&gt; Omgång%1&lt;/b&gt;&lt;br/&gt;Först till%2poäng&lt;br/&gt;Din poäng:&lt;b&gt;%3 &lt;/b&gt;</translation>
+            <translation>&lt;b&gt;Runda %1&lt;/b&gt;&lt;br/&gt;Först till %2 poäng&lt;br/&gt;Dina poäng: &lt;b&gt;%3&lt;/b&gt;</translation>
         </message>
         <message numerus="yes">
             <location line="+26" />
             <source>%n card(s)</source>
             <translation>
-                <numerusform>%n-kort</numerusform>
-                <numerusform>%n-kort</numerusform>
+                <numerusform>%n kort</numerusform>
+                <numerusform>%n kort</numerusform>
             </translation>
         </message>
         <message>
             <location line="+0" />
             <source>%1 pts</source>
-            <translation>%1 pts</translation>
+            <translation>%1 p</translation>
         </message>
         <message>
             <location line="+1" />
@@ -3768,14 +3769,14 @@
             <location line="+37" />
             <source>Meld %n card(s)</source>
             <translation>
-                <numerusform>Meld %n-kort</numerusform>
-                <numerusform>Meld %n-kort</numerusform>
+                <numerusform>Lägg ut %n kort</numerusform>
+                <numerusform>Lägg ut %n kort</numerusform>
             </translation>
         </message>
         <message>
             <location line="+0" />
             <source>Meld</source>
-            <translation>Meld</translation>
+            <translation>Lägg ut</translation>
         </message>
         <message>
             <location line="+7" />
@@ -3786,42 +3787,42 @@
         <message>
             <location line="-2" />
             <source>Draw a card: click the deck or the discard pile</source>
-            <translation>Dra ett kort: klicka på kortleken eller kasthögen</translation>
+            <translation>Dra ett kort: klicka på högen eller slänghögen</translation>
         </message>
         <message>
             <location line="+4" />
             <source>Select cards to meld or lay off – then discard one card to end your turn</source>
-            <translation>Välj kort att slå ihop eller lägga av – kasta sedan ett kort för att avsluta din tur</translation>
+            <translation>Välj kort att lägga ut eller lägga till – släng sedan ett kort för att avsluta din tur</translation>
         </message>
         <message>
             <location line="+2" />
             <source>Press “Meld” to put these cards down</source>
-            <translation>Tryck på "Meld" för att lägga ner dessa kort</translation>
+            <translation>Tryck på “Lägg ut” för att lägga ut dessa kort</translation>
         </message>
         <message>
             <location line="+2" />
             <source>Click a glowing meld to lay off %1, or discard it</source>
-            <translation>Klicka på en glödande blandning för att avbryta%1, eller släng den</translation>
+            <translation>Klicka på en lysande kombination för att lägga till %1, eller släng det</translation>
         </message>
         <message>
             <location line="+2" />
             <source>Discard %1 to end your turn</source>
-            <translation>Släng%1för att avsluta din tur</translation>
+            <translation>Släng %1 för att avsluta din tur</translation>
         </message>
         <message>
             <location line="+1" />
             <source>You cannot discard the card you just took from the pile</source>
-            <translation>Du kan inte kasta kortet du just tog från högen</translation>
+            <translation>Du kan inte slänga kortet du just tog från slänghögen</translation>
         </message>
         <message>
             <location line="+2" />
             <source>These cards do not make a set or a run</source>
-            <translation>Dessa kort gör inte ett set eller en körning</translation>
+            <translation>Dessa kort bildar ingen grupp eller serie</translation>
         </message>
         <message>
             <location line="+2" />
             <source>%1 is playing…</source>
-            <translation>%1 spelar...</translation>
+            <translation>%1 spelar…</translation>
         </message>
         <message>
             <location line="+15" />
@@ -3841,12 +3842,12 @@
         <message>
             <location line="+2" />
             <source>Rummy! You went out in one turn</source>
-            <translation>Rummy! Du gick ut i ett varv</translation>
+            <translation>Rummy! Du gick ut på en tur</translation>
         </message>
         <message>
             <location line="+0" />
             <source>Rummy! %1 went out in one turn</source>
-            <translation>Rummy! %1gick ut i ett varv</translation>
+            <translation>Rummy! %1 gick ut på en tur</translation>
         </message>
         <message>
             <location line="+2" />
@@ -3871,7 +3872,7 @@
         <message>
             <location line="+0" />
             <source>This round</source>
-            <translation>Denna omgång</translation>
+            <translation>Denna runda</translation>
         </message>
         <message>
             <location line="+0" />
@@ -3881,7 +3882,7 @@
         <message>
             <location line="+10" />
             <source>&lt;br/&gt;First to %1 points wins. Cards left count against the others: ace 1, faces 10.</source>
-            <translation>&lt;br/&gt; Först till%1poäng vinner. Kort kvar räknas mot de andra: ess 1, ansikten 10.</translation>
+            <translation>&lt;br/&gt;Först till %1 poäng vinner. Kort kvar räknas mot de andra: ess 1, klätt kort 10.</translation>
         </message>
         <message>
             <location line="+4" />
@@ -3891,22 +3892,22 @@
         <message>
             <location line="+0" />
             <source>Next round</source>
-            <translation>Nästa omgång</translation>
+            <translation>Nästa runda</translation>
         </message>
         <message>
             <location line="+11" />
             <source>Next round in %1 s</source>
-            <translation>Nästa omgång i%1s</translation>
+            <translation>Nästa runda om %1 s</translation>
         </message>
         <message>
             <location line="+1" />
             <source>Waiting for the host…</source>
-            <translation>Väntar på värden...</translation>
+            <translation>Väntar på värden…</translation>
         </message>
         <message>
             <location line="+2" />
             <source>Waiting for the host to start a new game…</source>
-            <translation>Väntar på att värden ska starta ett nytt spel...</translation>
+            <translation>Väntar på att värden startar ett nytt spel…</translation>
         </message>
     </context>
     <context>
@@ -3914,12 +3915,12 @@
         <message>
             <location filename="../games/tilerummy/TileGame.cpp" line="+73" />
             <source>Tile Rummy needs 2 to 4 players.</source>
-            <translation>Tile Rummy behöver 2 till 4 spelare.</translation>
+            <translation>Brickrummy kräver 2 till 4 spelare.</translation>
         </message>
         <message>
             <location line="+4" />
             <source>Tiles are shuffled. Good luck!</source>
-            <translation>Plattor blandas. Lycka till!</translation>
+            <translation>Brickorna är blandade. Lycka till!</translation>
         </message>
     </context>
     <context>
@@ -3928,7 +3929,7 @@
             <location filename="../games/tilerummy/TileWidgets.cpp" line="+672" />
             <source>%n tile(s)</source>
             <translation>
-                <numerusform>%n brickor</numerusform>
+                <numerusform>%n bricka</numerusform>
                 <numerusform>%n brickor</numerusform>
             </translation>
         </message>
@@ -3951,7 +3952,7 @@
             <location line="+12" />
             <location line="+140" />
             <source>Waiting for the host to shuffle the tiles…</source>
-            <translation>Väntar på att värden ska blanda brickorna...</translation>
+            <translation>Väntar på att värden blandar brickorna…</translation>
         </message>
         <message>
             <location line="-128" />
@@ -3962,27 +3963,27 @@
         <message>
             <location line="-77" />
             <source>Draw</source>
-            <translation>Rita</translation>
+            <translation>Dra</translation>
         </message>
         <message>
             <location line="+3" />
             <source>Draw a tile</source>
-            <translation>Rita en bricka</translation>
+            <translation>Dra en bricka</translation>
         </message>
         <message>
             <location line="+0" />
             <source>Pass</source>
-            <translation>Pass</translation>
+            <translation>Passa</translation>
         </message>
         <message>
             <location line="+2" />
             <source>Play tiles from your rack – or draw.</source>
-            <translation>Spela brickor från ditt rack – eller rita.</translation>
+            <translation>Spela brickor från din brickhållare – eller dra.</translation>
         </message>
         <message>
             <location line="+1" />
             <source>First play: sets of your own tiles worth %1 points or more.</source>
-            <translation>Första spelet: uppsättningar av dina egna brickor värda%1poäng eller mer.</translation>
+            <translation>Första utläggning: kombinationer av dina egna brickor värda %1 poäng eller mer.</translation>
         </message>
         <message>
             <location line="+6" />
@@ -3992,17 +3993,17 @@
         <message>
             <location line="+2" />
             <source>Looks good – press &lt;b&gt;Done&lt;/b&gt;.</source>
-            <translation>Ser bra ut – tryck&lt;b&gt;Klar&lt;/b&gt;.</translation>
+            <translation>Ser bra ut – tryck på &lt;b&gt;Klar&lt;/b&gt;.</translation>
         </message>
         <message>
             <location line="+1" />
             <source>First play: &lt;b&gt;%1&lt;/b&gt; points – press &lt;b&gt;Done&lt;/b&gt;.</source>
-            <translation>Första spelet:&lt;b&gt;%1&lt;/b&gt;poäng – tryck&lt;b&gt;Klart&lt;/b&gt;.</translation>
+            <translation>Första utläggning: &lt;b&gt;%1&lt;/b&gt; poäng – tryck på &lt;b&gt;Klar&lt;/b&gt;.</translation>
         </message>
         <message>
             <location line="+3" />
             <source>First play: %1 / %2 points</source>
-            <translation>Första spelet:%1/%2poäng</translation>
+            <translation>Första utläggning: %1 / %2 poäng</translation>
         </message>
         <message>
             <location line="+11" />
@@ -4017,40 +4018,40 @@
         <message>
             <location line="+1" />
             <source>%1 is playing…</source>
-            <translation>%1 spelar...</translation>
+            <translation>%1 spelar…</translation>
         </message>
         <message>
             <location line="+1" />
             <source>Round over</source>
-            <translation>Runda över</translation>
+            <translation>Rundan är slut</translation>
         </message>
         <message numerus="yes">
             <location line="+23" />
             <source>%n tile(s)</source>
             <translation>
-                <numerusform>%n brickor</numerusform>
+                <numerusform>%n bricka</numerusform>
                 <numerusform>%n brickor</numerusform>
             </translation>
         </message>
         <message>
             <location line="+11" />
             <source>Nobody can play – you have the lowest rack!</source>
-            <translation>Ingen kan spela – du har det lägsta stället!</translation>
+            <translation>Ingen kan spela – du har lägst på brickhållaren!</translation>
         </message>
         <message>
             <location line="+1" />
             <source>Nobody can play – %1 has the lowest rack</source>
-            <translation>Ingen kan spela –%1har det lägsta racket</translation>
+            <translation>Ingen kan spela – %1 har lägst på brickhållaren</translation>
         </message>
         <message>
             <location line="+2" />
             <source>Rummy! You won the round!</source>
-            <translation>Rummy! Du vann omgången!</translation>
+            <translation>Rummy! Du vann rundan!</translation>
         </message>
         <message>
             <location line="+0" />
             <source>%1 won the round</source>
-            <translation>%1 vann omgången</translation>
+            <translation>%1 vann rundan</translation>
         </message>
         <message>
             <location line="+2" />
@@ -4060,7 +4061,7 @@
         <message>
             <location line="+0" />
             <source>Tiles left</source>
-            <translation>Plattor kvar</translation>
+            <translation>Brickor kvar</translation>
         </message>
         <message>
             <location line="+0" />
@@ -4075,17 +4076,17 @@
         <message>
             <location line="+25" />
             <source>Your turn – %1 s</source>
-            <translation>Din tur –%1s</translation>
+            <translation>Din tur – %1 s</translation>
         </message>
         <message>
             <location line="+8" />
             <source>The next round starts in %1 s.</source>
-            <translation>Nästa omgång börjar i%1s.</translation>
+            <translation>Nästa runda börjar om %1 s.</translation>
         </message>
         <message>
             <location line="+1" />
             <source>Waiting for the next round…</source>
-            <translation>Väntar på nästa omgång...</translation>
+            <translation>Väntar på nästa runda…</translation>
         </message>
     </context>
 </TS>

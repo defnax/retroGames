@@ -1,4 +1,5 @@
-<?xml version='1.0' encoding='utf-8'?>
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE TS>
 <TS version="2.1" language="cs">
     <context>
         <name>CardAppearanceDialog</name>
@@ -10,17 +11,17 @@
         <message>
             <location line="+6" />
             <source>Card back</source>
-            <translation>Zpět karty</translation>
+            <translation>Rub karet</translation>
         </message>
         <message>
             <location line="+37" />
             <source>Card faces</source>
-            <translation>Líce karet</translation>
+            <translation>Líc karet</translation>
         </message>
         <message>
             <location line="+31" />
             <source>Table</source>
-            <translation>Tabulka</translation>
+            <translation>Stůl</translation>
         </message>
     </context>
     <context>
@@ -28,7 +29,7 @@
         <message>
             <location filename="../games/common/PlayingCards.cpp" line="+619" />
             <source>NEW</source>
-            <translation>NOVINKA</translation>
+            <translation>NOVÁ</translation>
         </message>
     </context>
     <context>
@@ -41,17 +42,17 @@
         <message>
             <location line="+1" />
             <source>Down – looking for a route</source>
-            <translation>Dolů – hledám cestu</translation>
+            <translation>Nefunkční – hledá se trasa</translation>
         </message>
         <message>
             <location line="+1" />
             <source>Can talk</source>
-            <translation>Umí mluvit</translation>
+            <translation>Lze komunikovat</translation>
         </message>
         <message>
             <location line="+1" />
             <source>Closed by the other side</source>
-            <translation>Zavřeno z druhé strany</translation>
+            <translation>Uzavřen druhou stranou</translation>
         </message>
         <message>
             <location line="+2" />
@@ -61,17 +62,17 @@
         <message>
             <location line="+6" />
             <source>in</source>
-            <translation>v</translation>
+            <translation>příchozí</translation>
         </message>
         <message>
             <location line="+1" />
             <source>out</source>
-            <translation>ven</translation>
+            <translation>odchozí</translation>
         </message>
         <message>
             <location line="+1" />
             <source>dropped</source>
-            <translation>klesl</translation>
+            <translation>zahozený</translation>
         </message>
         <message>
             <location line="+1" />
@@ -89,7 +90,7 @@
         <message>
             <location filename="../gui/GameDebugDialog.ui" line="+14" />
             <source>RetroGames – Debug</source>
-            <translation>RetroGames – ladění</translation>
+            <translation>RetroGames – Ladění</translation>
         </message>
         <message>
             <location line="+22" />
@@ -99,17 +100,17 @@
         <message>
             <location line="+26" />
             <source>Filter: name, table, message, note…</source>
-            <translation>Filtr: jméno, tabulka, zpráva, poznámka…</translation>
+            <translation>Filtr: jméno, stůl, zpráva, poznámka…</translation>
         </message>
         <message>
             <location line="+10" />
             <source>Only problems</source>
-            <translation>Pouze problémy</translation>
+            <translation>Jen problémy</translation>
         </message>
         <message>
             <location line="+7" />
             <source>Pause</source>
-            <translation>Pauza</translation>
+            <translation>Pozastavit</translation>
         </message>
         <message>
             <location line="+20" />
@@ -119,7 +120,7 @@
         <message>
             <location line="+3" />
             <source>Copy the shown lines, e.g. to send them to a developer</source>
-            <translation>Zkopírujte zobrazené řádky, např. poslat je vývojáři</translation>
+            <translation>Zkopíruje zobrazené řádky, např. pro zaslání vývojáři</translation>
         </message>
         <message>
             <location line="+7" />
@@ -140,7 +141,7 @@
             <location line="+5" />
             <location line="+80" />
             <source>Peer</source>
-            <translation>Peer</translation>
+            <translation>Protějšek</translation>
         </message>
         <message>
             <location line="-75" />
@@ -152,7 +153,7 @@
         <message>
             <location line="-170" />
             <source>Table</source>
-            <translation>Tabulka</translation>
+            <translation>Stůl</translation>
         </message>
         <message>
             <location line="+5" />
@@ -177,7 +178,7 @@
         <message>
             <location line="+21" />
             <source>All GXS tunnels of this RetroShare (every plugin shares them). "RetroGames" counts the tables and invitations of RetroGames using a tunnel. "Pending" packets were sent but not acknowledged by the other side yet.</source>
-            <translation>Všechny GXS tunely tohoto RetroShare (každý plugin je sdílí). "RetroGames" počítá stoly a pozvánky RetroGames pomocí tunelu. "Nevyřízené" pakety byly odeslány, ale ještě nebyly potvrzeny druhou stranou.</translation>
+            <translation>Všechny tunely GXS tohoto RetroShare (sdílejí je všechny pluginy). „RetroGames“ udává počet stolů a pozvánek RetroGames, které tunel používají. Pakety „Čekající“ byly odeslány, ale druhá strana je zatím nepotvrdila.</translation>
         </message>
         <message>
             <location line="+30" />
@@ -202,37 +203,37 @@
         <message>
             <location line="+5" />
             <source>Pending</source>
-            <translation>Čeká na vyřízení</translation>
+            <translation>Čekající</translation>
         </message>
         <message>
             <location line="+5" />
             <source>Packets out</source>
-            <translation>Pakety ven</translation>
+            <translation>Odchozí pakety</translation>
         </message>
         <message>
             <location line="+5" />
             <source>Packets in</source>
-            <translation>Balíčky v</translation>
+            <translation>Příchozí pakety</translation>
         </message>
         <message>
             <location line="+5" />
             <source>Bytes out</source>
-            <translation>Bajty ven</translation>
+            <translation>Odchozí bajty</translation>
         </message>
         <message>
             <location line="+5" />
             <source>Bytes in</source>
-            <translation>Bajtů v</translation>
+            <translation>Příchozí bajty</translation>
         </message>
         <message>
             <location line="+9" />
             <source>Tables</source>
-            <translation>Tabulky</translation>
+            <translation>Stoly</translation>
         </message>
         <message>
             <location line="+31" />
             <source>Table / seat</source>
-            <translation>Stůl / sedadlo</translation>
+            <translation>Stůl / místo</translation>
         </message>
         <message>
             <location line="+5" />
@@ -242,7 +243,7 @@
         <message>
             <location line="+5" />
             <source>State</source>
-            <translation>Stát</translation>
+            <translation>Stav</translation>
         </message>
         <message>
             <location line="+10" />
@@ -262,41 +263,41 @@
         <message>
             <location filename="../gui/GameDebugDialog.cpp" line="+193" />
             <source>%1 packets in, %2 out, %3 dropped</source>
-            <translation>Pakety%1dovnitř,%2ven,%3zahozené</translation>
+            <translation>příchozí pakety: %1, odchozí: %2, zahozené: %3</translation>
         </message>
         <message>
             <location line="+16" />
             <source>we opened it</source>
-            <translation>otevřeli jsme to</translation>
+            <translation>otevřeli jsme ho my</translation>
         </message>
         <message>
             <location line="+0" />
             <source>opened by the peer</source>
-            <translation>otevřel peer</translation>
+            <translation>otevřel ho protějšek</translation>
         </message>
         <message numerus="yes">
             <location line="+2" />
             <source>used %n time(s)</source>
             <translation>
-                <numerusform>použitý čas(y) %n</numerusform>
-                <numerusform>použitý čas(y) %n</numerusform>
-                <numerusform>použitý čas(y) %n</numerusform>
+                <numerusform>počet použití: %n</numerusform>
+                <numerusform>počet použití: %n</numerusform>
+                <numerusform>počet použití: %n</numerusform>
             </translation>
         </message>
         <message>
             <location line="+16" />
             <source>no GXS tunnels</source>
-            <translation>žádné GXS tunely</translation>
+            <translation>žádné tunely GXS</translation>
         </message>
         <message>
             <location line="+16" />
             <source>we host (%1)</source>
-            <translation>hostujeme (%1)</translation>
+            <translation>jsme hostitel (%1)</translation>
         </message>
         <message>
             <location line="+3" />
             <source>guest of %1</source>
-            <translation>host %1</translation>
+            <translation>host u hráče %1</translation>
         </message>
         <message>
             <location line="+2" />
@@ -306,22 +307,22 @@
         <message>
             <location line="+0" />
             <source>, NOT confirmed by the host yet</source>
-            <translation>, zatím nepotvrzeno hostitelem</translation>
+            <translation>, hostitel zatím NEPOTVRDIL</translation>
         </message>
         <message>
             <location line="+8" />
             <source>Seat %1%2</source>
-            <translation>Sedadlo%1%2</translation>
+            <translation>Místo %1%2</translation>
         </message>
         <message>
             <location line="+0" />
             <source> (we)</source>
-            <translation>(my)</translation>
+            <translation> (my)</translation>
         </message>
         <message>
             <location line="+3" />
             <source>, kept for %1</source>
-            <translation>, ponecháno pro %1</translation>
+            <translation>, rezervováno pro %1</translation>
         </message>
         <message>
             <location line="+2" />
@@ -331,12 +332,12 @@
         <message>
             <location line="+0" />
             <source>, tunnel up, no receipt yet</source>
-            <translation>, tunel nahoru, zatím bez potvrzení</translation>
+            <translation>, tunel funguje, zatím bez potvrzení příjmu</translation>
         </message>
         <message>
             <location line="+0" />
             <source>, tunnel not up</source>
-            <translation>, tunel není nahoru</translation>
+            <translation>, tunel nefunguje</translation>
         </message>
         <message>
             <location line="+6" />
@@ -351,7 +352,7 @@
         <message>
             <location line="+6" />
             <source>Invitation %1 %2</source>
-            <translation>Pozvánka%1%2</translation>
+            <translation>Pozvánka %1 %2</translation>
         </message>
         <message>
             <location line="+1" />
@@ -379,22 +380,22 @@
         <message>
             <location line="+4" />
             <source>Please choose one of your identities.</source>
-            <translation>Vyberte prosím jednu ze svých identit.</translation>
+            <translation>Vyber jednu ze svých identit.</translation>
         </message>
         <message>
             <location line="+4" />
             <source>%1 allows at most %2 players.</source>
-            <translation>%1 umožňuje maximálně%2hráčů.</translation>
+            <translation>%1 umožňuje nejvýše %2 hráčů.</translation>
         </message>
         <message>
             <location line="+4" />
             <source>Invite at least %1 players.</source>
-            <translation>Pozvěte alespoň%1hráčů.</translation>
+            <translation>Pozvi alespoň %1 hráče.</translation>
         </message>
         <message>
             <location line="+12" />
             <source>This invitation is no longer valid.</source>
-            <translation>Tato pozvánka již není platná.</translation>
+            <translation>Tato pozvánka už neplatí.</translation>
         </message>
         <message>
             <location line="+6" />
@@ -404,27 +405,27 @@
         <message>
             <location line="+47" />
             <source>the host invited us again – answering on this tunnel</source>
-            <translation>hostitel nás znovu pozval – odpověď na tomto tunelu</translation>
+            <translation>hostitel nás pozval znovu – odpovídáme tímto tunelem</translation>
         </message>
         <message>
             <location line="+12" />
             <source>ignored: invitation is from another identity</source>
-            <translation>ignorováno: pozvánka je z jiné identity</translation>
+            <translation>ignorováno: pozvánka je od jiné identity</translation>
         </message>
         <message>
             <location line="+20" />
             <source>no table or invitation with this id here (%1)</source>
-            <translation>zde není stůl ani pozvánka s tímto ID (%1)</translation>
+            <translation>žádný stůl ani pozvánka s tímto id (%1)</translation>
         </message>
         <message>
             <location line="+39" />
             <source>invitation declined automatically: %1</source>
-            <translation>pozvánka byla automaticky odmítnuta: %1</translation>
+            <translation>pozvánka automaticky odmítnuta: %1</translation>
         </message>
         <message>
             <location line="+9" />
             <source>invitation to %1 received</source>
-            <translation>pozvánka na%1přijata</translation>
+            <translation>přijata pozvánka do hry %1</translation>
         </message>
     </context>
     <context>
@@ -432,68 +433,68 @@
         <message>
             <location filename="../core/GameSession.cpp" line="+306" />
             <source>talking to the host over another tunnel from now on</source>
-            <translation>mluvit s hostitelem přes jiný tunel od této chvíle</translation>
+            <translation>od teď komunikujeme s hostitelem jiným tunelem</translation>
         </message>
         <message>
             <location line="+21" />
             <source>our tunnel to the host was closed – reconnecting</source>
-            <translation>náš tunel k hostiteli byl uzavřen – opětovné připojení</translation>
+            <translation>náš tunel k hostiteli byl uzavřen – připojujeme se znovu</translation>
         </message>
         <message>
             <location line="+1" />
             <source>our tunnel to the host is gone – opening a new one</source>
-            <translation>náš tunel k hostiteli je pryč – otevíráme nový</translation>
+            <translation>náš tunel k hostiteli zmizel – otevíráme nový</translation>
         </message>
         <message>
             <location line="+6" />
             <source>the host has not confirmed us yet – sending accept again</source>
-            <translation>hostitel nás ještě nepotvrdil – odesílám znovu přijmout</translation>
+            <translation>hostitel nás zatím nepotvrdil – znovu posíláme přijetí</translation>
         </message>
         <message>
             <location line="+10" />
             <location line="+205" />
             <source>tunnel to %1 was closed – reconnecting</source>
-            <translation>tunel do%1byl uzavřen – opětovné připojení</translation>
+            <translation>tunel k %1 byl uzavřen – připojujeme se znovu</translation>
         </message>
         <message>
             <location line="-204" />
             <source>tunnel to %1 is gone – opening a new one</source>
-            <translation>tunel do%1je pryč – otevírání nového</translation>
+            <translation>tunel k %1 zmizel – otevíráme nový</translation>
         </message>
         <message>
             <location line="+38" />
             <source>late join: takes over the bot</source>
-            <translation>pozdní připojení: převezme bota</translation>
+            <translation>pozdní připojení: přebírá místo bota</translation>
         </message>
         <message>
             <location line="+10" />
             <source>%1 from an identity not expected at this table</source>
-            <translation>%1 z identity, která se u této tabulky neočekává</translation>
+            <translation>%1 od identity, která u tohoto stolu nemá být</translation>
         </message>
         <message>
             <location line="+25" />
             <source>%1 joined the table</source>
-            <translation>%1 se připojil ke stolu</translation>
+            <translation>%1 přisedá ke stolu</translation>
         </message>
         <message>
             <location line="+7" />
             <source>accept again – confirming once more</source>
-            <translation>znovu přijmout – ještě jednou potvrdit</translation>
+            <translation>opětovné přijetí – potvrzujeme ještě jednou</translation>
         </message>
         <message>
             <location line="+6" />
             <source>accept during the game – sending the start again</source>
-            <translation>přijmout během hry – znovu odeslat začátek</translation>
+            <translation>přijetí během hry – znovu posíláme start</translation>
         </message>
         <message>
             <location line="+17" />
             <source>left the table</source>
-            <translation>opustil stůl</translation>
+            <translation>opouští stůl</translation>
         </message>
         <message>
             <location line="+10" />
             <source>%1 not from the host – ignored</source>
-            <translation>%1 není z hostitele – ignorováno</translation>
+            <translation>%1 není od hostitele – ignorováno</translation>
         </message>
         <message>
             <location line="+13" />
@@ -503,12 +504,12 @@
         <message>
             <location line="+6" />
             <source>start ignored: %1 seats</source>
-            <translation>start ignorován:%1sedadla</translation>
+            <translation>start ignorován: %1 míst</translation>
         </message>
         <message>
             <location line="+23" />
             <source>The game started without you.</source>
-            <translation>Hra začala bez vás.</translation>
+            <translation>Hra začala bez tebe.</translation>
         </message>
         <message>
             <location line="+2" />
@@ -518,7 +519,7 @@
         <message>
             <location line="+2" />
             <source>The host closed the table.</source>
-            <translation>Host zavřel stůl.</translation>
+            <translation>Hostitel zavřel stůl.</translation>
         </message>
         <message>
             <location line="+12" />
@@ -528,12 +529,12 @@
         <message>
             <location line="+6" />
             <source>the tunnel to the host was closed – reconnecting</source>
-            <translation>tunel k hostiteli byl uzavřen – opětovné připojení</translation>
+            <translation>tunel k hostiteli byl uzavřen – připojujeme se znovu</translation>
         </message>
         <message>
             <location line="+7" />
             <source>Connection to the host lost, waiting for it to come back…</source>
-            <translation>Spojení s hostitelem bylo ztraceno, čeká se, až se vrátí…</translation>
+            <translation>Spojení s hostitelem bylo přerušeno, čeká se na jeho obnovení…</translation>
         </message>
         <message>
             <location line="+3" />
@@ -543,7 +544,7 @@
         <message>
             <location line="+49" />
             <source>lost the connection</source>
-            <translation>ztratil spojení</translation>
+            <translation>ztrácí spojení</translation>
         </message>
         <message>
             <location line="+21" />
@@ -553,82 +554,82 @@
         <message>
             <location line="+8" />
             <source>%1 %2 – a bot plays on.</source>
-            <translation>%1%2– robot hraje dál.</translation>
+            <translation>%1 %2 – dál hraje bot.</translation>
         </message>
         <message>
             <location line="+38" />
             <source>%1 joined and takes over from the bot.</source>
-            <translation>%1 se připojil a přebírá od robota.</translation>
+            <translation>%1 se připojuje a přebírá hru od bota.</translation>
         </message>
         <message>
             <location line="+37" />
             <source>start pressed</source>
-            <translation>start stisknut</translation>
+            <translation>stisknut start</translation>
         </message>
         <message>
             <location line="+3" />
             <source>%1 has not joined (yet) – a bot keeps the seat</source>
-            <translation>%1 se (zatím) nepřipojil – robot si drží místo</translation>
+            <translation>%1 se (zatím) nepřipojil(a) – místo drží bot</translation>
         </message>
         <message>
             <location line="+87" />
             <source>seq %1, hash %2</source>
-            <translation>seq%1, hash %2</translation>
+            <translation>seq %1, hash %2</translation>
         </message>
         <message>
             <location line="+47" />
             <source>You closed the table.</source>
-            <translation>Zavřel jsi stůl.</translation>
+            <translation>Zavřel(a) jsi stůl.</translation>
         </message>
         <message>
             <location line="+5" />
             <source>You left the table.</source>
-            <translation>Odešel jsi od stolu.</translation>
+            <translation>Opustil(a) jsi stůl.</translation>
         </message>
         <message>
             <location line="+7" />
             <source>table ended: %1</source>
-            <translation>tabulka skončila: %1</translation>
+            <translation>stůl ukončen: %1</translation>
         </message>
         <message>
             <location line="+19" />
             <source>%1 – your table</source>
-            <translation>%1 – váš stůl</translation>
+            <translation>%1 – tvůj stůl</translation>
         </message>
         <message>
             <location line="+1" />
             <source>%1 – %2's table</source>
-            <translation>%1 – Tabulka %2</translation>
+            <translation>%1 – stůl hráče %2</translation>
         </message>
         <message>
             <location line="+8" />
             <source>You're in! Waiting for the host to start the game</source>
-            <translation>Jste tam! Čekání, až hostitel spustí hru</translation>
+            <translation>Jsi u stolu! Čeká se, až hostitel spustí hru</translation>
         </message>
         <message>
             <location line="+1" />
             <source>Telling %1 that you join…</source>
-            <translation>Sdělení %1, že se připojujete…</translation>
+            <translation>Oznamujeme hráči %1, že se připojuješ…</translation>
         </message>
         <message>
             <location line="+7" />
             <source>%1 joined, waiting for %2 more</source>
-            <translation>%1 se připojil, čeká na%2více</translation>
+            <translation>Připojeno: %1, čeká se ještě na %2</translation>
         </message>
         <message>
             <location line="+1" />
             <source>Everyone is here – start when you're ready!</source>
-            <translation>Všichni jsou tady – začněte, až budete připraveni!</translation>
+            <translation>Všichni jsou tady – začni, až budeš připraven(a)!</translation>
         </message>
         <message>
             <location line="+1" />
             <source>Nobody else is coming – the computer fills the seats!</source>
-            <translation>Nikdo další nepřichází – počítač zaplňuje místa!</translation>
+            <translation>Nikdo další nepřijde – volná místa obsadí počítač!</translation>
         </message>
         <message>
             <location line="+2" />
             <source>Playing</source>
-            <translation>Hraní</translation>
+            <translation>Hraje se</translation>
         </message>
         <message>
             <location line="+8" />
@@ -638,7 +639,7 @@
         <message>
             <location line="+2" />
             <source>Host</source>
-            <translation>Host</translation>
+            <translation>Hostitel</translation>
         </message>
         <message>
             <location line="+2" />
@@ -653,43 +654,43 @@
         <message>
             <location line="+0" />
             <source>Connecting to %1…</source>
-            <translation>Připojování k%1…</translation>
+            <translation>Připojování k %1…</translation>
         </message>
         <message>
             <location line="+1" />
             <location line="+52" />
             <source>Joined</source>
-            <translation>Připojeno</translation>
+            <translation>Připojen(a)</translation>
         </message>
         <message>
             <location line="-51" />
             <source>No answer – bot plays</source>
-            <translation>Žádná odpověď – bot hraje</translation>
+            <translation>Bez odpovědi – hraje bot</translation>
         </message>
         <message>
             <location line="+0" />
             <source>Declined</source>
-            <translation>Odmítnuto</translation>
+            <translation>Odmítl(a)</translation>
         </message>
         <message>
             <location line="+1" />
             <source>Left – bot plays</source>
-            <translation>Vlevo – bot hraje</translation>
+            <translation>Odešel/odešla – hraje bot</translation>
         </message>
         <message>
             <location line="+2" />
             <source>Computer player</source>
-            <translation>Počítačový přehrávač</translation>
+            <translation>Počítačový hráč</translation>
         </message>
         <message>
             <location line="+1" />
             <source>Bot until %1 joins</source>
-            <translation>Bot, dokud se nepřipojí %1</translation>
+            <translation>Bot, dokud se %1 nepřipojí</translation>
         </message>
         <message>
             <location line="+1" />
             <source>Bot – invitation sent to %1</source>
-            <translation>Bot – pozvánka odeslána na %1</translation>
+            <translation>Bot – pozvánka odeslána hráči %1</translation>
         </message>
         <message>
             <location line="+1" />
@@ -699,12 +700,12 @@
         <message>
             <location line="+43" />
             <source>%1 (you)</source>
-            <translation>%1 (vy)</translation>
+            <translation>%1 (ty)</translation>
         </message>
         <message>
             <location line="+2" />
             <source>Confirming…</source>
-            <translation>Potvrzuji se…</translation>
+            <translation>Potvrzování…</translation>
         </message>
     </context>
     <context>
@@ -746,7 +747,7 @@
         <message>
             <location line="+7" />
             <source>Without the window, new invitations are counted on the RetroGames button and listed on the page.</source>
-            <translation>Bez okna se nové pozvánky počítají na tlačítku RetroGames a jsou uvedeny na stránce.</translation>
+            <translation>Bez okna se nové pozvánky počítají na tlačítku RetroGames a zobrazují se na stránce.</translation>
         </message>
         <message>
             <location line="+13" />
@@ -756,17 +757,17 @@
         <message>
             <location line="+7" />
             <source>Only accept invitations from "My players"</source>
-            <translation>Přijímejte pouze pozvánky od "Moji hráči"</translation>
+            <translation>Přijímat pozvánky jen od „Mých hráčů“</translation>
         </message>
         <message>
             <location line="+3" />
             <source>Invitations from anybody else are declined automatically</source>
-            <translation>Pozvánky od kohokoli jiného jsou automaticky odmítnuty</translation>
+            <translation>Pozvánky od všech ostatních se automaticky odmítají</translation>
         </message>
         <message>
             <location line="+7" />
             <source>Others are declined automatically, the host sees a bot in that seat.</source>
-            <translation>Ostatní jsou odmítnuti automaticky, hostitel vidí na daném místě robota.</translation>
+            <translation>Ostatní se automaticky odmítají, hostitel uvidí na tom místě bota.</translation>
         </message>
         <message>
             <location line="+13" />
@@ -776,42 +777,42 @@
         <message>
             <location line="+6" />
             <source>Show the "Debug…" button on game tables</source>
-            <translation>Zobrazit tlačítko "Debug…" na herních stolech</translation>
+            <translation>Zobrazit u herních stolů tlačítko „Ladění…“</translation>
         </message>
         <message>
             <location line="+3" />
             <source>Opens the debug window of a table: its packets, tunnels and game state</source>
-            <translation>Otevře ladicí okno tabulky: její pakety, tunely a stav hry</translation>
+            <translation>Otevře ladicí okno stolu: jeho pakety, tunely a stav hry</translation>
         </message>
         <message>
             <location line="+49" />
             <source>Add the people I play with to "My players" automatically</source>
-            <translation>Přidat lidi, se kterými hraji, do "Moji hráči" automaticky</translation>
+            <translation>Automaticky přidávat lidi, se kterými hraju, do „Mých hráčů“</translation>
         </message>
         <message>
             <location line="+46" />
             <source>Sound effects of each game.</source>
-            <translation>Zvukové efekty každé hry.</translation>
+            <translation>Zvukové efekty jednotlivých her.</translation>
         </message>
         <message>
             <location line="+28" />
             <source>All on</source>
-            <translation>Vše na</translation>
+            <translation>Vše zapnout</translation>
         </message>
         <message>
             <location line="+7" />
             <source>All off</source>
-            <translation>Vše vypnuto</translation>
+            <translation>Vše vypnout</translation>
         </message>
         <message>
             <location line="+48" />
             <source>Card back, card faces and table cloth of the card games (One Card, Hearts, Rummy, Poker).</source>
-            <translation>Zadní strana karet, strany karet a ubrus karetních her (Jedna karta, Srdce, Rummy, Poker).</translation>
+            <translation>Rub a líc karet a ubrus stolu v karetních hrách (One Card, Srdce, Žolíky, Poker).</translation>
         </message>
         <message>
             <location line="+15" />
             <source>Card appearance…</source>
-            <translation>Vzhled karty…</translation>
+            <translation>Vzhled karet…</translation>
         </message>
     </context>
     <context>
@@ -819,7 +820,7 @@
         <message>
             <location filename="../gui/GameTableDebugDialog.ui" line="+14" />
             <source>Table debug</source>
-            <translation>Ladění tabulky</translation>
+            <translation>Ladění stolu</translation>
         </message>
         <message>
             <location line="+29" />
@@ -829,7 +830,7 @@
         <message>
             <location line="+17" />
             <source>Table:</source>
-            <translation>Tabulka:</translation>
+            <translation>Stůl:</translation>
         </message>
         <message>
             <location line="+17" />
@@ -839,17 +840,17 @@
         <message>
             <location line="+17" />
             <source>State:</source>
-            <translation>Stát:</translation>
+            <translation>Stav:</translation>
         </message>
         <message>
             <location line="+3" />
             <source>Sequence number of the last state this seat shows and the hash of the part of it every seat sees. Seats at the same sequence number must show the same hash; a different hash means the tables are out of sync.</source>
-            <translation>Pořadové číslo posledního stavu, který toto sídlo zobrazuje, a hash jeho části, kterou každé sídlo vidí. Místa se stejným pořadovým číslem musí vykazovat stejný hash; jiný hash znamená, že tabulky nejsou synchronizované.</translation>
+            <translation>Pořadové číslo posledního stavu, který toto místo zobrazuje, a hash té jeho části, kterou vidí všechna místa. Místa se stejným pořadovým číslem musí ukazovat stejný hash; jiný hash znamená, že stoly nejsou synchronizované.</translation>
         </message>
         <message>
             <location line="+13" />
             <source>font-weight: 600;</source>
-            <translation>váha písma: 600;</translation>
+            <translation>font-weight: 600;</translation>
         </message>
         <message>
             <location line="+26" />
@@ -859,17 +860,17 @@
         <message>
             <location line="+26" />
             <source>Only problems</source>
-            <translation>Pouze problémy</translation>
+            <translation>Jen problémy</translation>
         </message>
         <message>
             <location line="+7" />
             <source>Show a line for every state this seat received (seq and hash)</source>
-            <translation>Zobrazit řádek pro každý stav, který toto místo obdrželo (seq a hash)</translation>
+            <translation>Zobrazit řádek pro každý stav, který toto místo přijalo (seq a hash)</translation>
         </message>
         <message>
             <location line="+3" />
             <source>States</source>
-            <translation>Státy</translation>
+            <translation>Stavy</translation>
         </message>
         <message>
             <location line="+35" />
@@ -884,7 +885,7 @@
         <message>
             <location line="+5" />
             <source>Peer</source>
-            <translation>Peer</translation>
+            <translation>Protějšek</translation>
         </message>
         <message>
             <location line="+5" />
@@ -912,22 +913,22 @@
             <location line="+93" />
             <location filename="../gui/GameTableDebugDialog.cpp" line="+167" />
             <source>State</source>
-            <translation>Stát</translation>
+            <translation>Stav</translation>
         </message>
         <message>
             <location line="-72" />
             <source>The last state the host sent to this seat (for the host: the state of its own seat). Own cards and legal moves are only in the state of their seat, so they are not part of the hash.</source>
-            <translation>Poslední stát, který hostitel poslal do tohoto sídla (pro hostitele: stát jeho vlastního sídla). Vlastní karty a legální tahy jsou pouze ve stavu jejich sídla, nejsou tedy součástí hashe.</translation>
+            <translation>Poslední stav, který hostitel poslal tomuto místu (u hostitele: stav jeho vlastního místa). Vlastní karty a povolené tahy jsou jen ve stavu daného místa, a proto nejsou součástí hashe.</translation>
         </message>
         <message>
             <location line="+21" />
             <source>Seats</source>
-            <translation>Sedadla</translation>
+            <translation>Místa</translation>
         </message>
         <message>
             <location line="+31" />
             <source>Seat</source>
-            <translation>Sedadlo</translation>
+            <translation>Místo</translation>
         </message>
         <message>
             <location line="+5" />
@@ -937,7 +938,7 @@
         <message>
             <location line="+5" />
             <source>Kind</source>
-            <translation>Laskavý</translation>
+            <translation>Druh</translation>
         </message>
         <message>
             <location line="+5" />
@@ -957,7 +958,7 @@
         <message>
             <location line="+17" />
             <source>Copy the state shown in the State tab</source>
-            <translation>Zkopírujte stav zobrazený na kartě Stav</translation>
+            <translation>Zkopíruje stav zobrazený na kartě Stav</translation>
         </message>
         <message>
             <location line="+3" />
@@ -967,22 +968,22 @@
         <message>
             <location line="+7" />
             <source>Copy game, table, seats, state and events, e.g. to send them to a developer</source>
-            <translation>Kopírovat hru, stůl, místa, stav a události, např. poslat je vývojáři</translation>
+            <translation>Zkopíruje hru, stůl, místa, stav a události, např. pro zaslání vývojáři</translation>
         </message>
         <message>
             <location line="+3" />
             <source>Copy report</source>
-            <translation>Kopírovat zprávu</translation>
+            <translation>Kopírovat hlášení</translation>
         </message>
         <message>
             <location line="+7" />
             <source>Save the report to a text file</source>
-            <translation>Uložte zprávu do textového souboru</translation>
+            <translation>Uloží hlášení do textového souboru</translation>
         </message>
         <message>
             <location line="+3" />
             <source>Save report…</source>
-            <translation>Uložit zprávu…</translation>
+            <translation>Uložit hlášení…</translation>
         </message>
         <message>
             <location line="+20" />
@@ -997,12 +998,12 @@
         <message>
             <location line="+113" />
             <source>%1 (%2, protocol %3)</source>
-            <translation>%1 (%2, protokol%3)</translation>
+            <translation>%1 (%2, protokol %3)</translation>
         </message>
         <message>
             <location line="+6" />
             <source>seat %1</source>
-            <translation>sedadlo %1</translation>
+            <translation>místo %1</translation>
         </message>
         <message>
             <location line="+2" />
@@ -1012,27 +1013,27 @@
         <message>
             <location line="+1" />
             <source>guest of %1 as %2, %3</source>
-            <translation>host%1jako%2, %3</translation>
+            <translation>host u hráče %1 jako %2, %3</translation>
         </message>
         <message>
             <location line="+4" />
             <source> – tunnel to the host %1: %2</source>
-            <translation>– tunel k hostiteli%1: %2</translation>
+            <translation> – tunel k hostiteli %1: %2</translation>
         </message>
         <message>
             <location line="+9" />
             <source>no game state yet</source>
-            <translation>zatím žádná herní situace</translation>
+            <translation>zatím žádný stav hry</translation>
         </message>
         <message>
             <location line="+1" />
             <source>seq %1 · hash %2</source>
-            <translation>seq%1· hash %2</translation>
+            <translation>seq %1 · hash %2</translation>
         </message>
         <message>
             <location line="+19" />
             <source>No game state yet: the game has not started, or this seat has not received a state from the host.</source>
-            <translation>Zatím žádný herní stav: hra ještě nezačala nebo toto sedadlo neobdrželo stav od hostitele.</translation>
+            <translation>Zatím žádný stav hry: hra nezačala, nebo toto místo od hostitele nedostalo stav.</translation>
         </message>
         <message>
             <location line="+14" />
@@ -1042,7 +1043,7 @@
         <message>
             <location line="+11" />
             <source>yes</source>
-            <translation>Ano</translation>
+            <translation>ano</translation>
         </message>
         <message>
             <location line="+0" />
@@ -1062,7 +1063,7 @@
         <message>
             <location line="+1" />
             <source>Table: %1</source>
-            <translation>Tabulka: %1</translation>
+            <translation>Stůl: %1</translation>
         </message>
         <message>
             <location line="+1" />
@@ -1077,12 +1078,12 @@
         <message>
             <location line="+1" />
             <source>Seats:</source>
-            <translation>Sedadla:</translation>
+            <translation>Místa:</translation>
         </message>
         <message>
             <location line="+7" />
             <source>State (as shown by this seat):</source>
-            <translation>Stát (jak ukazuje toto sídlo):</translation>
+            <translation>Stav (jak ho ukazuje toto místo):</translation>
         </message>
         <message>
             <location line="+1" />
@@ -1092,7 +1093,7 @@
         <message>
             <location line="+14" />
             <source>Save table debug report</source>
-            <translation>Uložit zprávu o ladění tabulky</translation>
+            <translation>Uložit ladicí hlášení stolu</translation>
         </message>
         <message>
             <location line="+1" />
@@ -1102,7 +1103,7 @@
         <message>
             <location line="+4" />
             <source>Save failed</source>
-            <translation>Uložení se nezdařilo</translation>
+            <translation>Uložení selhalo</translation>
         </message>
     </context>
     <context>
@@ -1121,12 +1122,12 @@
         <message>
             <location line="+7" />
             <source>Waiting for players…</source>
-            <translation>Čekání na hráče…</translation>
+            <translation>Čeká se na hráče…</translation>
         </message>
         <message>
             <location line="+52" />
             <source>Seat</source>
-            <translation>Sedadlo</translation>
+            <translation>Místo</translation>
         </message>
         <message>
             <location line="+5" />
@@ -1141,7 +1142,7 @@
         <message>
             <location line="+8" />
             <source>Seats that are still empty when the game starts are played by the computer.</source>
-            <translation>Místa, která jsou při zahájení hry stále prázdná, hraje počítač.</translation>
+            <translation>Místa, která budou při startu hry ještě volná, obsadí počítač.</translation>
         </message>
         <message>
             <location line="+37" />
@@ -1151,18 +1152,18 @@
         <message>
             <location line="+91" />
             <source>State, sequence number and state hash of this table, its seats and every message of the table. Players looking at the same sequence number must see the same hash.</source>
-            <translation>Stav, pořadové číslo a hash stavu této tabulky, jejích míst a každé zprávy tabulky. Hráči, kteří se dívají na stejné pořadové číslo, musí vidět stejný hash.</translation>
+            <translation>Stav, pořadové číslo a hash stavu tohoto stolu, jeho míst a každé zprávy stolu. Hráči se stejným pořadovým číslem musí vidět stejný hash.</translation>
         </message>
         <message>
             <location line="+3" />
             <source>Debug…</source>
-            <translation>Ladit…</translation>
+            <translation>Ladění…</translation>
         </message>
         <message>
             <location line="+7" />
             <location filename="../gui/GameWindow.cpp" line="+159" />
             <source>Leave table</source>
-            <translation>Opustit tabulku</translation>
+            <translation>Opustit stůl</translation>
         </message>
         <message>
             <location filename="../gui/GameWindow.cpp" line="+0" />
@@ -1185,17 +1186,17 @@
         <message>
             <location line="+3" />
             <source>The classic trick-taking card game for 4 players. Pass three cards, avoid hearts and the queen of spades – or take them all and shoot the moon! Lowest score wins.</source>
-            <translation>Klasická triková karetní hra pro 4 hráče. Podejte tři karty, vyhněte se srdcím a pikové dámě – nebo je vezměte všechny a zastřelte měsíc! Nejnižší skóre vyhrává.</translation>
+            <translation>Klasická štychová karetní hra pro 4 hráče. Pošli tři karty, vyhýbej se srdcím a pikové dámě – nebo seber všechno a vystřel na Měsíc! Vyhrává nejnižší skóre.</translation>
         </message>
         <message>
             <location filename="../games/hearts/HeartsProtocol.cpp" line="+164" />
             <source>clubs</source>
-            <translation>kluby</translation>
+            <translation>kříže</translation>
         </message>
         <message>
             <location line="+1" />
             <source>diamonds</source>
-            <translation>diamanty</translation>
+            <translation>káry</translation>
         </message>
         <message>
             <location line="+1" />
@@ -1210,37 +1211,37 @@
         <message>
             <location line="+16" />
             <source>Pass 3 cards to the left</source>
-            <translation>Podejte 3 karty doleva</translation>
+            <translation>Pošli 3 karty doleva</translation>
         </message>
         <message>
             <location line="+1" />
             <source>Pass 3 cards to the right</source>
-            <translation>Podejte 3 karty doprava</translation>
+            <translation>Pošli 3 karty doprava</translation>
         </message>
         <message>
             <location line="+1" />
             <source>Pass 3 cards across</source>
-            <translation>Přeneste 3 karty přes</translation>
+            <translation>Pošli 3 karty naproti</translation>
         </message>
         <message>
             <location line="+2" />
             <source>No passing this hand</source>
-            <translation>Žádné předání této ruky</translation>
+            <translation>V tomto rozdání se neposílá</translation>
         </message>
         <message>
             <location line="+6" />
             <source>You</source>
-            <translation>Vy</translation>
+            <translation>Ty</translation>
         </message>
         <message>
             <location line="+5" />
             <source>Hand %1 – %2.</source>
-            <translation>Ručička%1–%2.</translation>
+            <translation>Rozdání %1 – %2.</translation>
         </message>
         <message>
             <location line="+2" />
             <source>Cards passed.</source>
-            <translation>Karty prošly.</translation>
+            <translation>Karty poslány.</translation>
         </message>
         <message>
             <location line="+4" />
@@ -1250,22 +1251,22 @@
         <message>
             <location line="+2" />
             <source>%1 took the trick (+%2).</source>
-            <translation>%1 vzal trik (+%2).</translation>
+            <translation>%1 bere štych (+%2).</translation>
         </message>
         <message>
             <location line="+1" />
             <source>%1 took the trick.</source>
-            <translation>%1 vzal trik.</translation>
+            <translation>%1 bere štych.</translation>
         </message>
         <message>
             <location line="+2" />
             <source>%1 shot the moon!</source>
-            <translation>%1 vystřelil měsíc!</translation>
+            <translation>%1 vystřelil(a) na Měsíc!</translation>
         </message>
         <message>
             <location line="+4" />
             <source>%1 won the game with %2 points!</source>
-            <translation>%1 vyhrál hru se%2body!</translation>
+            <translation>%1 vyhrává hru s %2 body!</translation>
         </message>
     </context>
     <context>
@@ -1278,17 +1279,17 @@
         <message>
             <location line="+153" />
             <source>Pass 3 cards</source>
-            <translation>Podejte 3 karty</translation>
+            <translation>Poslat 3 karty</translation>
         </message>
         <message>
             <location line="+63" />
             <source>Hand over</source>
-            <translation>Předat</translation>
+            <translation>Konec rozdání</translation>
         </message>
         <message>
             <location line="+44" />
             <source>Next hand</source>
-            <translation>Další strana</translation>
+            <translation>Další rozdání</translation>
         </message>
         <message>
             <location line="+112" />
@@ -1298,17 +1299,17 @@
         <message>
             <location line="+3" />
             <source>Change card design and table colour</source>
-            <translation>Změnit design karty a barvu stolu</translation>
+            <translation>Změnit vzhled karet a barvu stolu</translation>
         </message>
         <message>
             <location line="+7" />
             <source>Sound on</source>
-            <translation>Zvuk na</translation>
+            <translation>Zvuk zapnut</translation>
         </message>
         <message>
             <location line="+3" />
             <source>Sound effects on/off</source>
-            <translation>Zapnutí/vypnutí zvukových efektů</translation>
+            <translation>Zvukové efekty zap./vyp.</translation>
         </message>
     </context>
     <context>
@@ -1316,22 +1317,22 @@
         <message>
             <location filename="../gui/IncomingInviteDialog.ui" line="+14" />
             <source>Game invitation</source>
-            <translation>Pozvánka na hru</translation>
+            <translation>Pozvánka do hry</translation>
         </message>
         <message>
             <location line="+45" />
             <source>Someone invites you to play.</source>
-            <translation>Někdo vás zve ke hře.</translation>
+            <translation>Někdo tě zve ke hře.</translation>
         </message>
         <message>
             <location line="+25" />
             <source>The game you are invited to</source>
-            <translation>Hra, do které jste pozváni</translation>
+            <translation>Hra, do které jsi pozván(a)</translation>
         </message>
         <message>
             <location line="+61" />
             <source>Join table</source>
-            <translation>Připojit tabulku</translation>
+            <translation>Přisednout ke stolu</translation>
         </message>
         <message>
             <location line="+27" />
@@ -1341,7 +1342,7 @@
         <message>
             <location line="+3" />
             <source>Keep the invitation in the RetroGames page</source>
-            <translation>Uschovejte pozvánku na stránce RetroGames</translation>
+            <translation>Ponechat pozvánku na stránce RetroGames</translation>
         </message>
         <message>
             <location line="+20" />
@@ -1351,17 +1352,17 @@
         <message>
             <location filename="../gui/IncomingInviteDialog.cpp" line="+53" />
             <source>&lt;b&gt;%1&lt;/b&gt; invites you to a table of &lt;b&gt;%2&lt;/b&gt;.</source>
-            <translation>&lt;b&gt;%1&lt;/b&gt; vás zve ke stolu&lt;b&gt;%2&lt;/b&gt;.</translation>
+            <translation>&lt;b&gt;%1&lt;/b&gt; tě zve ke stolu hry &lt;b&gt;%2&lt;/b&gt;.</translation>
         </message>
         <message>
             <location line="+5" />
             <source>you</source>
-            <translation>Vy</translation>
+            <translation>ty</translation>
         </message>
         <message>
             <location line="+4" />
             <source>Seats: %1</source>
-            <translation>Sedadla: %1</translation>
+            <translation>Místa: %1</translation>
         </message>
     </context>
     <context>
@@ -1369,12 +1370,12 @@
         <message>
             <location filename="../games/onecard/OneCardModule.cpp" line="+42" />
             <source>One Card</source>
-            <translation>Jedna karta</translation>
+            <translation>One Card</translation>
         </message>
         <message>
             <location line="+3" />
             <source>Fast card game for 2 to 4 players. Match the colour or the symbol, hit the next player with Skip, Reverse and Draw cards, and don't forget to call ONE!</source>
-            <translation>Rychlá karetní hra pro 2 až 4 hráče. Přiřaďte barvu nebo symbol, zasáhněte dalšího hráče kartami přeskakování, obrácení a dobírání a nezapomeňte JEDNU zavolat!</translation>
+            <translation>Rychlá karetní hra pro 2 až 4 hráče. Přikládej stejnou barvu nebo symbol, zaskoč dalšího hráče kartami Stop, Změna směru a Ber a nezapomeň zavolat ONE!</translation>
         </message>
         <message>
             <location filename="../games/onecard/OneCardProtocol.cpp" line="+164" />
@@ -1399,102 +1400,102 @@
         <message>
             <location line="+11" />
             <source>%1 Skip</source>
-            <translation>%1 Přeskočit</translation>
+            <translation>Stop (%1)</translation>
         </message>
         <message>
             <location line="+1" />
             <source>%1 Reverse</source>
-            <translation>%1 Zpětný chod</translation>
+            <translation>Změna směru (%1)</translation>
         </message>
         <message>
             <location line="+1" />
             <source>%1 Draw Two</source>
-            <translation>%1 Vylosovat dva</translation>
+            <translation>Ber dvě (%1)</translation>
         </message>
         <message>
             <location line="+1" />
             <source>Wild</source>
-            <translation>Divoký</translation>
+            <translation>Změna barvy</translation>
         </message>
         <message>
             <location line="+1" />
             <source>Wild Draw Four</source>
-            <translation>Wild Draw Four</translation>
+            <translation>Změna barvy +4</translation>
         </message>
         <message>
             <location line="+8" />
             <source>You</source>
-            <translation>Vy</translation>
+            <translation>Ty</translation>
         </message>
         <message>
             <location line="+5" />
             <source>Round %1 – %2 starts.</source>
-            <translation>Začíná kolo%1– %2.</translation>
+            <translation>Kolo %1 – začíná %2.</translation>
         </message>
         <message>
             <location line="+3" />
             <source>%1 played %2 → %3.</source>
-            <translation>%1 hrál%2→%3.</translation>
+            <translation>%1 hraje %2 → %3.</translation>
         </message>
         <message>
             <location line="+1" />
             <source>%1 played %2.</source>
-            <translation>%1 hrál%2.</translation>
+            <translation>%1 hraje %2.</translation>
         </message>
         <message>
             <location line="+2" />
             <source>%1 drew a card.</source>
-            <translation>%1 si vytáhl kartu.</translation>
+            <translation>%1 si bere kartu.</translation>
         </message>
         <message>
             <location line="+1" />
             <source>%1 could not draw, the deck is empty.</source>
-            <translation>%1 nemohl kreslit, balíček je prázdný.</translation>
+            <translation>%1 si nemůže vzít kartu, balíček je prázdný.</translation>
         </message>
         <message>
             <location line="+2" />
             <source>%1 passed.</source>
-            <translation>%1 prošel.</translation>
+            <translation>%1 nehraje.</translation>
         </message>
         <message>
             <location line="+2" />
             <source>%1 skipped.</source>
-            <translation>%1 přeskočeno.</translation>
+            <translation>%1 vynechává tah.</translation>
         </message>
         <message>
             <location line="+2" />
             <source>Direction reversed.</source>
-            <translation>Směr obrácený.</translation>
+            <translation>Směr hry se obrátil.</translation>
         </message>
         <message>
             <location line="+2" />
             <source>%1 drew %2 cards.</source>
-            <translation>%1 vytáhl karty %2.</translation>
+            <translation>%1 si bere karty: %2.</translation>
         </message>
         <message>
             <location line="+2" />
             <source>%1: “ONE!”</source>
-            <translation>%1: "JEDEN!"</translation>
+            <translation>%1: „ONE!“</translation>
         </message>
         <message>
             <location line="+2" />
             <source>%1 caught %2 without ONE!</source>
-            <translation>%1 chytil%2bez JEDNOHO!</translation>
+            <translation>%1 přistihl(a) hráče %2 bez ONE!</translation>
         </message>
         <message>
             <location line="+2" />
             <source>The discard pile was shuffled into the deck.</source>
-            <translation>Odhazovací balíček byl zamíchán do balíčku.</translation>
+            <translation>Odhazovací balíček byl zamíchán zpět do balíčku.</translation>
         </message>
         <message>
             <location line="+2" />
             <source>%1 won the round (+%2 points).</source>
-            <translation>%1 vyhrál kolo (+%2body).</translation>
+            <translation>%1 vyhrává kolo (+%2 bodů).</translation>
         </message>
         <message>
             <location line="+2" />
             <source>%1 won the match with %2 points!</source>
-            <translation>%1 vyhrál zápas se%2body!</translation>
+            <translation>%1 vyhrává zápas s %2 body!</translation>
         </message>
     </context>
     <context>
@@ -1502,12 +1503,12 @@
         <message>
             <location filename="../games/onecard/OneCardColorDialog.ui" line="+14" />
             <source>Choose a colour</source>
-            <translation>Vyberte barvu</translation>
+            <translation>Vyber barvu</translation>
         </message>
         <message>
             <location line="+16" />
             <source>Which colour do you want?</source>
-            <translation>Jakou barvu chcete?</translation>
+            <translation>Jakou barvu chceš?</translation>
         </message>
         <message>
             <location line="+15" />
@@ -1535,12 +1536,12 @@
         <message>
             <location filename="../games/onecard/OneCardTable.ui" line="+14" />
             <source>One Card</source>
-            <translation>Jedna karta</translation>
+            <translation>One Card</translation>
         </message>
         <message>
             <location line="+182" />
             <source>Round over</source>
-            <translation>Zaokrouhlit přes</translation>
+            <translation>Konec kola</translation>
         </message>
         <message>
             <location line="+41" />
@@ -1550,7 +1551,7 @@
         <message>
             <location line="+60" />
             <source>Sound effects on/off</source>
-            <translation>Zapnutí/vypnutí zvukových efektů</translation>
+            <translation>Zvukové efekty zap./vyp.</translation>
         </message>
         <message>
             <location line="+3" />
@@ -1565,27 +1566,27 @@
         <message>
             <location line="+3" />
             <source>Keep the card you drew and end your turn</source>
-            <translation>Ponechte si kartu, kterou jste si vytáhli, a ukončete svůj tah</translation>
+            <translation>Ponech si vzatou kartu a ukonči tah</translation>
         </message>
         <message>
             <location line="+7" />
             <source>Draw</source>
-            <translation>Kreslit</translation>
+            <translation>Líznout</translation>
         </message>
         <message>
             <location line="+3" />
             <source>Draw a card (or click the deck)</source>
-            <translation>Dotáhněte si kartu (nebo klikněte na balíček)</translation>
+            <translation>Vezmi si kartu (nebo klikni na balíček)</translation>
         </message>
         <message>
             <location line="+13" />
             <source>ONE!</source>
-            <translation>JEDEN!</translation>
+            <translation>ONE!</translation>
         </message>
         <message>
             <location line="+3" />
             <source>Call ONE before or right after playing your second-to-last card</source>
-            <translation>Zavolejte ONE před nebo hned po zahrání vaší předposlední karty</translation>
+            <translation>Zavolej ONE před zahráním předposlední karty nebo hned po něm</translation>
         </message>
     </context>
     <context>
@@ -1593,7 +1594,7 @@
         <message>
             <location filename="../gui/PlayerItemDelegate.cpp" line="+109" />
             <source>Ready</source>
-            <translation>Připraveno</translation>
+            <translation>Připraven</translation>
         </message>
         <message>
             <location line="+0" />
@@ -1619,12 +1620,12 @@
         <message>
             <location line="+3" />
             <source>No-limit Texas Hold'em tournament for 2 to 10 players, with a table in the style of PokerTH. Everybody starts with 5,000 chips, the blinds go up every 10 hands – the last player with chips wins.</source>
-            <translation>No-limit Texas Hold'em turnaj pro 2 až 10 hráčů se stolem ve stylu PokerTH. Každý začíná s 5 000 žetony, blindy se zvyšují každých 10 hand – poslední hráč s žetony vyhrává.</translation>
+            <translation>Turnaj No-limit Texas Hold'em pro 2 až 10 hráčů se stolem ve stylu PokerTH. Každý začíná s 5 000 žetony, blindy se zvyšují každých 10 rozdání – vyhrává poslední hráč, kterému zbudou žetony.</translation>
         </message>
         <message>
             <location filename="../games/poker/PokerProtocol.cpp" line="+224" />
             <source>High Card</source>
-            <translation>High Card</translation>
+            <translation>Vysoká karta</translation>
         </message>
         <message>
             <location line="+1" />
@@ -1644,137 +1645,137 @@
         <message>
             <location line="+1" />
             <source>Straight</source>
-            <translation>Rovné</translation>
+            <translation>Postupka</translation>
         </message>
         <message>
             <location line="+1" />
             <source>Flush</source>
-            <translation>Spláchnout</translation>
+            <translation>Barva</translation>
         </message>
         <message>
             <location line="+1" />
             <source>Full House</source>
-            <translation>Celý dům</translation>
+            <translation>Full house</translation>
         </message>
         <message>
             <location line="+1" />
             <source>Four of a Kind</source>
-            <translation>Čtyři z druhu</translation>
+            <translation>Čtveřice</translation>
         </message>
         <message>
             <location line="+1" />
             <source>Royal Flush</source>
-            <translation>Royal Flush</translation>
+            <translation>Královská postupka</translation>
         </message>
         <message>
             <location line="+0" />
             <source>Straight Flush</source>
-            <translation>Straight Flush</translation>
+            <translation>Postupka v barvě</translation>
         </message>
         <message>
             <location line="+8" />
             <source>Blind %1</source>
-            <translation>Žaluzie %1</translation>
+            <translation>Blind %1</translation>
         </message>
         <message>
             <location line="+1" />
             <source>Fold</source>
-            <translation>Složit</translation>
+            <translation>Zahodit</translation>
         </message>
         <message>
             <location line="+1" />
             <source>Check</source>
-            <translation>Zkontrolujte</translation>
+            <translation>Check</translation>
         </message>
         <message>
             <location line="+1" />
             <source>Call</source>
-            <translation>Volejte</translation>
+            <translation>Dorovnat</translation>
         </message>
         <message>
             <location line="+1" />
             <source>Raise %1</source>
-            <translation>Zvedněte %1</translation>
+            <translation>Navýšit %1</translation>
         </message>
         <message>
             <location line="+1" />
             <source>All-In</source>
-            <translation>All-In</translation>
+            <translation>All-in</translation>
         </message>
         <message>
             <location line="+8" />
             <source>You</source>
-            <translation>Vy</translation>
+            <translation>Ty</translation>
         </message>
         <message>
             <location line="+6" />
             <source>— Hand %1 — You deal.</source>
-            <translation>— Ruční%1— Rozdáváte.</translation>
+            <translation>— Rozdání %1 — Rozdáváš ty.</translation>
         </message>
         <message>
             <location line="+1" />
             <source>— Hand %1 — %2 deals.</source>
-            <translation>— Hand%1—%2nabídky.</translation>
+            <translation>— Rozdání %1 — Rozdává %2.</translation>
         </message>
         <message>
             <location line="+1" />
             <source>Blinds go up: %1 / %2.</source>
-            <translation>Blindy jdou nahoru:%1/%2.</translation>
+            <translation>Blindy se zvyšují: %1 / %2.</translation>
         </message>
         <message>
             <location line="+1" />
             <source>%1 posts the blind (%2).</source>
-            <translation>%1 zveřejní roletu (%2).</translation>
+            <translation>%1 platí blind (%2).</translation>
         </message>
         <message>
             <location line="+1" />
             <source>%1 folds.</source>
-            <translation>%1 se skládá.</translation>
+            <translation>%1 zahazuje.</translation>
         </message>
         <message>
             <location line="+1" />
             <source>%1 checks.</source>
-            <translation>Kontroly %1.</translation>
+            <translation>%1 dává check.</translation>
         </message>
         <message>
             <location line="+1" />
             <source>%1 calls %2.</source>
-            <translation>%1 volá%2.</translation>
+            <translation>%1 dorovnává %2.</translation>
         </message>
         <message>
             <location line="+1" />
             <source>%1 raises to %2.</source>
-            <translation>%1 zvyšuje na%2.</translation>
+            <translation>%1 navyšuje na %2.</translation>
         </message>
         <message>
             <location line="+1" />
             <source>%1 is all-in (%2).</source>
-            <translation>%1 je all-in (%2).</translation>
+            <translation>%1 jde all-in (%2).</translation>
         </message>
         <message>
             <location line="+1" />
             <source>Flop: %1 %2 %3</source>
-            <translation>Flop:%1%2 %3</translation>
+            <translation>Flop: %1 %2 %3</translation>
         </message>
         <message>
             <location line="+1" />
             <source>Turn: %1</source>
-            <translation>Otočení: %1</translation>
+            <translation>Turn: %1</translation>
         </message>
         <message>
             <location line="+1" />
             <source>River: %1</source>
-            <translation>Řeka: %1</translation>
+            <translation>River: %1</translation>
         </message>
         <message>
             <location line="+2" />
             <source>%1 shows %2 %3 – %4.</source>
-            <translation>%1 zobrazuje%2%3 –%4.</translation>
+            <translation>%1 ukazuje %2 %3 – %4.</translation>
         </message>
         <message>
             <location line="+1" />
             <source>%1 shows %2 %3.</source>
-            <translation>%1 ukazuje%2%3 .</translation>
+            <translation>%1 ukazuje %2 %3.</translation>
         </message>
         <message>
             <location line="+2" />
@@ -1784,22 +1785,22 @@
         <message>
             <location line="+1" />
             <source>%1 wins %2 from side pot %3 with %4.</source>
-            <translation>%1 vyhrává%2z vedlejšího potu%3s%4.</translation>
+            <translation>%1 vyhrává %2 z vedlejšího potu %3 s kombinací %4.</translation>
         </message>
         <message>
             <location line="+1" />
             <source>%1 wins %2 with %3.</source>
-            <translation>%1 vyhrává%2s %3.</translation>
+            <translation>%1 vyhrává %2 s kombinací %3.</translation>
         </message>
         <message>
             <location line="+1" />
             <source>%1 is out of chips – place %2.</source>
-            <translation>%1 došly žetony – místo%2.</translation>
+            <translation>%1 už nemá žetony – %2. místo.</translation>
         </message>
         <message>
             <location line="+1" />
             <source>%1 won the tournament!</source>
-            <translation>%1 vyhrál turnaj!</translation>
+            <translation>%1 vyhrává turnaj!</translation>
         </message>
     </context>
     <context>
@@ -1812,17 +1813,17 @@
         <message>
             <location line="+21" />
             <source>Table</source>
-            <translation>Tabulka</translation>
+            <translation>Stůl</translation>
         </message>
         <message>
             <location line="+6" />
             <source>Default – seat boxes on a full table cloth</source>
-            <translation>Výchozí – sedací boxy na plném ubrusu</translation>
+            <translation>Výchozí – pole hráčů na celém ubrusu</translation>
         </message>
         <message>
             <location line="+7" />
             <source>Classic – oval table with a wooden rail</source>
-            <translation>Classic – oválný stůl s dřevěnou hrazdou</translation>
+            <translation>Klasický – oválný stůl s dřevěným okrajem</translation>
         </message>
         <message>
             <location line="+10" />
@@ -1832,7 +1833,7 @@
         <message>
             <location line="+6" />
             <source>Bet inside the player box</source>
-            <translation>Sázka uvnitř hráčského boxu</translation>
+            <translation>Sázka uvnitř pole hráče</translation>
         </message>
         <message>
             <location line="+7" />
@@ -1856,12 +1857,12 @@
         <message>
             <location line="+125" />
             <source>Check/Fold</source>
-            <translation>Zkontrolujte/přeložte</translation>
+            <translation>Check/Zahodit</translation>
         </message>
         <message>
             <location line="+3" />
             <source>When your turn comes: check if you can, otherwise fold</source>
-            <translation>Až na vás přijde řada: zkontrolujte, zda můžete, jinak složte</translation>
+            <translation>Až budeš na tahu: check, pokud to jde, jinak zahodit</translation>
         </message>
         <message>
             <location line="+25" />
@@ -1871,72 +1872,72 @@
         <message>
             <location line="+3" />
             <source>Smallest raise</source>
-            <translation>Nejmenší zvýšení</translation>
+            <translation>Nejmenší navýšení</translation>
         </message>
         <message>
             <location line="+7" />
             <source>½ Pot</source>
-            <translation>½ hrnec</translation>
+            <translation>½ potu</translation>
         </message>
         <message>
             <location line="+3" />
             <source>Raise half the pot</source>
-            <translation>Zvedněte polovinu hrnce</translation>
+            <translation>Navýšit o polovinu potu</translation>
         </message>
         <message>
             <location line="+7" />
             <source>Pot</source>
-            <translation>Hrnec</translation>
+            <translation>Pot</translation>
         </message>
         <message>
             <location line="+3" />
             <source>Raise the size of the pot</source>
-            <translation>Zvyšte velikost hrnce</translation>
+            <translation>Navýšit o velikost potu</translation>
         </message>
         <message>
             <location line="+39" />
             <source>Fold</source>
-            <translation>Složit</translation>
+            <translation>Zahodit</translation>
         </message>
         <message>
             <location line="+3" />
             <source>Give up this hand</source>
-            <translation>Vzdej se této ruky</translation>
+            <translation>Vzdát toto rozdání</translation>
         </message>
         <message>
             <location line="+7" />
             <source>Check</source>
-            <translation>Zkontrolujte</translation>
+            <translation>Check</translation>
         </message>
         <message>
             <location line="+3" />
             <source>Check, or call the current bet</source>
-            <translation>Zkontrolujte nebo dorovnejte aktuální sázku</translation>
+            <translation>Check, nebo dorovnat aktuální sázku</translation>
         </message>
         <message>
             <location line="+7" />
             <source>Raise</source>
-            <translation>Zvýšit</translation>
+            <translation>Navýšit</translation>
         </message>
         <message>
             <location line="+3" />
             <source>Bet or raise the amount on the left</source>
-            <translation>Vsaďte nebo zvedněte částku vlevo</translation>
+            <translation>Vsadit nebo navýšit o částku vlevo</translation>
         </message>
         <message>
             <location line="+7" />
             <source>All-In</source>
-            <translation>All-In</translation>
+            <translation>All-in</translation>
         </message>
         <message>
             <location line="+3" />
             <source>Put all your chips in</source>
-            <translation>Vložte všechny své žetony do</translation>
+            <translation>Vsadit všechny žetony</translation>
         </message>
         <message>
             <location line="+64" />
             <source>Hand</source>
-            <translation>Ruka</translation>
+            <translation>Rozdání</translation>
         </message>
         <message>
             <location line="+7" />
@@ -1949,7 +1950,7 @@
         <message>
             <location line="-41" />
             <source>Blinds</source>
-            <translation>Žaluzie</translation>
+            <translation>Blindy</translation>
         </message>
         <message>
             <location line="+17" />
@@ -1969,7 +1970,7 @@
         <message>
             <location line="+15" />
             <source>Table…</source>
-            <translation>Tabulka…</translation>
+            <translation>Stůl…</translation>
         </message>
         <message>
             <location line="+3" />
@@ -1984,12 +1985,12 @@
         <message>
             <location line="+3" />
             <source>Card back, card faces and table cloth</source>
-            <translation>Zadní strana karty, strany karet a ubrus</translation>
+            <translation>Rub a líc karet a ubrus stolu</translation>
         </message>
         <message>
             <location line="+7" />
             <source>Sound on</source>
-            <translation>Zvuk na</translation>
+            <translation>Zvuk zapnut</translation>
         </message>
         <message>
             <location line="+3" />
@@ -2002,12 +2003,12 @@
         <message>
             <location filename="../RetroGamesPlugin.cpp" line="+144" />
             <source>&lt;h3&gt;RetroGames&lt;/h3&gt;&lt;p&gt;Play card and board games with your contacts over encrypted GXS tunnels. Empty seats are filled with computer players.&lt;/p&gt;&lt;p&gt;Games:&lt;/p&gt;&lt;ul&gt;</source>
-            <translation>&lt;h3&gt; RetroGames&lt;/h3&gt;&lt;p&gt; Hrajte karetní a deskové hry se svými kontakty přes šifrované tunely GXS. Prázdná místa zaplňují počítačoví hráči.&lt;/p&gt;&lt;p&gt; Hry:&lt;/p&gt;&lt;ul&gt;</translation>
+            <translation>&lt;h3&gt;RetroGames&lt;/h3&gt;&lt;p&gt;Hraj karetní a deskové hry se svými kontakty přes šifrované tunely GXS. Volná místa obsadí počítačoví hráči.&lt;/p&gt;&lt;p&gt;Hry:&lt;/p&gt;&lt;ul&gt;</translation>
         </message>
         <message>
             <location line="+7" />
             <source>&lt;p&gt;Version %1.%2.%3 (commit %4)&lt;/p&gt;</source>
-            <translation>&lt;p&gt; Verze%1.%2.%3(zavázat%4) &lt;/p&gt;</translation>
+            <translation>&lt;p&gt;Verze %1.%2.%3 (commit %4)&lt;/p&gt;</translation>
         </message>
         <message>
             <location line="+4" />
@@ -2022,17 +2023,17 @@
         <message>
             <location filename="../core/GameTunnelService.cpp" line="+93" />
             <source>no remote identity on this tunnel</source>
-            <translation>v tomto tunelu není žádná vzdálená identita</translation>
+            <translation>v tomto tunelu není vzdálená identita</translation>
         </message>
         <message>
             <location line="+1" />
             <source>no own identity on this tunnel</source>
-            <translation>žádná vlastní identita v tomto tunelu</translation>
+            <translation>v tomto tunelu není vlastní identita</translation>
         </message>
         <message>
             <location line="+1" />
             <source>the tunnel leads to ourselves</source>
-            <translation>tunel vede k nám</translation>
+            <translation>tunel vede k nám samotným</translation>
         </message>
         <message>
             <location line="+1" />
@@ -2047,32 +2048,32 @@
         <message>
             <location line="+1" />
             <source>our side is not one of our identities</source>
-            <translation>naše strana není jednou z našich identit</translation>
+            <translation>naše strana není žádnou z našich identit</translation>
         </message>
         <message>
             <location line="+1" />
             <source>the other identity is banned</source>
-            <translation>druhá identita je zakázána</translation>
+            <translation>druhá identita je zablokovaná</translation>
         </message>
         <message>
             <location line="+14" />
             <source>empty or too big (limit %1 bytes)</source>
-            <translation>prázdné nebo příliš velké (limit%1bajtů)</translation>
+            <translation>prázdný nebo příliš velký (limit %1 bajtů)</translation>
         </message>
         <message>
             <location line="+14" />
             <source>not a RetroGames packet, or another protocol version</source>
-            <translation>nejde o paket RetroGames nebo jinou verzi protokolu</translation>
+            <translation>není to paket RetroGames, nebo jde o jinou verzi protokolu</translation>
         </message>
         <message>
             <location line="+8" />
             <source>RetroShare does not know this tunnel (any more)</source>
-            <translation>RetroShare nezná tento tunel (už)</translation>
+            <translation>RetroShare tento tunel (už) nezná</translation>
         </message>
         <message>
             <location line="+16" />
             <source>GXS tunnels are not available</source>
-            <translation>Tunely GXS nejsou k dispozici</translation>
+            <translation>tunely GXS nejsou k dispozici</translation>
         </message>
         <message>
             <location line="+4" />
@@ -2082,27 +2083,27 @@
         <message>
             <location line="+5" />
             <source>Could not open a tunnel (error %1)</source>
-            <translation>Nelze otevřít tunel (chyba%1)</translation>
+            <translation>Nepodařilo se otevřít tunel (chyba %1)</translation>
         </message>
         <message>
             <location line="+1" />
             <source>could not open a tunnel (error %1)</source>
-            <translation>nelze otevřít tunel (chyba%1)</translation>
+            <translation>nepodařilo se otevřít tunel (chyba %1)</translation>
         </message>
         <message>
             <location line="+5" />
             <source>tunnel requested: %1</source>
-            <translation>požadovaný tunel: %1</translation>
+            <translation>vyžádán tunel: %1</translation>
         </message>
         <message>
             <location line="+1" />
             <source>tunnel requested</source>
-            <translation>požadovaný tunel</translation>
+            <translation>vyžádán tunel</translation>
         </message>
         <message>
             <location line="+18" />
             <source>the peer closed its tunnel to us – opening our own</source>
-            <translation>peer nám uzavřel svůj tunel – otevřel náš vlastní</translation>
+            <translation>protějšek zavřel svůj tunel k nám – otevíráme vlastní</translation>
         </message>
         <message>
             <location line="+13" />
@@ -2112,44 +2113,44 @@
         <message>
             <location line="+8" />
             <source>not sent: too big</source>
-            <translation>neodesláno: příliš velké</translation>
+            <translation>neodesláno: příliš velký</translation>
         </message>
         <message>
             <location line="+6" />
             <source>not sent: RetroShare refused (tunnel unknown)</source>
-            <translation>neodesláno: RetroShare odmítnuto (tunel neznámý)</translation>
+            <translation>neodesláno: RetroShare odmítl (neznámý tunel)</translation>
         </message>
         <message>
             <location line="+1" />
             <source>queued, tunnel unknown</source>
-            <translation>ve frontě, tunel neznámý</translation>
+            <translation>ve frontě, neznámý tunel</translation>
         </message>
         <message>
             <location line="+2" />
             <source>queued until the tunnel can talk (%1)</source>
-            <translation>ve frontě, dokud tunel nebude moci mluvit (%1)</translation>
+            <translation>ve frontě, dokud tunel nebude moci komunikovat (%1)</translation>
         </message>
         <message numerus="yes">
             <location line="+2" />
             <source>%n packet(s) not acknowledged yet</source>
             <translation>
-                <numerusform>Paket(y)%ndosud nepotvrzený</numerusform>
-                <numerusform>Paket(y)%ndosud nepotvrzený</numerusform>
-                <numerusform>Paket(y)%ndosud nepotvrzený</numerusform>
+                <numerusform>%n paket zatím nepotvrzen</numerusform>
+                <numerusform>%n pakety zatím nepotvrzeny</numerusform>
+                <numerusform>%n paketů zatím nepotvrzeno</numerusform>
             </translation>
         </message>
         <message>
             <location line="+22" />
             <source>tunnel not used any more, closing it in 5 minutes</source>
-            <translation>tunel se již nepoužívá, uzavírá se za 5 minut</translation>
+            <translation>tunel se už nepoužívá, zavře se za 5 minut</translation>
         </message>
         <message numerus="yes">
             <location line="+17" />
             <source>closing tunnel (%n packet(s) still not acknowledged)</source>
             <translation>
-                <numerusform>uzavření tunelu ( pakety%nstále nejsou potvrzeny)</numerusform>
-                <numerusform>uzavření tunelu ( pakety%nstále nejsou potvrzeny)</numerusform>
-                <numerusform>uzavření tunelu ( pakety%nstále nejsou potvrzeny)</numerusform>
+                <numerusform>zavírání tunelu (%n paket stále nepotvrzen)</numerusform>
+                <numerusform>zavírání tunelu (%n pakety stále nepotvrzeny)</numerusform>
+                <numerusform>zavírání tunelu (%n paketů stále nepotvrzeno)</numerusform>
             </translation>
         </message>
         <message>
@@ -2165,22 +2166,22 @@
         <message>
             <location line="+1" />
             <source>invited</source>
-            <translation>pozvaný</translation>
+            <translation>pozván</translation>
         </message>
         <message>
             <location line="+1" />
             <source>joined</source>
-            <translation>se připojil</translation>
+            <translation>připojen</translation>
         </message>
         <message>
             <location line="+1" />
             <source>declined / no answer</source>
-            <translation>odmítnuto / žádná odpověď</translation>
+            <translation>odmítl / bez odpovědi</translation>
         </message>
         <message>
             <location line="+1" />
             <source>left</source>
-            <translation>vlevo</translation>
+            <translation>odešel</translation>
         </message>
         <message>
             <location line="+1" />
@@ -2198,13 +2199,13 @@
             <location line="+1" />
             <location filename="../gui/GameTableDebugDialog.cpp" line="+1" />
             <source>playing</source>
-            <translation>hraní</translation>
+            <translation>hraje se</translation>
         </message>
         <message>
             <location line="+1" />
             <location filename="../gui/GameTableDebugDialog.cpp" line="+1" />
             <source>ended</source>
-            <translation>skončil</translation>
+            <translation>ukončeno</translation>
         </message>
         <message>
             <location line="+7" />
@@ -2215,16 +2216,16 @@
             <location line="+2" />
             <location filename="../gui/GameTableDebugDialog.cpp" line="-12" />
             <source>gone</source>
-            <translation>pryč</translation>
+            <translation>zmizel</translation>
         </message>
         <message numerus="yes">
             <location line="+3" />
             <location filename="../gui/GameTableDebugDialog.cpp" line="+3" />
             <source>, %n not acknowledged</source>
             <translation>
-                <numerusform>,%nnení potvrzeno</numerusform>
-                <numerusform>,%nnení potvrzeno</numerusform>
-                <numerusform>,%nnení potvrzeno</numerusform>
+                <numerusform>, %n nepotvrzený</numerusform>
+                <numerusform>, %n nepotvrzené</numerusform>
+                <numerusform>, %n nepotvrzených</numerusform>
             </translation>
         </message>
         <message>
@@ -2235,7 +2236,7 @@
         <message>
             <location line="+1" />
             <source>remote player</source>
-            <translation>vzdálený přehrávač</translation>
+            <translation>vzdálený hráč</translation>
         </message>
         <message>
             <location filename="../gui/RetroGamesPage.cpp" line="+76" />
@@ -2250,7 +2251,7 @@
         <message>
             <location line="+1" />
             <source>%1 days ago</source>
-            <translation>Před%1dny</translation>
+            <translation>před %1 dny</translation>
         </message>
         <message>
             <location line="+68" />
@@ -2260,7 +2261,7 @@
         <message>
             <location filename="../games/common/PlayingCards.cpp" line="-606" />
             <source>Blue lattice</source>
-            <translation>Modrá mříž</translation>
+            <translation>Modrá mřížka</translation>
         </message>
         <message>
             <location line="+1" />
@@ -2270,7 +2271,7 @@
         <message>
             <location line="+1" />
             <source>Green rings</source>
-            <translation>Zelené kroužky</translation>
+            <translation>Zelené kruhy</translation>
         </message>
         <message>
             <location line="+1" />
@@ -2285,12 +2286,12 @@
         <message>
             <location line="+8" />
             <source>Classic</source>
-            <translation>Klasické</translation>
+            <translation>Klasický</translation>
         </message>
         <message>
             <location line="+1" />
             <source>Large index</source>
-            <translation>Velký index</translation>
+            <translation>Velké indexy</translation>
         </message>
         <message>
             <location line="+1" />
@@ -2300,17 +2301,17 @@
         <message>
             <location line="+8" />
             <source>Green felt</source>
-            <translation>Zelená plsť</translation>
+            <translation>Zelené sukno</translation>
         </message>
         <message>
             <location line="+1" />
             <source>Blue felt</source>
-            <translation>Modrá plsť</translation>
+            <translation>Modré sukno</translation>
         </message>
         <message>
             <location line="+1" />
             <source>Red felt</source>
-            <translation>Červená plsť</translation>
+            <translation>Červené sukno</translation>
         </message>
         <message>
             <location line="+1" />
@@ -2327,7 +2328,7 @@
             <location line="+87" />
             <location line="+34" />
             <source>RetroGames</source>
-            <translation>RetroHry</translation>
+            <translation>RetroGames</translation>
         </message>
         <message>
             <location line="+26" />
@@ -2342,12 +2343,12 @@
         <message>
             <location line="+7" />
             <source>Packets, tunnels and tables of RetroGames – to find out why a connection does not work</source>
-            <translation>Pakety, tunely a tabulky RetroGames – abyste zjistili, proč připojení nefunguje</translation>
+            <translation>Pakety, tunely a stoly RetroGames – pro zjištění, proč nefunguje spojení</translation>
         </message>
         <message>
             <location line="+3" />
             <source>Debug…</source>
-            <translation>Ladit…</translation>
+            <translation>Ladění…</translation>
         </message>
         <message>
             <location line="+35" />
@@ -2357,7 +2358,7 @@
         <message>
             <location line="+58" />
             <source>New table</source>
-            <translation>Nová tabulka</translation>
+            <translation>Nový stůl</translation>
         </message>
         <message>
             <location line="+8" />
@@ -2367,7 +2368,7 @@
         <message>
             <location line="+19" />
             <source>Tick the players to invite – empty seats are played by the computer:</source>
-            <translation>Zaškrtněte hráče, které chcete pozvat – prázdná místa hraje počítač:</translation>
+            <translation>Zaškrtni hráče, které chceš pozvat – volná místa obsadí počítač:</translation>
         </message>
         <message>
             <location line="+17" />
@@ -2384,12 +2385,12 @@
         <message>
             <location line="-119" />
             <source>&lt;p align="center"&gt;&lt;b&gt;No players yet&lt;/b&gt;&lt;br/&gt;Everyone you play with is added here automatically.&lt;br/&gt;Add more from &lt;i&gt;All identities&lt;/i&gt; or paste an identity ID below.&lt;/p&gt;</source>
-            <translation>&lt;p align="center"&gt;&lt;b&gt;Zatím žádní hráči&lt;/b&gt;&lt;br/&gt; Každý, s kým hrajete, je sem přidán automaticky.&lt;br/&gt;Přidat další z&lt;i&gt;Všechny identity&lt;/i&gt;nebo níže vložte ID identity. &lt;/p&gt;</translation>
+            <translation>&lt;p align="center"&gt;&lt;b&gt;Zatím žádní hráči&lt;/b&gt;&lt;br/&gt;Každý, s kým hraješ, se sem přidá automaticky.&lt;br/&gt;Další přidáš ze seznamu &lt;i&gt;Všechny identity&lt;/i&gt; nebo vložením ID identity níže.&lt;/p&gt;</translation>
         </message>
         <message>
             <location line="+18" />
             <source>Paste an identity ID to add a player…</source>
-            <translation>Vložte ID pro přidání hráče…</translation>
+            <translation>Vlož ID identity a přidej hráče…</translation>
         </message>
         <message>
             <location line="+10" />
@@ -2435,17 +2436,17 @@
         <message>
             <location line="+25" />
             <source>Seats:</source>
-            <translation>Sedadla:</translation>
+            <translation>Místa:</translation>
         </message>
         <message>
             <location line="+46" />
             <source>Play against the computer – all other seats are played by bots</source>
-            <translation>Hrajte proti počítači – všechna ostatní místa hrají roboti</translation>
+            <translation>Hrát proti počítači – všechna ostatní místa obsadí boti</translation>
         </message>
         <message>
             <location line="+39" />
             <source>Create table and invite</source>
-            <translation>Vytvořte stůl a pozvěte</translation>
+            <translation>Vytvořit stůl a pozvat</translation>
         </message>
         <message>
             <location line="+40" />
@@ -2478,7 +2479,7 @@
         <message>
             <location line="-25" />
             <source>My tables</source>
-            <translation>Moje tabulky</translation>
+            <translation>Moje stoly</translation>
         </message>
         <message>
             <location line="+15" />
@@ -2494,41 +2495,41 @@
             <location filename="../gui/RetroGamesPage.cpp" line="-432" />
             <location line="+75" />
             <source>GXS tunnels not ready yet</source>
-            <translation>Tunely GXS ještě nejsou připraveny</translation>
+            <translation>Tunely GXS ještě nejsou připravené</translation>
         </message>
         <message>
             <location line="-32" />
             <source>%1 players</source>
-            <translation>Hráči %1</translation>
+            <translation>Hráčů: %1</translation>
         </message>
         <message>
             <location line="+1" />
             <source>%1 to %2 players</source>
-            <translation>Hráči%1až %2</translation>
+            <translation>Hráčů: %1–%2</translation>
         </message>
         <message numerus="yes">
             <location line="+44" />
             <source>%n game(s)</source>
             <translation>
+                <numerusform>%n hra</numerusform>
                 <numerusform>%n hry</numerusform>
-                <numerusform>%n hry</numerusform>
-                <numerusform>%n hry</numerusform>
+                <numerusform>%n her</numerusform>
             </translation>
         </message>
         <message>
             <location line="+0" />
             <source>last played %1</source>
-            <translation>naposledy hráno %1</translation>
+            <translation>naposledy hráno: %1</translation>
         </message>
         <message>
             <location line="+2" />
             <source>Added %1 · no games yet</source>
-            <translation>Přidáno%1· zatím žádné hry</translation>
+            <translation>Přidáno %1 · zatím žádné hry</translation>
         </message>
         <message>
             <location line="+2" />
             <source>In your players</source>
-            <translation>Ve vašich hráčích</translation>
+            <translation>Mezi tvými hráči</translation>
         </message>
         <message>
             <location line="+8" />
@@ -2565,22 +2566,22 @@
         <message>
             <location line="-9" />
             <source>Paste the identity ID (32 hexadecimal characters) of the player to add.</source>
-            <translation>Vložte ID identity (32 hexadecimálních znaků) přehrávače, který chcete přidat.</translation>
+            <translation>Vlož ID identity (32 šestnáctkových znaků) hráče, kterého chceš přidat.</translation>
         </message>
         <message>
             <location line="+5" />
             <source>That is one of your own identities.</source>
-            <translation>To je jedna z vašich vlastních identit.</translation>
+            <translation>To je jedna z tvých vlastních identit.</translation>
         </message>
         <message>
             <location line="+4" />
             <source>This player is already in your list.</source>
-            <translation>Tento hráč je již ve vašem seznamu.</translation>
+            <translation>Tento hráč už je v tvém seznamu.</translation>
         </message>
         <message>
             <location line="+16" />
             <source>Don't invite</source>
-            <translation>Nezvěte</translation>
+            <translation>Nezvat</translation>
         </message>
         <message>
             <location line="+0" />
@@ -2595,46 +2596,46 @@
         <message>
             <location line="+4" />
             <source>Copy identity ID</source>
-            <translation>Zkopírovat ID</translation>
+            <translation>Kopírovat ID identity</translation>
         </message>
         <message>
             <location line="+20" />
             <source>&lt;span style='color:#c0392b'&gt;%1 has at most %2 players.&lt;/span&gt;</source>
-            <translation>&lt;span style='color:#c0392b'&gt;%1má maximálně%2hráčů. &lt;/span&gt;</translation>
+            <translation>&lt;span style='color:#c0392b'&gt;%1 má nejvýše %2 hráčů.&lt;/span&gt;</translation>
         </message>
         <message>
             <location line="+32" />
             <source>&lt;span style='color:gray'&gt;Nobody invited yet – click players above to invite them.&lt;/span&gt;</source>
-            <translation>&lt;span style='color:gray'&gt; Zatím nikdo nepozván – kliknutím na hráče výše je pozvěte. &lt;/span&gt;</translation>
+            <translation>&lt;span style='color:gray'&gt;Zatím nikdo není pozván – klikni na hráče výše a pozvi je.&lt;/span&gt;</translation>
         </message>
         <message>
             <location line="+5" />
             <source>&lt;b&gt;Invited:&lt;/b&gt; %1</source>
-            <translation>&lt;b&gt; Pozváni:&lt;/b&gt;%1</translation>
+            <translation>&lt;b&gt;Pozvaní:&lt;/b&gt; %1</translation>
         </message>
         <message numerus="yes">
             <location line="+87" />
             <source>You + %n invited</source>
             <translation>
-                <numerusform>Vy +%npozváni</numerusform>
-                <numerusform>Vy +%npozváni</numerusform>
-                <numerusform>Vy +%npozváni</numerusform>
+                <numerusform>Ty + %n pozvaný</numerusform>
+                <numerusform>Ty + %n pozvaní</numerusform>
+                <numerusform>Ty + %n pozvaných</numerusform>
             </translation>
         </message>
         <message>
             <location line="+5" />
             <source>You + %1 invited + %2 computer</source>
-            <translation>Vy +%1pozvaní + počítač %2</translation>
+            <translation>Ty + pozvaní: %1 + počítač: %2</translation>
         </message>
         <message>
             <location line="+46" />
             <source>Join</source>
-            <translation>Připojte se</translation>
+            <translation>Přisednout</translation>
         </message>
         <message>
             <location line="+1" />
             <source>Join the table</source>
-            <translation>Připojte se ke stolu</translation>
+            <translation>Přisednout ke stolu</translation>
         </message>
         <message>
             <location line="+2" />
@@ -2654,7 +2655,7 @@
         <message>
             <location line="+2" />
             <source>Leave</source>
-            <translation>Dovolená</translation>
+            <translation>Odejít</translation>
         </message>
         <message>
             <location line="+16" />
@@ -2667,72 +2668,72 @@
         <message>
             <location filename="../games/rummy/RummyModule.cpp" line="+41" />
             <source>Rummy</source>
-            <translation>Rummy</translation>
+            <translation>Žolíky</translation>
         </message>
         <message>
             <location line="+3" />
             <source>Classic Rummy for 2 to 4 players. Draw, build sets and runs, lay off on any meld on the table and be the first to empty your hand – go out in one turn for a double-scoring "Rummy!"</source>
-            <translation>Klasický Rummy pro 2 až 4 hráče. Kreslit, stavět sady a běhy, odložit jakoukoli směs na stole a být první, kdo vyprázdní ruku – vyrazte v jednom tahu pro dvojité bodování "Rummy!"</translation>
+            <translation>Klasické žolíky pro 2 až 4 hráče. Ber karty, skládej skupiny a postupky, přikládej k libovolné sestavě na stole a zbav se karet jako první – vylož vše v jednom tahu a získej dvojnásobně bodované „Rummy!“</translation>
         </message>
         <message>
             <location filename="../games/rummy/RummyProtocol.cpp" line="+174" />
             <source>You</source>
-            <translation>Vy</translation>
+            <translation>Ty</translation>
         </message>
         <message>
             <location line="+4" />
             <source>Round %1 – %2 starts.</source>
-            <translation>Začíná kolo%1– %2.</translation>
+            <translation>Kolo %1 – začíná %2.</translation>
         </message>
         <message>
             <location line="+1" />
             <source>%1 drew from the deck.</source>
-            <translation>%1 čerpal z balíčku.</translation>
+            <translation>%1 si bere z balíčku.</translation>
         </message>
         <message>
             <location line="+1" />
             <source>%1 took %2 from the discard pile.</source>
-            <translation>%1 vzal%2z odhazovacího balíčku.</translation>
+            <translation>%1 si bere %2 z odhazovacího balíčku.</translation>
         </message>
         <message>
             <location line="+1" />
             <source>%1 put down a meld.</source>
-            <translation>%1 dal dohromady.</translation>
+            <translation>%1 vykládá sestavu.</translation>
         </message>
         <message>
             <location line="+1" />
             <source>%1 laid off %2.</source>
-            <translation>%1 propuštěn%2.</translation>
+            <translation>%1 přikládá %2.</translation>
         </message>
         <message>
             <location line="+1" />
             <source>%1 discarded %2.</source>
-            <translation>%1 vyřazeno%2.</translation>
+            <translation>%1 odhazuje %2.</translation>
         </message>
         <message>
             <location line="+1" />
             <source>The discard pile was shuffled into the deck.</source>
-            <translation>Odhazovací balíček byl zamíchán do balíčku.</translation>
+            <translation>Odhazovací balíček byl zamíchán zpět do balíčku.</translation>
         </message>
         <message>
             <location line="+2" />
             <source>Rummy! %1 went out in one turn: +%2.</source>
-            <translation>Žolíky! %1zhaslo v jedné zatáčce: +%2.</translation>
+            <translation>Rummy! %1 vykládá vše v jednom tahu: +%2.</translation>
         </message>
         <message>
             <location line="+1" />
             <source>%1 went out: +%2.</source>
-            <translation>%1 zhaslo: +%2.</translation>
+            <translation>%1 končí: +%2.</translation>
         </message>
         <message>
             <location line="+1" />
             <source>The deck ran out – nobody wins this round.</source>
-            <translation>Balíček došel – v tomto kole nikdo nevyhraje.</translation>
+            <translation>Balíček došel – toto kolo nikdo nevyhrává.</translation>
         </message>
         <message>
             <location line="+1" />
             <source>%1 won the game with %2 points!</source>
-            <translation>%1 vyhrál hru se%2body!</translation>
+            <translation>%1 vyhrává hru s %2 body!</translation>
         </message>
     </context>
     <context>
@@ -2740,12 +2741,12 @@
         <message>
             <location filename="../games/rummy/RummyTable.ui" line="+14" />
             <source>Rummy</source>
-            <translation>Rummy</translation>
+            <translation>Žolíky</translation>
         </message>
         <message>
             <location line="+185" />
             <source>Round over</source>
-            <translation>Zaokrouhlit přes</translation>
+            <translation>Konec kola</translation>
         </message>
         <message>
             <location line="+44" />
@@ -2755,32 +2756,32 @@
         <message>
             <location line="+112" />
             <source>Sort by rank</source>
-            <translation>Seřadit podle pořadí</translation>
+            <translation>Řadit podle hodnoty</translation>
         </message>
         <message>
             <location line="+3" />
             <source>Order the hand by suit or by rank</source>
-            <translation>Seřaďte ruku podle barvy nebo podle hodnosti</translation>
+            <translation>Seřadit karty podle barvy nebo hodnoty</translation>
         </message>
         <message>
             <location line="+7" />
             <source>Meld</source>
-            <translation>Meld</translation>
+            <translation>Vyložit</translation>
         </message>
         <message>
             <location line="+3" />
             <source>Put the selected cards down as a set or a run</source>
-            <translation>Položte vybrané karty jako sadu nebo běh</translation>
+            <translation>Vyložit vybrané karty jako skupinu nebo postupku</translation>
         </message>
         <message>
             <location line="+13" />
             <source>Discard</source>
-            <translation>Zahodit</translation>
+            <translation>Odhodit</translation>
         </message>
         <message>
             <location line="+3" />
             <source>Discard the selected card and end your turn (or double-click a card)</source>
-            <translation>Odhoďte vybranou kartu a ukončete svůj tah (nebo na kartu dvakrát klikněte)</translation>
+            <translation>Odhodit vybranou kartu a ukončit tah (nebo na kartu dvakrát klikni)</translation>
         </message>
         <message>
             <location line="+13" />
@@ -2790,17 +2791,17 @@
         <message>
             <location line="+3" />
             <source>Change card design and table colour</source>
-            <translation>Změnit design karty a barvu stolu</translation>
+            <translation>Změnit vzhled karet a barvu stolu</translation>
         </message>
         <message>
             <location line="+7" />
             <source>Sound on</source>
-            <translation>Zvuk na</translation>
+            <translation>Zvuk zapnut</translation>
         </message>
         <message>
             <location line="+3" />
             <source>Sound effects on/off</source>
-            <translation>Zapnutí/vypnutí zvukových efektů</translation>
+            <translation>Zvukové efekty zap./vyp.</translation>
         </message>
     </context>
     <context>
@@ -2808,100 +2809,100 @@
         <message>
             <location filename="../games/tilerummy/TileModule.cpp" line="+41" />
             <source>Tile Rummy</source>
-            <translation>Dlaždice Rummy</translation>
+            <translation>Žolíky s kameny</translation>
         </message>
         <message>
             <location line="+3" />
             <source>The rummy game with numbered tiles for 2 to 4 players. Build groups and runs, come out with 30 points, then rearrange the whole table to get rid of your tiles. First with an empty rack wins the round.</source>
-            <translation>Rummy hra s číslovanými destičkami pro 2 až 4 hráče. Vytvářejte skupiny a běhy, vyjděte s 30 body a poté přeuspořádejte celý stůl, abyste se zbavili svých dlaždic. První s prázdným stojanem vyhrává kolo.</translation>
+            <translation>Rummy s očíslovanými kameny pro 2 až 4 hráče. Skládej skupiny a postupky, vylož první tah za 30 bodů a pak přeskládávej celý stůl, aby ses zbavil(a) kamenů. Kdo má první prázdný stojánek, vyhrává kolo.</translation>
         </message>
         <message>
             <location filename="../games/tilerummy/TileProtocol.cpp" line="+181" />
             <source>It is not your turn.</source>
-            <translation>Nejsi na řadě.</translation>
+            <translation>Nejsi na tahu.</translation>
         </message>
         <message>
             <location line="+1" />
             <source>Tiles of the table cannot go back to your rack.</source>
-            <translation>Dlaždice stolu se nemohou vrátit zpět do vašeho regálu.</translation>
+            <translation>Kameny ze stolu se nemohou vrátit na tvůj stojánek.</translation>
         </message>
         <message>
             <location line="+1" />
             <source>Play at least one tile of your rack, or draw.</source>
-            <translation>Zahrajte si alespoň jeden dílek svého stojanu nebo si nakreslete.</translation>
+            <translation>Zahraj alespoň jeden kámen ze stojánku, nebo si lízni.</translation>
         </message>
         <message>
             <location line="+1" />
             <source>Every set on the table must be a valid group or run.</source>
-            <translation>Každá sada na stole musí být platnou skupinou nebo spuštěním.</translation>
+            <translation>Každá sestava na stole musí být platná skupina nebo postupka.</translation>
         </message>
         <message>
             <location line="+1" />
             <source>Your first play must be worth at least %1 points.</source>
-            <translation>Vaše první hra musí mít hodnotu alespoň%1bodů.</translation>
+            <translation>Tvůj první výklad musí mít hodnotu alespoň %1 bodů.</translation>
         </message>
         <message>
             <location line="+2" />
             <source>Before your first play of %1 points you may only use your own tiles.</source>
-            <translation>Před svou první hrou bodů%1smíte používat pouze své vlastní destičky.</translation>
+            <translation>Před prvním výkladem za %1 bodů smíš použít jen vlastní kameny.</translation>
         </message>
         <message>
             <location line="+8" />
             <source>You</source>
-            <translation>Vy</translation>
+            <translation>Ty</translation>
         </message>
         <message>
             <location line="+5" />
             <source>— Round %1 — You start.</source>
-            <translation>— Kolo%1— Začínáte.</translation>
+            <translation>— Kolo %1 — Začínáš ty.</translation>
         </message>
         <message>
             <location line="+1" />
             <source>— Round %1 — %2 starts.</source>
-            <translation>— Kolo%1— Začíná %2.</translation>
+            <translation>— Kolo %1 — Začíná %2.</translation>
         </message>
         <message>
             <location line="+1" />
             <source>%1 came out with %2 points.</source>
-            <translation>%1 vyšel s body %2.</translation>
+            <translation>%1 vykládá první tah za %2 bodů.</translation>
         </message>
         <message numerus="yes">
             <location line="+1" />
             <source>%1 played %n tile(s).</source>
             <translation>
-                <numerusform>%1 zahrály dlaždice(y) %n.</numerusform>
-                <numerusform>%1 zahrály dlaždice(y) %n.</numerusform>
-                <numerusform>%1 zahrály dlaždice(y) %n.</numerusform>
+                <numerusform>%1 hraje %n kámen.</numerusform>
+                <numerusform>%1 hraje %n kameny.</numerusform>
+                <numerusform>%1 hraje %n kamenů.</numerusform>
             </translation>
         </message>
         <message>
             <location line="+1" />
             <source>%1 drew a tile.</source>
-            <translation>%1 nakreslil dlaždici.</translation>
+            <translation>%1 si líže kámen.</translation>
         </message>
         <message numerus="yes">
             <location line="+1" />
             <source>%1 ran out of time: %n penalty tile(s).</source>
             <translation>
-                <numerusform>%1 vypršel čas:%npokutové karty.</numerusform>
-                <numerusform>%1 vypršel čas:%npokutové karty.</numerusform>
-                <numerusform>%1 vypršel čas:%npokutové karty.</numerusform>
+                <numerusform>Hráči %1 vypršel čas: %n trestný kámen.</numerusform>
+                <numerusform>Hráči %1 vypršel čas: %n trestné kameny.</numerusform>
+                <numerusform>Hráči %1 vypršel čas: %n trestných kamenů.</numerusform>
             </translation>
         </message>
         <message>
             <location line="+1" />
             <source>%1 passes (the pool is empty).</source>
-            <translation>%1 projde (bazén je prázdný).</translation>
+            <translation>%1 nehraje (zásoba je prázdná).</translation>
         </message>
         <message>
             <location line="+1" />
             <source>%1 won the round: +%2.</source>
-            <translation>%1 vyhrál kolo: +%2.</translation>
+            <translation>%1 vyhrává kolo: +%2.</translation>
         </message>
         <message>
             <location line="+1" />
             <source>Nobody can play any more – %1 has the lowest rack: +%2.</source>
-            <translation>Nikdo už nemůže hrát –%1má nejnižší rack: +%2.</translation>
+            <translation>Nikdo už nemůže hrát – %1 má na stojánku nejméně: +%2.</translation>
         </message>
     </context>
     <context>
@@ -2910,7 +2911,7 @@
             <location filename="../games/tilerummy/TileTable.ui" line="+14" />
             <location line="+514" />
             <source>Tile Rummy</source>
-            <translation>Dlaždice Rummy</translation>
+            <translation>Žolíky s kameny</translation>
         </message>
         <message>
             <location line="-203" />
@@ -2920,22 +2921,22 @@
         <message>
             <location line="+128" />
             <source>Sort 7 7 7</source>
-            <translation>Seřadit 7 7 7</translation>
+            <translation>Řadit 7 7 7</translation>
         </message>
         <message>
             <location line="+3" />
             <source>Sort your rack by number (groups)</source>
-            <translation>Seřaďte svůj stojan podle čísla (skupin)</translation>
+            <translation>Seřadit stojánek podle čísel (skupiny)</translation>
         </message>
         <message>
             <location line="+7" />
             <source>Sort 7 8 9</source>
-            <translation>Seřadit 7 8 9</translation>
+            <translation>Řadit 7 8 9</translation>
         </message>
         <message>
             <location line="+3" />
             <source>Sort your rack by colour and number (runs)</source>
-            <translation>Roztřiďte svůj stojan podle barvy a počtu (běhů)</translation>
+            <translation>Seřadit stojánek podle barvy a čísel (postupky)</translation>
         </message>
         <message>
             <location line="+7" />
@@ -2945,22 +2946,22 @@
         <message>
             <location line="+3" />
             <source>Put everything back as it was at the start of your turn</source>
-            <translation>Vraťte vše tak, jak to bylo na začátku vašeho tahu</translation>
+            <translation>Vrátit vše do stavu na začátku tvého tahu</translation>
         </message>
         <message>
             <location line="+7" />
             <source>Draw</source>
-            <translation>Kreslit</translation>
+            <translation>Líznout</translation>
         </message>
         <message>
             <location line="+3" />
             <source>End your turn: play the table as it is, or draw a tile</source>
-            <translation>Ukončete svůj tah: hrajte stůl tak, jak je, nebo si nakreslete dlaždici</translation>
+            <translation>Ukončit tah: nechat stůl, jak je, nebo si líznout kámen</translation>
         </message>
         <message>
             <location line="+64" />
             <source>Round</source>
-            <translation>Kulatý</translation>
+            <translation>Kolo</translation>
         </message>
         <message>
             <location line="+7" />
@@ -2973,12 +2974,12 @@
         <message>
             <location line="-41" />
             <source>Pool</source>
-            <translation>Bazén</translation>
+            <translation>Zásoba</translation>
         </message>
         <message>
             <location line="+17" />
             <source>Your score</source>
-            <translation>Vaše skóre</translation>
+            <translation>Tvé skóre</translation>
         </message>
         <message>
             <location line="+17" />
@@ -2993,12 +2994,12 @@
         <message>
             <location line="+10" />
             <source>Drag tiles from your rack onto the table. Shift + drag moves a whole set. Drop a tile on another one to push the row aside.</source>
-            <translation>Přetáhněte dlaždice ze stojanu na stůl. Shift + tažení přesune celou sadu. Položte dlaždici na jinou, abyste odsunuli řadu stranou.</translation>
+            <translation>Přetahuj kameny ze stojánku na stůl. Shift + tažení přesune celou sestavu. Pusť kámen na jiný a řada se odsune.</translation>
         </message>
         <message>
             <location line="+18" />
             <source>Sound on</source>
-            <translation>Zvuk na</translation>
+            <translation>Zvuk zapnut</translation>
         </message>
         <message>
             <location line="+3" />
@@ -3011,7 +3012,7 @@
         <message>
             <location filename="../games/hearts/HeartsGame.cpp" line="+88" />
             <source>Hearts needs exactly 4 seats.</source>
-            <translation>Hearts potřebuje přesně 4 místa.</translation>
+            <translation>Srdce vyžadují přesně 4 místa.</translation>
         </message>
         <message>
             <location line="+5" />
@@ -3024,7 +3025,7 @@
         <message>
             <location filename="../games/hearts/HeartsWidgets.cpp" line="+145" />
             <source>NEW</source>
-            <translation>NOVINKA</translation>
+            <translation>NOVÁ</translation>
         </message>
     </context>
     <context>
@@ -3032,12 +3033,12 @@
         <message>
             <location line="+160" />
             <source>%1 pts</source>
-            <translation>%1 bodů</translation>
+            <translation>%1 b.</translation>
         </message>
         <message>
             <location line="+1" />
             <source>+%1 this hand</source>
-            <translation>+%1tato ruka</translation>
+            <translation>+%1 v tomto rozdání</translation>
         </message>
         <message>
             <location line="+1" />
@@ -3052,7 +3053,7 @@
         <message>
             <location line="+11" />
             <source>✓ passed</source>
-            <translation>✓ prošel</translation>
+            <translation>✓ posláno</translation>
         </message>
     </context>
     <context>
@@ -3061,93 +3062,93 @@
             <location filename="../games/hearts/HeartsTable.cpp" line="+65" />
             <location line="+3" />
             <source>Sound on</source>
-            <translation>Zvuk na</translation>
+            <translation>Zvuk zapnut</translation>
         </message>
         <message>
             <location line="-3" />
             <location line="+3" />
             <source>Sound off</source>
-            <translation>Zvuk vypnutý</translation>
+            <translation>Zvuk vypnut</translation>
         </message>
         <message>
             <location line="+6" />
             <source>Waiting for the host to deal the cards…</source>
-            <translation>Čekání, až hostitel rozdá karty…</translation>
+            <translation>Čeká se, až hostitel rozdá karty…</translation>
         </message>
         <message>
             <location line="+10" />
             <location line="+151" />
             <source>You</source>
-            <translation>Vy</translation>
+            <translation>Ty</translation>
         </message>
         <message>
             <location line="-108" />
             <source>&lt;b&gt;Hand %1&lt;/b&gt;&lt;br/&gt;%2&lt;br/&gt;Your score: &lt;b&gt;%3&lt;/b&gt;</source>
-            <translation>&lt;b&gt; Ruka%1&lt;/b&gt;&lt;br/&gt;%2&lt;br/&gt;Vaše skóre:&lt;b&gt;%3 &lt;/b&gt;</translation>
+            <translation>&lt;b&gt;Rozdání %1&lt;/b&gt;&lt;br/&gt;%2&lt;br/&gt;Tvé skóre: &lt;b&gt;%3&lt;/b&gt;</translation>
         </message>
         <message>
             <location line="+2" />
             <source> (+%1)</source>
-            <translation>(+%1)</translation>
+            <translation> (+%1)</translation>
         </message>
         <message>
             <location line="+1" />
             <source>&lt;br/&gt;&lt;span style='color:#ff7a8a'&gt;♥ Hearts broken&lt;/span&gt;</source>
-            <translation>&lt;br/&gt;&lt;span style='color:#ff7a8a'&gt;♥ Zlomená srdce &lt;/span&gt;</translation>
+            <translation>&lt;br/&gt;&lt;span style='color:#ff7a8a'&gt;♥ Srdce zlomena&lt;/span&gt;</translation>
         </message>
         <message>
             <location line="+49" />
             <source>Choose 3 cards to pass to %1</source>
-            <translation>Vyberte 3 karty, které chcete předat %1</translation>
+            <translation>Vyber 3 karty pro hráče %1</translation>
         </message>
         <message>
             <location line="+1" />
             <source>Your pass</source>
-            <translation>Váš průkaz</translation>
+            <translation>Tvé karty k poslání</translation>
         </message>
         <message>
             <location line="+5" />
             <source>%1  Pass to %2</source>
-            <translation>%1 Přechod na %2</translation>
+            <translation>%1  Poslat hráči %2</translation>
         </message>
         <message numerus="yes">
             <location line="+2" />
             <source>Select %n more card(s)</source>
             <translation>
-                <numerusform>Vyberte%nvíce karet</numerusform>
-                <numerusform>Vyberte%nvíce karet</numerusform>
-                <numerusform>Vyberte%nvíce karet</numerusform>
+                <numerusform>Vyber ještě %n kartu</numerusform>
+                <numerusform>Vyber ještě %n karty</numerusform>
+                <numerusform>Vyber ještě %n karet</numerusform>
             </translation>
         </message>
         <message>
             <location line="+2" />
             <source>Waiting for the others to pass…</source>
-            <translation>Čekání, až projdou ostatní…</translation>
+            <translation>Čeká se, až ostatní pošlou karty…</translation>
         </message>
         <message>
             <location line="+6" />
             <source>You take the trick</source>
-            <translation>Vezmi trik</translation>
+            <translation>Bereš štych</translation>
         </message>
         <message>
             <location line="+0" />
             <source>%1 takes the trick</source>
-            <translation>%1 přebírá trik</translation>
+            <translation>%1 bere štych</translation>
         </message>
         <message>
             <location line="+2" />
             <source>Your turn</source>
-            <translation>Jste na řadě</translation>
+            <translation>Jsi na tahu</translation>
         </message>
         <message>
             <location line="+1" />
             <source>Lead the 2 of clubs</source>
-            <translation>Vedení 2 klubů</translation>
+            <translation>Vynes křížovou dvojku</translation>
         </message>
         <message>
             <location line="+1" />
             <source>Your lead</source>
-            <translation>Vaše vedení</translation>
+            <translation>Vynášíš ty</translation>
         </message>
         <message>
             <location line="+2" />
@@ -3157,7 +3158,7 @@
         <message>
             <location line="+16" />
             <source>You win the game!</source>
-            <translation>Vyhrajete hru!</translation>
+            <translation>Vyhráváš hru!</translation>
         </message>
         <message>
             <location line="+1" />
@@ -3167,17 +3168,17 @@
         <message>
             <location line="+2" />
             <source>You shot the moon!</source>
-            <translation>Vystřelil jsi měsíc!</translation>
+            <translation>Vystřelil(a) jsi na Měsíc!</translation>
         </message>
         <message>
             <location line="+0" />
             <source>%1 shot the moon!</source>
-            <translation>%1 vystřelil měsíc!</translation>
+            <translation>%1 vystřelil(a) na Měsíc!</translation>
         </message>
         <message>
             <location line="+2" />
             <source>Hand %1 over</source>
-            <translation>Ruka%1přes</translation>
+            <translation>Konec rozdání %1</translation>
         </message>
         <message>
             <location line="+9" />
@@ -3187,7 +3188,7 @@
         <message>
             <location line="+0" />
             <source>This hand</source>
-            <translation>Tato ruka</translation>
+            <translation>Toto rozdání</translation>
         </message>
         <message>
             <location line="+0" />
@@ -3197,7 +3198,7 @@
         <message>
             <location line="+11" />
             <source>&lt;br/&gt;The game ends when someone reaches %1 points – lowest score wins.</source>
-            <translation>&lt;br/&gt; Hra končí, když někdo dosáhne%1bodů – vyhrává nejnižší skóre.</translation>
+            <translation>&lt;br/&gt;Hra končí, když někdo dosáhne %1 bodů – vyhrává nejnižší skóre.</translation>
         </message>
         <message>
             <location line="+4" />
@@ -3207,22 +3208,22 @@
         <message>
             <location line="+0" />
             <source>Next hand</source>
-            <translation>Další strana</translation>
+            <translation>Další rozdání</translation>
         </message>
         <message>
             <location line="+12" />
             <source>Next hand in %1 s</source>
-            <translation>Další ruka v%1s</translation>
+            <translation>Další rozdání za %1 s</translation>
         </message>
         <message>
             <location line="+1" />
             <source>Waiting for the host…</source>
-            <translation>Čekání na hostitele…</translation>
+            <translation>Čeká se na hostitele…</translation>
         </message>
         <message>
             <location line="+2" />
             <source>Waiting for the host to start a new game…</source>
-            <translation>Čekání, až hostitel spustí novou hru…</translation>
+            <translation>Čeká se, až hostitel spustí novou hru…</translation>
         </message>
     </context>
     <context>
@@ -3230,7 +3231,7 @@
         <message>
             <location filename="../games/onecard/OneCardGame.cpp" line="+91" />
             <source>One Card needs 2 to 4 players.</source>
-            <translation>Jedna karta potřebuje 2 až 4 hráče.</translation>
+            <translation>One Card vyžaduje 2 až 4 hráče.</translation>
         </message>
         <message>
             <location line="+3" />
@@ -3244,69 +3245,69 @@
             <location filename="../games/onecard/OneCardTable.cpp" line="+80" />
             <location line="+3" />
             <source>Sound on</source>
-            <translation>Zvuk na</translation>
+            <translation>Zvuk zapnut</translation>
         </message>
         <message>
             <location line="-3" />
             <location line="+3" />
             <source>Sound off</source>
-            <translation>Zvuk vypnutý</translation>
+            <translation>Zvuk vypnut</translation>
         </message>
         <message>
             <location line="+7" />
             <source>Waiting for the host to deal the cards…</source>
-            <translation>Čekání, až hostitel rozdá karty…</translation>
+            <translation>Čeká se, až hostitel rozdá karty…</translation>
         </message>
         <message>
             <location line="+66" />
             <source>Your turn – play the drawn card or keep it</source>
-            <translation>Jste na řadě – zahrajte taženou kartu nebo si ji ponechte</translation>
+            <translation>Jsi na tahu – zahraj vzatou kartu, nebo si ji nech</translation>
         </message>
         <message>
             <location line="+1" />
             <source>Your turn</source>
-            <translation>Jste na řadě</translation>
+            <translation>Jsi na tahu</translation>
         </message>
         <message>
             <location line="+2" />
             <source>%1's turn</source>
-            <translation>%1 je na řadě</translation>
+            <translation>Na tahu: %1</translation>
         </message>
         <message>
             <location line="+2" />
             <source>&lt;b&gt;Round %1&lt;/b&gt;&lt;br/&gt;First to %2 points&lt;br/&gt;Your score: %3</source>
-            <translation>&lt;b&gt; Kolo%1&lt;/b&gt;&lt;br/&gt;První až%2bodů&lt;br/&gt;Vaše skóre: %3</translation>
+            <translation>&lt;b&gt;Kolo %1&lt;/b&gt;&lt;br/&gt;Hraje se do %2 bodů&lt;br/&gt;Tvé skóre: %3</translation>
         </message>
         <message>
             <location line="+92" />
             <location line="+15" />
             <source>You</source>
-            <translation>Vy</translation>
+            <translation>Ty</translation>
         </message>
         <message>
             <location line="-13" />
             <source>You won the match!</source>
-            <translation>Vyhráli jste zápas!</translation>
+            <translation>Vyhráváš zápas!</translation>
         </message>
         <message>
             <location line="+0" />
             <source>%1 won the match</source>
-            <translation>%1 vyhrál zápas</translation>
+            <translation>%1 vyhrává zápas</translation>
         </message>
         <message>
             <location line="+2" />
             <source>You won the round!</source>
-            <translation>Vyhráli jste kolo!</translation>
+            <translation>Vyhráváš kolo!</translation>
         </message>
         <message>
             <location line="+0" />
             <source>%1 won the round</source>
-            <translation>%1 vyhrál kolo</translation>
+            <translation>%1 vyhrává kolo</translation>
         </message>
         <message>
             <location line="+7" />
             <source>+%1 points for %2</source>
-            <translation>+%1body za %2</translation>
+            <translation>+%1 bodů pro hráče %2</translation>
         </message>
         <message>
             <location line="+14" />
@@ -3321,17 +3322,17 @@
         <message>
             <location line="+11" />
             <source>Next round starts in %1 s</source>
-            <translation>Další kolo začíná v%1s</translation>
+            <translation>Další kolo začne za %1 s</translation>
         </message>
         <message>
             <location line="+1" />
             <source>Waiting for the host…</source>
-            <translation>Čekání na hostitele…</translation>
+            <translation>Čeká se na hostitele…</translation>
         </message>
         <message>
             <location line="+2" />
             <source>Waiting for the host to start a new match…</source>
-            <translation>Čekání, až hostitel zahájí nový zápas…</translation>
+            <translation>Čeká se, až hostitel spustí nový zápas…</translation>
         </message>
     </context>
     <context>
@@ -3339,21 +3340,21 @@
         <message>
             <location filename="../games/onecard/OneCardWidgets.cpp" line="+625" />
             <source>%1 forgot to call ONE – click to catch!</source>
-            <translation>%1 zapomněli zavolat JEDNOU – kliknutím chytněte!</translation>
+            <translation>%1 zapomněl(a) zavolat ONE – klikni a chyť ho!</translation>
         </message>
         <message numerus="yes">
             <location line="+89" />
             <source>%n card(s)</source>
             <translation>
-                <numerusform>Karty %n</numerusform>
-                <numerusform>Karty %n</numerusform>
-                <numerusform>Karty %n</numerusform>
+                <numerusform>%n karta</numerusform>
+                <numerusform>%n karty</numerusform>
+                <numerusform>%n karet</numerusform>
             </translation>
         </message>
         <message>
             <location line="+0" />
             <source>%1 pts</source>
-            <translation>%1 bodů</translation>
+            <translation>%1 b.</translation>
         </message>
         <message>
             <location line="+1" />
@@ -3368,12 +3369,12 @@
         <message>
             <location line="+13" />
             <source>Catch!</source>
-            <translation>Chytit!</translation>
+            <translation>Mám tě!</translation>
         </message>
         <message>
             <location line="+0" />
             <source>ONE!</source>
-            <translation>JEDEN!</translation>
+            <translation>ONE!</translation>
         </message>
     </context>
     <context>
@@ -3381,7 +3382,7 @@
         <message>
             <location line="-177" />
             <source>Draw (%1)</source>
-            <translation>Kreslit (%1)</translation>
+            <translation>Líznout (%1)</translation>
         </message>
     </context>
     <context>
@@ -3389,12 +3390,12 @@
         <message>
             <location filename="../games/poker/PokerGame.cpp" line="+68" />
             <source>Poker needs 2 to 10 players.</source>
-            <translation>Poker potřebuje 2 až 10 hráčů.</translation>
+            <translation>Poker vyžaduje 2 až 10 hráčů.</translation>
         </message>
         <message>
             <location line="+4" />
             <source>Shuffle up and deal!</source>
-            <translation>Zamíchejte a domluvte se!</translation>
+            <translation>Zamíchat a rozdat!</translation>
         </message>
     </context>
     <context>
@@ -3403,34 +3404,34 @@
             <location filename="../games/poker/PokerTable.cpp" line="+95" />
             <location line="+3" />
             <source>Sound on</source>
-            <translation>Zvuk na</translation>
+            <translation>Zvuk zapnut</translation>
         </message>
         <message>
             <location line="-3" />
             <location line="+3" />
             <source>Sound off</source>
-            <translation>Zvuk vypnutý</translation>
+            <translation>Zvuk vypnut</translation>
         </message>
         <message>
             <location line="+6" />
             <location line="+142" />
             <source>Waiting for the host to deal…</source>
-            <translation>Čeká se, až se hostitel vypořádá…</translation>
+            <translation>Čeká se, až hostitel rozdá…</translation>
         </message>
         <message>
             <location line="-131" />
             <location line="+53" />
             <location line="+125" />
             <source>You</source>
-            <translation>Vy</translation>
+            <translation>Ty</translation>
         </message>
         <message numerus="yes">
             <location line="-95" />
             <source>in %n hand(s)</source>
             <translation>
-                <numerusform>v ruce (rukách) %n</numerusform>
-                <numerusform>v ruce (rukách) %n</numerusform>
-                <numerusform>v ruce (rukách) %n</numerusform>
+                <numerusform>za %n rozdání</numerusform>
+                <numerusform>za %n rozdání</numerusform>
+                <numerusform>za %n rozdání</numerusform>
             </translation>
         </message>
         <message>
@@ -3441,58 +3442,58 @@
         <message>
             <location line="+4" />
             <source>Finished in place %1</source>
-            <translation>Dokončeno na místě %1</translation>
+            <translation>Skončil(a) jsi na %1. místě</translation>
         </message>
         <message>
             <location line="+1" />
             <source>Your hand: &lt;b&gt;%1&lt;/b&gt;</source>
-            <translation>Vaše ruka:&lt;b&gt;%1 &lt;/b&gt;</translation>
+            <translation>Tvá kombinace: &lt;b&gt;%1&lt;/b&gt;</translation>
         </message>
         <message>
             <location line="+2" />
             <source>Your cards: %1 %2</source>
-            <translation>Vaše karty:%1%2</translation>
+            <translation>Tvé karty: %1 %2</translation>
         </message>
         <message>
             <location line="+14" />
             <source>Check</source>
-            <translation>Kontrola</translation>
+            <translation>Check</translation>
         </message>
         <message>
             <location line="+1" />
             <source>Call %1 (all-in)</source>
-            <translation>Volejte%1(all-in)</translation>
+            <translation>Dorovnat %1 (all-in)</translation>
         </message>
         <message>
             <location line="+1" />
             <source>Call %1</source>
-            <translation>Volejte %1</translation>
+            <translation>Dorovnat %1</translation>
         </message>
         <message>
             <location line="+1" />
             <location line="+42" />
             <source>All-In %1</source>
-            <translation>All-In %1</translation>
+            <translation>All-in %1</translation>
         </message>
         <message>
             <location line="-42" />
             <source>All-In</source>
-            <translation>All-In</translation>
+            <translation>All-in</translation>
         </message>
         <message>
             <location line="+16" />
             <source>Bet</source>
-            <translation>Sázka</translation>
+            <translation>Vsadit</translation>
         </message>
         <message>
             <location line="+0" />
             <source>Raise</source>
-            <translation>Zvýšit</translation>
+            <translation>Navýšit</translation>
         </message>
         <message>
             <location line="+7" />
             <source>You are out – watching the table</source>
-            <translation>Jste venku – díváte se na stůl</translation>
+            <translation>Vypadl(a) jsi – sleduješ stůl</translation>
         </message>
         <message>
             <location line="+1" />
@@ -3502,7 +3503,7 @@
         <message>
             <location line="+0" />
             <source>Your turn</source>
-            <translation>Jste na řadě</translation>
+            <translation>Jsi na tahu</translation>
         </message>
         <message>
             <location line="+1" />
@@ -3512,27 +3513,27 @@
         <message>
             <location line="+1" />
             <source>Hand over</source>
-            <translation>Předat</translation>
+            <translation>Konec rozdání</translation>
         </message>
         <message>
             <location line="+1" />
             <source>Tournament over</source>
-            <translation>Turnaj skončil</translation>
+            <translation>Konec turnaje</translation>
         </message>
         <message>
             <location line="+16" />
             <source>Bet %1</source>
-            <translation>Sázka %1</translation>
+            <translation>Vsadit %1</translation>
         </message>
         <message>
             <location line="+1" />
             <source>Raise to %1</source>
-            <translation>Zvýšit na %1</translation>
+            <translation>Navýšit na %1</translation>
         </message>
         <message>
             <location line="+9" />
             <source>You won the tournament!</source>
-            <translation>Vyhráli jste turnaj!</translation>
+            <translation>Vyhráváš turnaj!</translation>
         </message>
         <message>
             <location line="+1" />
@@ -3542,7 +3543,7 @@
         <message>
             <location line="+9" />
             <source>Place</source>
-            <translation>Místo</translation>
+            <translation>Pořadí</translation>
         </message>
         <message>
             <location line="+0" />
@@ -3552,27 +3553,27 @@
         <message>
             <location line="+0" />
             <source>Chips</source>
-            <translation>Čipy</translation>
+            <translation>Žetony</translation>
         </message>
         <message>
             <location line="+12" />
             <source>Waiting for the host to start a new tournament…</source>
-            <translation>Čekání, až hostitel zahájí nový turnaj…</translation>
+            <translation>Čeká se, až hostitel spustí nový turnaj…</translation>
         </message>
         <message>
             <location line="+9" />
             <source>Your turn – %1 s</source>
-            <translation>Jste na řadě –%1s</translation>
+            <translation>Jsi na tahu – %1 s</translation>
         </message>
         <message>
             <location line="+4" />
             <source>Next hand in %1 s</source>
-            <translation>Další hand v%1s</translation>
+            <translation>Další rozdání za %1 s</translation>
         </message>
         <message>
             <location line="+0" />
             <source>Dealing…</source>
-            <translation>Probíhá…</translation>
+            <translation>Rozdává se…</translation>
         </message>
     </context>
     <context>
@@ -3580,17 +3581,17 @@
         <message>
             <location filename="../games/poker/PokerWidgets.cpp" line="+216" />
             <source>Waiting for the host to deal…</source>
-            <translation>Čeká se, až se hostitel vypořádá…</translation>
+            <translation>Čeká se, až hostitel rozdá…</translation>
         </message>
         <message>
             <location line="+110" />
             <source>Pot %1</source>
-            <translation>Hrnec %1</translation>
+            <translation>Pot %1</translation>
         </message>
         <message>
             <location line="+4" />
             <source>Pre-Flop</source>
-            <translation>Před flopem</translation>
+            <translation>Pre-flop</translation>
         </message>
         <message>
             <location line="+1" />
@@ -3602,48 +3603,48 @@
             <location line="-332" />
             <location line="+333" />
             <source>Turn</source>
-            <translation>Otočit</translation>
+            <translation>Turn</translation>
         </message>
         <message>
             <location line="-332" />
             <location line="+333" />
             <source>River</source>
-            <translation>Řeka</translation>
+            <translation>River</translation>
         </message>
         <message>
             <location line="-332" />
             <location line="+333" />
             <source>Showdown</source>
-            <translation>Zúčtování</translation>
+            <translation>Showdown</translation>
         </message>
         <message>
             <location line="-332" />
             <location line="+333" />
             <source>Game over</source>
-            <translation>Hra skončila</translation>
+            <translation>Konec hry</translation>
         </message>
         <message>
             <location line="-252" />
             <location line="+357" />
             <source>Out · place %1</source>
-            <translation>Ven · místo %1</translation>
+            <translation>Vypadl(a) · %1. místo</translation>
         </message>
         <message>
             <location line="-357" />
             <location line="+357" />
             <source>Out</source>
-            <translation>Ven</translation>
+            <translation>Vypadl(a)</translation>
         </message>
         <message>
             <location line="-335" />
             <location line="+314" />
             <source>+%1</source>
-            <translation>+ %1</translation>
+            <translation>+%1</translation>
         </message>
         <message>
             <location line="-101" />
             <source>Total: </source>
-            <translation>Celkem:</translation>
+            <translation>Celkem: </translation>
         </message>
         <message>
             <location line="+7" />
@@ -3658,7 +3659,7 @@
         <message>
             <location line="+13" />
             <source>Blinds: %1/%2   Hand: %3</source>
-            <translation>Žaluzie:%1/%2Ruka: %3</translation>
+            <translation>Blindy: %1/%2   Rozdání: %3</translation>
         </message>
         <message>
             <location line="+191" />
@@ -3676,7 +3677,7 @@
         <message>
             <location filename="../games/rummy/RummyWidgets.cpp" line="+250" />
             <source>Melds will appear here</source>
-            <translation>Melds se objeví zde</translation>
+            <translation>Zde se objeví vyložené sestavy</translation>
         </message>
     </context>
     <context>
@@ -3684,7 +3685,7 @@
         <message>
             <location filename="../games/rummy/RummyGame.cpp" line="+90" />
             <source>Rummy needs 2 to 4 players.</source>
-            <translation>Rummy potřebuje 2 až 4 hráče.</translation>
+            <translation>Žolíky vyžadují 2 až 4 hráče.</translation>
         </message>
         <message>
             <location line="+4" />
@@ -3697,17 +3698,17 @@
         <message>
             <location filename="../games/rummy/RummyWidgets.cpp" line="-116" />
             <source>Deck (%1)</source>
-            <translation>Paluba (%1)</translation>
+            <translation>Balíček (%1)</translation>
         </message>
         <message>
             <location line="+2" />
             <source>Discard here</source>
-            <translation>Zahodit zde</translation>
+            <translation>Odhoď sem</translation>
         </message>
         <message>
             <location line="+0" />
             <source>Discard pile</source>
-            <translation>Vyhoďte hromádku</translation>
+            <translation>Odhazovací balíček</translation>
         </message>
     </context>
     <context>
@@ -3716,55 +3717,55 @@
             <location filename="../games/rummy/RummyTable.cpp" line="+51" />
             <location line="+34" />
             <source>Sort by suit</source>
-            <translation>Seřadit podle obleku</translation>
+            <translation>Řadit podle barvy</translation>
         </message>
         <message>
             <location line="-34" />
             <location line="+34" />
             <source>Sort by rank</source>
-            <translation>Seřadit podle pořadí</translation>
+            <translation>Řadit podle hodnoty</translation>
         </message>
         <message>
             <location line="+16" />
             <location line="+3" />
             <source>Sound on</source>
-            <translation>Zvuk na</translation>
+            <translation>Zvuk zapnut</translation>
         </message>
         <message>
             <location line="-3" />
             <location line="+3" />
             <source>Sound off</source>
-            <translation>Zvuk vypnutý</translation>
+            <translation>Zvuk vypnut</translation>
         </message>
         <message>
             <location line="+6" />
             <source>Waiting for the host to deal the cards…</source>
-            <translation>Čekání, až hostitel rozdá karty…</translation>
+            <translation>Čeká se, až hostitel rozdá karty…</translation>
         </message>
         <message>
             <location line="+12" />
             <location line="+198" />
             <source>You</source>
-            <translation>Vy</translation>
+            <translation>Ty</translation>
         </message>
         <message>
             <location line="-122" />
             <source>&lt;b&gt;Round %1&lt;/b&gt;&lt;br/&gt;First to %2 points&lt;br/&gt;Your score: &lt;b&gt;%3&lt;/b&gt;</source>
-            <translation>&lt;b&gt; Kolo%1&lt;/b&gt;&lt;br/&gt;První až%2bodů&lt;br/&gt;Vaše skóre:&lt;b&gt;%3 &lt;/b&gt;</translation>
+            <translation>&lt;b&gt;Kolo %1&lt;/b&gt;&lt;br/&gt;Hraje se do %2 bodů&lt;br/&gt;Tvé skóre: &lt;b&gt;%3&lt;/b&gt;</translation>
         </message>
         <message numerus="yes">
             <location line="+26" />
             <source>%n card(s)</source>
             <translation>
-                <numerusform>Karty %n</numerusform>
-                <numerusform>Karty %n</numerusform>
-                <numerusform>Karty %n</numerusform>
+                <numerusform>%n karta</numerusform>
+                <numerusform>%n karty</numerusform>
+                <numerusform>%n karet</numerusform>
             </translation>
         </message>
         <message>
             <location line="+0" />
             <source>%1 pts</source>
-            <translation>%1 bodů</translation>
+            <translation>%1 b.</translation>
         </message>
         <message>
             <location line="+1" />
@@ -3780,56 +3781,56 @@
             <location line="+37" />
             <source>Meld %n card(s)</source>
             <translation>
-                <numerusform>Karty Meld %n</numerusform>
-                <numerusform>Karty Meld %n</numerusform>
-                <numerusform>Karty Meld %n</numerusform>
+                <numerusform>Vyložit %n kartu</numerusform>
+                <numerusform>Vyložit %n karty</numerusform>
+                <numerusform>Vyložit %n karet</numerusform>
             </translation>
         </message>
         <message>
             <location line="+0" />
             <source>Meld</source>
-            <translation>Meld</translation>
+            <translation>Vyložit</translation>
         </message>
         <message>
             <location line="+7" />
             <location line="+3" />
             <source>Your turn</source>
-            <translation>Jste na řadě</translation>
+            <translation>Jsi na tahu</translation>
         </message>
         <message>
             <location line="-2" />
             <source>Draw a card: click the deck or the discard pile</source>
-            <translation>Dotáhněte si kartu: klikněte na balíček nebo odhazovací balíček</translation>
+            <translation>Vezmi si kartu: klikni na balíček nebo na odhazovací balíček</translation>
         </message>
         <message>
             <location line="+4" />
             <source>Select cards to meld or lay off – then discard one card to end your turn</source>
-            <translation>Vyberte karty, které chcete smíchat nebo odložit – pak odhoďte jednu kartu a ukončete svůj tah</translation>
+            <translation>Vyber karty k vyložení nebo přiložení – pak odhoď jednu kartu a ukonči tah</translation>
         </message>
         <message>
             <location line="+2" />
             <source>Press “Meld” to put these cards down</source>
-            <translation>Stiskněte “Meld” pro odložení těchto karet</translation>
+            <translation>Stiskni „Vyložit“ a vylož tyto karty</translation>
         </message>
         <message>
             <location line="+2" />
             <source>Click a glowing meld to lay off %1, or discard it</source>
-            <translation>Kliknutím na žhnoucí směs propustíte%1, nebo ji zlikvidujete</translation>
+            <translation>Klikni na zvýrazněnou sestavu a přilož %1, nebo ji odhoď</translation>
         </message>
         <message>
             <location line="+2" />
             <source>Discard %1 to end your turn</source>
-            <translation>Odhoďte%1a ukončete svůj tah</translation>
+            <translation>Odhoď %1 a ukonči tah</translation>
         </message>
         <message>
             <location line="+1" />
             <source>You cannot discard the card you just took from the pile</source>
-            <translation>Nemůžete zahodit kartu, kterou jste právě vzali z hromádky</translation>
+            <translation>Nemůžeš odhodit kartu, kterou sis právě vzal(a) z balíčku</translation>
         </message>
         <message>
             <location line="+2" />
             <source>These cards do not make a set or a run</source>
-            <translation>Tyto karty nevytvářejí sadu ani běh</translation>
+            <translation>Tyto karty netvoří skupinu ani postupku</translation>
         </message>
         <message>
             <location line="+2" />
@@ -3839,7 +3840,7 @@
         <message>
             <location line="+15" />
             <source>You win the game!</source>
-            <translation>Vyhrajete hru!</translation>
+            <translation>Vyhráváš hru!</translation>
         </message>
         <message>
             <location line="+0" />
@@ -3849,27 +3850,27 @@
         <message>
             <location line="+2" />
             <source>Nobody could go out</source>
-            <translation>Nikdo nemohl jít ven</translation>
+            <translation>Nikdo nedohrál</translation>
         </message>
         <message>
             <location line="+2" />
             <source>Rummy! You went out in one turn</source>
-            <translation>Žolíky! Vyšel jsi v jedné zatáčce</translation>
+            <translation>Rummy! Vykládáš vše v jednom tahu</translation>
         </message>
         <message>
             <location line="+0" />
             <source>Rummy! %1 went out in one turn</source>
-            <translation>Žolíky! %1zhaslo v jedné zatáčce</translation>
+            <translation>Rummy! %1 vykládá vše v jednom tahu</translation>
         </message>
         <message>
             <location line="+2" />
             <source>You went out!</source>
-            <translation>Šel jsi ven!</translation>
+            <translation>Končíš!</translation>
         </message>
         <message>
             <location line="+0" />
             <source>%1 went out</source>
-            <translation>%1 zhaslo</translation>
+            <translation>%1 končí</translation>
         </message>
         <message>
             <location line="+8" />
@@ -3879,7 +3880,7 @@
         <message>
             <location line="+0" />
             <source>Cards left</source>
-            <translation>Zbývající karty</translation>
+            <translation>Zbylé karty</translation>
         </message>
         <message>
             <location line="+0" />
@@ -3894,7 +3895,7 @@
         <message>
             <location line="+10" />
             <source>&lt;br/&gt;First to %1 points wins. Cards left count against the others: ace 1, faces 10.</source>
-            <translation>&lt;br/&gt; První až%1body vyhrává. Zbývající karty se počítají proti ostatním: eso 1, tváře 10.</translation>
+            <translation>&lt;br/&gt;Vyhrává, kdo první dosáhne %1 bodů. Zbylé karty se počítají proti ostatním: eso 1, obrázky 10.</translation>
         </message>
         <message>
             <location line="+4" />
@@ -3909,17 +3910,17 @@
         <message>
             <location line="+11" />
             <source>Next round in %1 s</source>
-            <translation>Další kolo v%1s</translation>
+            <translation>Další kolo za %1 s</translation>
         </message>
         <message>
             <location line="+1" />
             <source>Waiting for the host…</source>
-            <translation>Čekání na hostitele…</translation>
+            <translation>Čeká se na hostitele…</translation>
         </message>
         <message>
             <location line="+2" />
             <source>Waiting for the host to start a new game…</source>
-            <translation>Čekání, až hostitel spustí novou hru…</translation>
+            <translation>Čeká se, až hostitel spustí novou hru…</translation>
         </message>
     </context>
     <context>
@@ -3927,12 +3928,12 @@
         <message>
             <location filename="../games/tilerummy/TileGame.cpp" line="+73" />
             <source>Tile Rummy needs 2 to 4 players.</source>
-            <translation>Tile Rummy potřebuje 2 až 4 hráče.</translation>
+            <translation>Žolíky s kameny vyžadují 2 až 4 hráče.</translation>
         </message>
         <message>
             <location line="+4" />
             <source>Tiles are shuffled. Good luck!</source>
-            <translation>Dlaždice jsou zamíchány. Hodně štěstí!</translation>
+            <translation>Kameny jsou zamíchány. Hodně štěstí!</translation>
         </message>
     </context>
     <context>
@@ -3941,9 +3942,9 @@
             <location filename="../games/tilerummy/TileWidgets.cpp" line="+672" />
             <source>%n tile(s)</source>
             <translation>
-                <numerusform>Dlaždice %n</numerusform>
-                <numerusform>Dlaždice %n</numerusform>
-                <numerusform>Dlaždice %n</numerusform>
+                <numerusform>%n kámen</numerusform>
+                <numerusform>%n kameny</numerusform>
+                <numerusform>%n kamenů</numerusform>
             </translation>
         </message>
     </context>
@@ -3953,35 +3954,35 @@
             <location filename="../games/tilerummy/TileTable.cpp" line="+65" />
             <location line="+3" />
             <source>Sound on</source>
-            <translation>Zvuk na</translation>
+            <translation>Zvuk zapnut</translation>
         </message>
         <message>
             <location line="-3" />
             <location line="+3" />
             <source>Sound off</source>
-            <translation>Zvuk vypnutý</translation>
+            <translation>Zvuk vypnut</translation>
         </message>
         <message>
             <location line="+12" />
             <location line="+140" />
             <source>Waiting for the host to shuffle the tiles…</source>
-            <translation>Čekání, až hostitel zamíchá dlaždice…</translation>
+            <translation>Čeká se, až hostitel zamíchá kameny…</translation>
         </message>
         <message>
             <location line="-128" />
             <location line="+178" />
             <source>You</source>
-            <translation>Vy</translation>
+            <translation>Ty</translation>
         </message>
         <message>
             <location line="-77" />
             <source>Draw</source>
-            <translation>Kreslit</translation>
+            <translation>Líznout</translation>
         </message>
         <message>
             <location line="+3" />
             <source>Draw a tile</source>
-            <translation>Nakreslete dlaždici</translation>
+            <translation>Líznout kámen</translation>
         </message>
         <message>
             <location line="+0" />
@@ -3991,12 +3992,12 @@
         <message>
             <location line="+2" />
             <source>Play tiles from your rack – or draw.</source>
-            <translation>Hrajte dlaždice ze svého stojanu – nebo si losujte.</translation>
+            <translation>Zahraj kameny ze stojánku – nebo si lízni.</translation>
         </message>
         <message>
             <location line="+1" />
             <source>First play: sets of your own tiles worth %1 points or more.</source>
-            <translation>První hra: sady vlastních dlaždic v hodnotě%1bodů nebo více.</translation>
+            <translation>První výklad: sestavy z vlastních kamenů v hodnotě alespoň %1 bodů.</translation>
         </message>
         <message>
             <location line="+6" />
@@ -4006,17 +4007,17 @@
         <message>
             <location line="+2" />
             <source>Looks good – press &lt;b&gt;Done&lt;/b&gt;.</source>
-            <translation>Vypadá dobře – stiskněte&lt;b&gt;Hotovo&lt;/b&gt;.</translation>
+            <translation>Vypadá to dobře – stiskni &lt;b&gt;Hotovo&lt;/b&gt;.</translation>
         </message>
         <message>
             <location line="+1" />
             <source>First play: &lt;b&gt;%1&lt;/b&gt; points – press &lt;b&gt;Done&lt;/b&gt;.</source>
-            <translation>První hra:&lt;b&gt;%1&lt;/b&gt;body – stiskněte&lt;b&gt;Hotovo&lt;/b&gt;.</translation>
+            <translation>První výklad: &lt;b&gt;%1&lt;/b&gt; bodů – stiskni &lt;b&gt;Hotovo&lt;/b&gt;.</translation>
         </message>
         <message>
             <location line="+3" />
             <source>First play: %1 / %2 points</source>
-            <translation>První hra:%1/%2body</translation>
+            <translation>První výklad: %1 / %2 bodů</translation>
         </message>
         <message>
             <location line="+11" />
@@ -4026,7 +4027,7 @@
         <message>
             <location line="+0" />
             <source>Your turn</source>
-            <translation>Jste na řadě</translation>
+            <translation>Jsi na tahu</translation>
         </message>
         <message>
             <location line="+1" />
@@ -4036,36 +4037,36 @@
         <message>
             <location line="+1" />
             <source>Round over</source>
-            <translation>Zaokrouhlit přes</translation>
+            <translation>Konec kola</translation>
         </message>
         <message numerus="yes">
             <location line="+23" />
             <source>%n tile(s)</source>
             <translation>
-                <numerusform>Dlaždice %n</numerusform>
-                <numerusform>Dlaždice %n</numerusform>
-                <numerusform>Dlaždice %n</numerusform>
+                <numerusform>%n kámen</numerusform>
+                <numerusform>%n kameny</numerusform>
+                <numerusform>%n kamenů</numerusform>
             </translation>
         </message>
         <message>
             <location line="+11" />
             <source>Nobody can play – you have the lowest rack!</source>
-            <translation>Nikdo nemůže hrát – máte nejnižší stojan!</translation>
+            <translation>Nikdo nemůže hrát – máš na stojánku nejméně!</translation>
         </message>
         <message>
             <location line="+1" />
             <source>Nobody can play – %1 has the lowest rack</source>
-            <translation>Nikdo nemůže hrát –%1má nejnižší rack</translation>
+            <translation>Nikdo nemůže hrát – %1 má na stojánku nejméně</translation>
         </message>
         <message>
             <location line="+2" />
             <source>Rummy! You won the round!</source>
-            <translation>Žolíky! Vyhráli jste kolo!</translation>
+            <translation>Rummy! Vyhráváš kolo!</translation>
         </message>
         <message>
             <location line="+0" />
             <source>%1 won the round</source>
-            <translation>%1 vyhrál kolo</translation>
+            <translation>%1 vyhrává kolo</translation>
         </message>
         <message>
             <location line="+2" />
@@ -4075,12 +4076,12 @@
         <message>
             <location line="+0" />
             <source>Tiles left</source>
-            <translation>Dlaždice vlevo</translation>
+            <translation>Zbylé kameny</translation>
         </message>
         <message>
             <location line="+0" />
             <source>Round</source>
-            <translation>Kulatý</translation>
+            <translation>Kolo</translation>
         </message>
         <message>
             <location line="+0" />
@@ -4090,17 +4091,17 @@
         <message>
             <location line="+25" />
             <source>Your turn – %1 s</source>
-            <translation>Jste na řadě –%1s</translation>
+            <translation>Jsi na tahu – %1 s</translation>
         </message>
         <message>
             <location line="+8" />
             <source>The next round starts in %1 s.</source>
-            <translation>Další kolo začíná v%1s.</translation>
+            <translation>Další kolo začne za %1 s.</translation>
         </message>
         <message>
             <location line="+1" />
             <source>Waiting for the next round…</source>
-            <translation>Čekání na další kolo…</translation>
+            <translation>Čeká se na další kolo…</translation>
         </message>
     </context>
 </TS>

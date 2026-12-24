@@ -1,4 +1,5 @@
-<?xml version='1.0' encoding='utf-8'?>
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE TS>
 <TS version="2.1" language="fr">
     <context>
         <name>CardAppearanceDialog</name>
@@ -10,17 +11,17 @@
         <message>
             <location line="+6" />
             <source>Card back</source>
-            <translation>Dos de la carte</translation>
+            <translation>Dos des cartes</translation>
         </message>
         <message>
             <location line="+37" />
             <source>Card faces</source>
-            <translation>Visages de cartes</translation>
+            <translation>Faces des cartes</translation>
         </message>
         <message>
             <location line="+31" />
             <source>Table</source>
-            <translation>Tableau</translation>
+            <translation>Table</translation>
         </message>
     </context>
     <context>
@@ -28,7 +29,7 @@
         <message>
             <location filename="../games/common/PlayingCards.cpp" line="+619" />
             <source>NEW</source>
-            <translation>NOUVEAU</translation>
+            <translation>NOUVELLE</translation>
         </message>
     </context>
     <context>
@@ -41,17 +42,17 @@
         <message>
             <location line="+1" />
             <source>Down – looking for a route</source>
-            <translation>Vers le bas – à la recherche d'un itinéraire</translation>
+            <translation>Coupé – recherche d'une route</translation>
         </message>
         <message>
             <location line="+1" />
             <source>Can talk</source>
-            <translation>Peut parler</translation>
+            <translation>Peut communiquer</translation>
         </message>
         <message>
             <location line="+1" />
             <source>Closed by the other side</source>
-            <translation>Fermé de l'autre côté</translation>
+            <translation>Fermé par l'autre côté</translation>
         </message>
         <message>
             <location line="+2" />
@@ -61,17 +62,17 @@
         <message>
             <location line="+6" />
             <source>in</source>
-            <translation>dans</translation>
+            <translation>entrant</translation>
         </message>
         <message>
             <location line="+1" />
             <source>out</source>
-            <translation>dehors</translation>
+            <translation>sortant</translation>
         </message>
         <message>
             <location line="+1" />
             <source>dropped</source>
-            <translation>abandonné</translation>
+            <translation>rejeté</translation>
         </message>
         <message>
             <location line="+1" />
@@ -81,7 +82,7 @@
         <message>
             <location line="+1" />
             <source>note</source>
-            <translation>remarque</translation>
+            <translation>note</translation>
         </message>
     </context>
     <context>
@@ -99,12 +100,12 @@
         <message>
             <location line="+26" />
             <source>Filter: name, table, message, note…</source>
-            <translation>Filtrer : nom, tableau, message, note…</translation>
+            <translation>Filtre : nom, table, message, note…</translation>
         </message>
         <message>
             <location line="+10" />
             <source>Only problems</source>
-            <translation>Seuls les problèmes</translation>
+            <translation>Problèmes uniquement</translation>
         </message>
         <message>
             <location line="+7" />
@@ -114,12 +115,12 @@
         <message>
             <location line="+20" />
             <source>Copy all</source>
-            <translation>Copier tout</translation>
+            <translation>Tout copier</translation>
         </message>
         <message>
             <location line="+3" />
             <source>Copy the shown lines, e.g. to send them to a developer</source>
-            <translation>Copiez les lignes affichées, par ex. les envoyer à un développeur</translation>
+            <translation>Copier les lignes affichées, par ex. pour les envoyer à un développeur</translation>
         </message>
         <message>
             <location line="+7" />
@@ -147,12 +148,12 @@
             <location line="+70" />
             <location line="+105" />
             <source>Tunnel</source>
-            <translation>Tunnels</translation>
+            <translation>Tunnel</translation>
         </message>
         <message>
             <location line="-170" />
             <source>Table</source>
-            <translation>Tableau</translation>
+            <translation>Table</translation>
         </message>
         <message>
             <location line="+5" />
@@ -167,7 +168,7 @@
         <message>
             <location line="+5" />
             <source>Note</source>
-            <translation>Remarque</translation>
+            <translation>Note</translation>
         </message>
         <message>
             <location line="+9" />
@@ -177,12 +178,12 @@
         <message>
             <location line="+21" />
             <source>All GXS tunnels of this RetroShare (every plugin shares them). "RetroGames" counts the tables and invitations of RetroGames using a tunnel. "Pending" packets were sent but not acknowledged by the other side yet.</source>
-            <translation>Tous les tunnels GXS de ce RetroShare (chaque plugin les partage). "RetroGames" compte les tables et invitations de RetroGames à l'aide d'un tunnel. Les paquets "en attente" ont été envoyés mais n'ont pas encore été reconnus par l'autre côté.</translation>
+            <translation>Tous les tunnels GXS de ce RetroShare (tous les plugins les partagent). « RetroGames » compte les tables et invitations de RetroGames qui utilisent un tunnel. Les paquets « En attente » ont été envoyés mais pas encore confirmés par l'autre côté.</translation>
         </message>
         <message>
             <location line="+30" />
             <source>Own identity</source>
-            <translation>Propre identité</translation>
+            <translation>Identité propre</translation>
         </message>
         <message>
             <location line="+5" />
@@ -197,7 +198,7 @@
         <message>
             <location line="+5" />
             <source>RetroGames</source>
-            <translation>Jeux rétro</translation>
+            <translation>RetroGames</translation>
         </message>
         <message>
             <location line="+5" />
@@ -207,12 +208,12 @@
         <message>
             <location line="+5" />
             <source>Packets out</source>
-            <translation>Paquets sortis</translation>
+            <translation>Paquets sortants</translation>
         </message>
         <message>
             <location line="+5" />
             <source>Packets in</source>
-            <translation>Paquets dans</translation>
+            <translation>Paquets entrants</translation>
         </message>
         <message>
             <location line="+5" />
@@ -222,17 +223,17 @@
         <message>
             <location line="+5" />
             <source>Bytes in</source>
-            <translation>Octets dans</translation>
+            <translation>Octets entrants</translation>
         </message>
         <message>
             <location line="+9" />
             <source>Tables</source>
-            <translation>Tableaux</translation>
+            <translation>Tables</translation>
         </message>
         <message>
             <location line="+31" />
             <source>Table / seat</source>
-            <translation>Table / siège</translation>
+            <translation>Table / place</translation>
         </message>
         <message>
             <location line="+5" />
@@ -247,7 +248,7 @@
         <message>
             <location line="+10" />
             <source>Tunnel status</source>
-            <translation>Statut des tunnels</translation>
+            <translation>Statut du tunnel</translation>
         </message>
         <message>
             <location line="+5" />
@@ -262,12 +263,12 @@
         <message>
             <location filename="../gui/GameDebugDialog.cpp" line="+193" />
             <source>%1 packets in, %2 out, %3 dropped</source>
-            <translation>Paquets%1entrants,%2sortants,%3abandonnés</translation>
+            <translation>%1 paquets entrants, %2 sortants, %3 rejetés</translation>
         </message>
         <message>
             <location line="+16" />
             <source>we opened it</source>
-            <translation>nous l'avons ouvert</translation>
+            <translation>ouvert par nous</translation>
         </message>
         <message>
             <location line="+0" />
@@ -278,14 +279,14 @@
             <location line="+2" />
             <source>used %n time(s)</source>
             <translation>
-                <numerusform>temps utilisé %n</numerusform>
-                <numerusform>temps utilisé %n</numerusform>
+                <numerusform>utilisé %n fois</numerusform>
+                <numerusform>utilisé %n fois</numerusform>
             </translation>
         </message>
         <message>
             <location line="+16" />
             <source>no GXS tunnels</source>
-            <translation>pas de tunnel GXS</translation>
+            <translation>aucun tunnel GXS</translation>
         </message>
         <message>
             <location line="+16" />
@@ -310,12 +311,12 @@
         <message>
             <location line="+8" />
             <source>Seat %1%2</source>
-            <translation>Siège%1%2</translation>
+            <translation>Place %1%2</translation>
         </message>
         <message>
             <location line="+0" />
             <source> (we)</source>
-            <translation>(nous)</translation>
+            <translation> (nous)</translation>
         </message>
         <message>
             <location line="+3" />
@@ -325,17 +326,17 @@
         <message>
             <location line="+2" />
             <source>, invitation arrived</source>
-            <translation>, l'invitation est arrivée</translation>
+            <translation>, invitation arrivée</translation>
         </message>
         <message>
             <location line="+0" />
             <source>, tunnel up, no receipt yet</source>
-            <translation>, tunnel vers le haut, pas encore de reçu</translation>
+            <translation>, tunnel établi, pas encore d'accusé de réception</translation>
         </message>
         <message>
             <location line="+0" />
             <source>, tunnel not up</source>
-            <translation>, le tunnel n'est pas en place</translation>
+            <translation>, tunnel non établi</translation>
         </message>
         <message>
             <location line="+6" />
@@ -350,22 +351,22 @@
         <message>
             <location line="+6" />
             <source>Invitation %1 %2</source>
-            <translation>Invitation%1%2</translation>
+            <translation>Invitation %1 %2</translation>
         </message>
         <message>
             <location line="+1" />
             <source>from %1</source>
-            <translation>chez %1</translation>
+            <translation>de %1</translation>
         </message>
         <message>
             <location line="+1" />
             <source>received %1</source>
-            <translation>reçu %1</translation>
+            <translation>reçue %1</translation>
         </message>
         <message>
             <location line="+6" />
             <source>no tables or invitations</source>
-            <translation>pas de tables ni d'invitations</translation>
+            <translation>aucune table ni invitation</translation>
         </message>
     </context>
     <context>
@@ -378,17 +379,17 @@
         <message>
             <location line="+4" />
             <source>Please choose one of your identities.</source>
-            <translation>Veuillez choisir une de vos identités.</translation>
+            <translation>Choisis une de tes identités.</translation>
         </message>
         <message>
             <location line="+4" />
             <source>%1 allows at most %2 players.</source>
-            <translation>%1 autorise la plupart des lecteurs %2.</translation>
+            <translation>%1 accepte au maximum %2 joueurs.</translation>
         </message>
         <message>
             <location line="+4" />
             <source>Invite at least %1 players.</source>
-            <translation>Invitez au moins des joueurs %1.</translation>
+            <translation>Invite au moins %1 joueurs.</translation>
         </message>
         <message>
             <location line="+12" />
@@ -403,27 +404,27 @@
         <message>
             <location line="+47" />
             <source>the host invited us again – answering on this tunnel</source>
-            <translation>l'hôte nous a de nouveau invité – répondant sur ce tunnel</translation>
+            <translation>l'hôte nous a réinvités – réponse sur ce tunnel</translation>
         </message>
         <message>
             <location line="+12" />
             <source>ignored: invitation is from another identity</source>
-            <translation>ignoré : l'invitation provient d'une autre identité</translation>
+            <translation>ignorée : l'invitation vient d'une autre identité</translation>
         </message>
         <message>
             <location line="+20" />
             <source>no table or invitation with this id here (%1)</source>
-            <translation>pas de table ou d'invitation avec cet identifiant ici (%1)</translation>
+            <translation>aucune table ni invitation avec cet id ici (%1)</translation>
         </message>
         <message>
             <location line="+39" />
             <source>invitation declined automatically: %1</source>
-            <translation>invitation refusée automatiquement : %1</translation>
+            <translation>invitation refusée automatiquement : %1</translation>
         </message>
         <message>
             <location line="+9" />
             <source>invitation to %1 received</source>
-            <translation>invitation à%1reçue</translation>
+            <translation>invitation à %1 reçue</translation>
         </message>
     </context>
     <context>
@@ -431,7 +432,7 @@
         <message>
             <location filename="../core/GameSession.cpp" line="+306" />
             <source>talking to the host over another tunnel from now on</source>
-            <translation>parler à l'hôte via un autre tunnel à partir de maintenant</translation>
+            <translation>communication avec l'hôte via un autre tunnel désormais</translation>
         </message>
         <message>
             <location line="+21" />
@@ -441,33 +442,33 @@
         <message>
             <location line="+1" />
             <source>our tunnel to the host is gone – opening a new one</source>
-            <translation>notre tunnel vers l'hôte a disparu – nous en ouvrons un nouveau</translation>
+            <translation>notre tunnel vers l'hôte a disparu – ouverture d'un nouveau</translation>
         </message>
         <message>
             <location line="+6" />
             <source>the host has not confirmed us yet – sending accept again</source>
-            <translation>l'hôte ne nous a pas encore confirmé – envoi accepté à nouveau</translation>
+            <translation>l'hôte ne nous a pas encore confirmés – renvoi de l'acceptation</translation>
         </message>
         <message>
             <location line="+10" />
             <location line="+205" />
             <source>tunnel to %1 was closed – reconnecting</source>
-            <translation>Le tunnel vers%1a été fermé – reconnexion</translation>
+            <translation>le tunnel vers %1 a été fermé – reconnexion</translation>
         </message>
         <message>
             <location line="-204" />
             <source>tunnel to %1 is gone – opening a new one</source>
-            <translation>Le tunnel vers%1a disparu – j'en ouvre un nouveau</translation>
+            <translation>le tunnel vers %1 a disparu – ouverture d'un nouveau</translation>
         </message>
         <message>
             <location line="+38" />
             <source>late join: takes over the bot</source>
-            <translation>jointure tardive : prend le contrôle du bot</translation>
+            <translation>arrivée tardive : remplace le bot</translation>
         </message>
         <message>
             <location line="+10" />
             <source>%1 from an identity not expected at this table</source>
-            <translation>%1 à partir d'une identité non attendue dans cette table</translation>
+            <translation>%1 d'une identité non attendue à cette table</translation>
         </message>
         <message>
             <location line="+25" />
@@ -477,12 +478,12 @@
         <message>
             <location line="+7" />
             <source>accept again – confirming once more</source>
-            <translation>accepter à nouveau – confirmer une fois de plus</translation>
+            <translation>nouvelle acceptation – nouvelle confirmation</translation>
         </message>
         <message>
             <location line="+6" />
             <source>accept during the game – sending the start again</source>
-            <translation>accepter pendant le jeu – renvoyer le départ</translation>
+            <translation>acceptation pendant la partie – renvoi du démarrage</translation>
         </message>
         <message>
             <location line="+17" />
@@ -492,22 +493,22 @@
         <message>
             <location line="+10" />
             <source>%1 not from the host – ignored</source>
-            <translation>%1 ne provient pas de l'hôte – ignoré</translation>
+            <translation>%1 ne vient pas de l'hôte – ignoré</translation>
         </message>
         <message>
             <location line="+13" />
             <source>the game started</source>
-            <translation>le jeu a commencé</translation>
+            <translation>la partie a commencé</translation>
         </message>
         <message>
             <location line="+6" />
             <source>start ignored: %1 seats</source>
-            <translation>départ ignoré : sièges %1</translation>
+            <translation>démarrage ignoré : %1 places</translation>
         </message>
         <message>
             <location line="+23" />
             <source>The game started without you.</source>
-            <translation>Le jeu a commencé sans toi.</translation>
+            <translation>La partie a commencé sans toi.</translation>
         </message>
         <message>
             <location line="+2" />
@@ -522,7 +523,7 @@
         <message>
             <location line="+12" />
             <source>Connected to the host again.</source>
-            <translation>Connecté à nouveau à l'hôte.</translation>
+            <translation>De nouveau connecté à l'hôte.</translation>
         </message>
         <message>
             <location line="+6" />
@@ -542,7 +543,7 @@
         <message>
             <location line="+49" />
             <source>lost the connection</source>
-            <translation>perdu la connexion</translation>
+            <translation>a perdu la connexion</translation>
         </message>
         <message>
             <location line="+21" />
@@ -552,82 +553,82 @@
         <message>
             <location line="+8" />
             <source>%1 %2 – a bot plays on.</source>
-            <translation>%1%2– un bot continue de jouer.</translation>
+            <translation>%1 %2 – un bot prend le relais.</translation>
         </message>
         <message>
             <location line="+38" />
             <source>%1 joined and takes over from the bot.</source>
-            <translation>%1 a rejoint et prend le relais du bot.</translation>
+            <translation>%1 a rejoint la partie et remplace le bot.</translation>
         </message>
         <message>
             <location line="+37" />
             <source>start pressed</source>
-            <translation>démarrer appuyé</translation>
+            <translation>démarrage demandé</translation>
         </message>
         <message>
             <location line="+3" />
             <source>%1 has not joined (yet) – a bot keeps the seat</source>
-            <translation>%1 n'a pas (encore) rejoint – un bot garde le siège</translation>
+            <translation>%1 n'a pas (encore) rejoint – un bot garde la place</translation>
         </message>
         <message>
             <location line="+87" />
             <source>seq %1, hash %2</source>
-            <translation>séquence%1, hachage %2</translation>
+            <translation>seq %1, hash %2</translation>
         </message>
         <message>
             <location line="+47" />
             <source>You closed the table.</source>
-            <translation>Vous avez fermé la table.</translation>
+            <translation>Tu as fermé la table.</translation>
         </message>
         <message>
             <location line="+5" />
             <source>You left the table.</source>
-            <translation>Vous avez quitté la table.</translation>
+            <translation>Tu as quitté la table.</translation>
         </message>
         <message>
             <location line="+7" />
             <source>table ended: %1</source>
-            <translation>tableau terminé : %1</translation>
+            <translation>table terminée : %1</translation>
         </message>
         <message>
             <location line="+19" />
             <source>%1 – your table</source>
-            <translation>%1 – votre table</translation>
+            <translation>%1 – ta table</translation>
         </message>
         <message>
             <location line="+1" />
             <source>%1 – %2's table</source>
-            <translation>%1 – Tableau de %2</translation>
+            <translation>%1 – table de %2</translation>
         </message>
         <message>
             <location line="+8" />
             <source>You're in! Waiting for the host to start the game</source>
-            <translation>Vous y êtes ! En attente que l'hôte démarre le jeu</translation>
+            <translation>C'est bon, tu es dedans ! En attente du lancement de la partie par l'hôte</translation>
         </message>
         <message>
             <location line="+1" />
             <source>Telling %1 that you join…</source>
-            <translation>Dire à%1que vous rejoignez…</translation>
+            <translation>Annonce à %1 que tu rejoins…</translation>
         </message>
         <message>
             <location line="+7" />
             <source>%1 joined, waiting for %2 more</source>
-            <translation>%1 a rejoint, en attendant%2plus</translation>
+            <translation>%1 présents, en attente de %2 de plus</translation>
         </message>
         <message>
             <location line="+1" />
             <source>Everyone is here – start when you're ready!</source>
-            <translation>Tout le monde est là – commencez quand vous êtes prêt !</translation>
+            <translation>Tout le monde est là – lance la partie quand tu veux !</translation>
         </message>
         <message>
             <location line="+1" />
             <source>Nobody else is coming – the computer fills the seats!</source>
-            <translation>Personne d’autre ne vient – ​​l’ordinateur remplit les sièges !</translation>
+            <translation>Personne d'autre ne vient – l'ordinateur occupe les places !</translation>
         </message>
         <message>
             <location line="+2" />
             <source>Playing</source>
-            <translation>Jouant</translation>
+            <translation>En jeu</translation>
         </message>
         <message>
             <location line="+8" />
@@ -642,7 +643,7 @@
         <message>
             <location line="+2" />
             <source>Invitation received, deciding…</source>
-            <translation>Invitation reçue, décision…</translation>
+            <translation>Invitation reçue, réflexion en cours…</translation>
         </message>
         <message>
             <location line="+1" />
@@ -658,32 +659,32 @@
             <location line="+1" />
             <location line="+52" />
             <source>Joined</source>
-            <translation>Rejoint</translation>
+            <translation>A rejoint</translation>
         </message>
         <message>
             <location line="-51" />
             <source>No answer – bot plays</source>
-            <translation>Pas de réponse – le bot joue</translation>
+            <translation>Pas de réponse – un bot joue</translation>
         </message>
         <message>
             <location line="+0" />
             <source>Declined</source>
-            <translation>Refusé</translation>
+            <translation>A refusé</translation>
         </message>
         <message>
             <location line="+1" />
             <source>Left – bot plays</source>
-            <translation>Gauche – le bot joue</translation>
+            <translation>Parti – un bot joue</translation>
         </message>
         <message>
             <location line="+2" />
             <source>Computer player</source>
-            <translation>Lecteur informatique</translation>
+            <translation>Joueur ordinateur</translation>
         </message>
         <message>
             <location line="+1" />
             <source>Bot until %1 joins</source>
-            <translation>Bot jusqu'à ce que%1rejoigne</translation>
+            <translation>Bot jusqu'à l'arrivée de %1</translation>
         </message>
         <message>
             <location line="+1" />
@@ -693,12 +694,12 @@
         <message>
             <location line="+1" />
             <source>Bot – still connecting to %1</source>
-            <translation>Bot – toujours connecté à %1</translation>
+            <translation>Bot – connexion à %1 en cours</translation>
         </message>
         <message>
             <location line="+43" />
             <source>%1 (you)</source>
-            <translation>%1 (vous)</translation>
+            <translation>%1 (toi)</translation>
         </message>
         <message>
             <location line="+2" />
@@ -729,7 +730,7 @@
             <location line="-137" />
             <location line="+183" />
             <source>Sounds</source>
-            <translation>Des sons</translation>
+            <translation>Sons</translation>
         </message>
         <message>
             <location line="-178" />
@@ -740,32 +741,32 @@
         <message>
             <location line="-227" />
             <source>Show a window when an invitation arrives</source>
-            <translation>Afficher une fenêtre lorsqu'une invitation arrive</translation>
+            <translation>Afficher une fenêtre à l'arrivée d'une invitation</translation>
         </message>
         <message>
             <location line="+7" />
             <source>Without the window, new invitations are counted on the RetroGames button and listed on the page.</source>
-            <translation>Sans la fenêtre, les nouvelles invitations sont comptées sur le bouton RetroGames et répertoriées sur la page.</translation>
+            <translation>Sans la fenêtre, les nouvelles invitations sont comptées sur le bouton RetroGames et listées sur la page.</translation>
         </message>
         <message>
             <location line="+13" />
             <source>Beep when an invitation arrives</source>
-            <translation>Bip lorsqu'une invitation arrive</translation>
+            <translation>Bip à l'arrivée d'une invitation</translation>
         </message>
         <message>
             <location line="+7" />
             <source>Only accept invitations from "My players"</source>
-            <translation>N'accepter que les invitations de "Mes joueurs"</translation>
+            <translation>N'accepter que les invitations de « Mes joueurs »</translation>
         </message>
         <message>
             <location line="+3" />
             <source>Invitations from anybody else are declined automatically</source>
-            <translation>Les invitations de toute autre personne sont automatiquement refusées</translation>
+            <translation>Les invitations de toute autre personne sont refusées automatiquement</translation>
         </message>
         <message>
             <location line="+7" />
             <source>Others are declined automatically, the host sees a bot in that seat.</source>
-            <translation>D'autres sont refusés automatiquement, l'hôte voit un bot sur ce siège.</translation>
+            <translation>Les autres sont refusées automatiquement, l'hôte voit un bot à cette place.</translation>
         </message>
         <message>
             <location line="+13" />
@@ -775,17 +776,17 @@
         <message>
             <location line="+6" />
             <source>Show the "Debug…" button on game tables</source>
-            <translation>Afficher le bouton "Debug…" sur les tables de jeu</translation>
+            <translation>Afficher le bouton « Débogage… » sur les tables de jeu</translation>
         </message>
         <message>
             <location line="+3" />
             <source>Opens the debug window of a table: its packets, tunnels and game state</source>
-            <translation>Ouvre la fenêtre de débogage d'une table : ses paquets, tunnels et état du jeu</translation>
+            <translation>Ouvre la fenêtre de débogage d'une table : ses paquets, tunnels et l'état du jeu</translation>
         </message>
         <message>
             <location line="+49" />
             <source>Add the people I play with to "My players" automatically</source>
-            <translation>Ajouter automatiquement les personnes avec qui je joue à "Mes joueurs"</translation>
+            <translation>Ajouter automatiquement à « Mes joueurs » les personnes avec qui je joue</translation>
         </message>
         <message>
             <location line="+46" />
@@ -795,22 +796,22 @@
         <message>
             <location line="+28" />
             <source>All on</source>
-            <translation>Tout sur</translation>
+            <translation>Tout activer</translation>
         </message>
         <message>
             <location line="+7" />
             <source>All off</source>
-            <translation>Tout est éteint</translation>
+            <translation>Tout désactiver</translation>
         </message>
         <message>
             <location line="+48" />
             <source>Card back, card faces and table cloth of the card games (One Card, Hearts, Rummy, Poker).</source>
-            <translation>Dos de cartes, faces de cartes et nappe des jeux de cartes (One Card, Hearts, Rummy, Poker).</translation>
+            <translation>Dos des cartes, faces des cartes et tapis des jeux de cartes (One Card, Dame de pique, Rami, Poker).</translation>
         </message>
         <message>
             <location line="+15" />
             <source>Card appearance…</source>
-            <translation>Apparition de la carte…</translation>
+            <translation>Apparence des cartes…</translation>
         </message>
     </context>
     <context>
@@ -818,37 +819,37 @@
         <message>
             <location filename="../gui/GameTableDebugDialog.ui" line="+14" />
             <source>Table debug</source>
-            <translation>Débogage des tables</translation>
+            <translation>Débogage de la table</translation>
         </message>
         <message>
             <location line="+29" />
             <source>Game:</source>
-            <translation>Jeu :</translation>
+            <translation>Jeu :</translation>
         </message>
         <message>
             <location line="+17" />
             <source>Table:</source>
-            <translation>Tableau :</translation>
+            <translation>Table :</translation>
         </message>
         <message>
             <location line="+17" />
             <source>We are:</source>
-            <translation>Nous sommes :</translation>
+            <translation>Nous sommes :</translation>
         </message>
         <message>
             <location line="+17" />
             <source>State:</source>
-            <translation>État:</translation>
+            <translation>État :</translation>
         </message>
         <message>
             <location line="+3" />
             <source>Sequence number of the last state this seat shows and the hash of the part of it every seat sees. Seats at the same sequence number must show the same hash; a different hash means the tables are out of sync.</source>
-            <translation>Numéro de séquence du dernier état affiché par ce siège et hachage de la partie que chaque siège voit. Les sièges portant le même numéro de séquence doivent afficher le même hachage ; un hachage différent signifie que les tables ne sont pas synchronisées.</translation>
+            <translation>Numéro de séquence du dernier état affiché par cette place et hash de la partie de cet état que voient toutes les places. Les places au même numéro de séquence doivent afficher le même hash ; un hash différent signifie que les tables sont désynchronisées.</translation>
         </message>
         <message>
             <location line="+13" />
             <source>font-weight: 600;</source>
-            <translation>poids de la police : 600 ;</translation>
+            <translation>font-weight: 600;</translation>
         </message>
         <message>
             <location line="+26" />
@@ -858,12 +859,12 @@
         <message>
             <location line="+26" />
             <source>Only problems</source>
-            <translation>Seuls les problèmes</translation>
+            <translation>Problèmes uniquement</translation>
         </message>
         <message>
             <location line="+7" />
             <source>Show a line for every state this seat received (seq and hash)</source>
-            <translation>Afficher une ligne pour chaque état reçu par ce siège (séquence et hachage)</translation>
+            <translation>Afficher une ligne pour chaque état reçu par cette place (seq et hash)</translation>
         </message>
         <message>
             <location line="+3" />
@@ -889,7 +890,7 @@
             <location line="+5" />
             <location line="+122" />
             <source>Tunnel</source>
-            <translation>Tunnels</translation>
+            <translation>Tunnel</translation>
         </message>
         <message>
             <location line="-117" />
@@ -904,7 +905,7 @@
         <message>
             <location line="+5" />
             <source>Note</source>
-            <translation>Remarque</translation>
+            <translation>Note</translation>
         </message>
         <message>
             <location line="+9" />
@@ -916,17 +917,17 @@
         <message>
             <location line="-72" />
             <source>The last state the host sent to this seat (for the host: the state of its own seat). Own cards and legal moves are only in the state of their seat, so they are not part of the hash.</source>
-            <translation>Le dernier état envoyé par l'hôte à ce siège (pour l'hôte : l'état de son propre siège). Les propres cartes et les coups légaux sont uniquement dans l'état de leur siège, ils ne font donc pas partie du hachage.</translation>
+            <translation>Le dernier état que l'hôte a envoyé à cette place (pour l'hôte : l'état de sa propre place). Les cartes propres et les coups autorisés ne figurent que dans l'état de leur place, ils ne font donc pas partie du hash.</translation>
         </message>
         <message>
             <location line="+21" />
             <source>Seats</source>
-            <translation>Sièges</translation>
+            <translation>Places</translation>
         </message>
         <message>
             <location line="+31" />
             <source>Seat</source>
-            <translation>Siège</translation>
+            <translation>Place</translation>
         </message>
         <message>
             <location line="+5" />
@@ -936,7 +937,7 @@
         <message>
             <location line="+5" />
             <source>Kind</source>
-            <translation>Genre</translation>
+            <translation>Type</translation>
         </message>
         <message>
             <location line="+5" />
@@ -946,7 +947,7 @@
         <message>
             <location line="+15" />
             <source>Tunnel status</source>
-            <translation>Statut des tunnels</translation>
+            <translation>Statut du tunnel</translation>
         </message>
         <message>
             <location line="+5" />
@@ -956,17 +957,17 @@
         <message>
             <location line="+17" />
             <source>Copy the state shown in the State tab</source>
-            <translation>Copiez l'état affiché dans l'onglet État</translation>
+            <translation>Copier l'état affiché dans l'onglet État</translation>
         </message>
         <message>
             <location line="+3" />
             <source>Copy state</source>
-            <translation>État de copie</translation>
+            <translation>Copier l'état</translation>
         </message>
         <message>
             <location line="+7" />
             <source>Copy game, table, seats, state and events, e.g. to send them to a developer</source>
-            <translation>Copiez le jeu, la table, les sièges, l'état et les événements, par ex. les envoyer à un développeur</translation>
+            <translation>Copier jeu, table, places, état et événements, par ex. pour les envoyer à un développeur</translation>
         </message>
         <message>
             <location line="+3" />
@@ -976,7 +977,7 @@
         <message>
             <location line="+7" />
             <source>Save the report to a text file</source>
-            <translation>Enregistrez le rapport dans un fichier texte</translation>
+            <translation>Enregistrer le rapport dans un fichier texte</translation>
         </message>
         <message>
             <location line="+3" />
@@ -996,12 +997,12 @@
         <message>
             <location line="+113" />
             <source>%1 (%2, protocol %3)</source>
-            <translation>%1 (%2, protocole%3)</translation>
+            <translation>%1 (%2, protocole %3)</translation>
         </message>
         <message>
             <location line="+6" />
             <source>seat %1</source>
-            <translation>siège %1</translation>
+            <translation>place %1</translation>
         </message>
         <message>
             <location line="+2" />
@@ -1011,27 +1012,27 @@
         <message>
             <location line="+1" />
             <source>guest of %1 as %2, %3</source>
-            <translation>invité de%1sous le nom de%2, %3</translation>
+            <translation>invité de %1 en tant que %2, %3</translation>
         </message>
         <message>
             <location line="+4" />
             <source> – tunnel to the host %1: %2</source>
-            <translation>– tunnel vers l'hôte%1: %2</translation>
+            <translation> – tunnel vers l'hôte %1 : %2</translation>
         </message>
         <message>
             <location line="+9" />
             <source>no game state yet</source>
-            <translation>pas encore d'état du jeu</translation>
+            <translation>pas encore d'état de jeu</translation>
         </message>
         <message>
             <location line="+1" />
             <source>seq %1 · hash %2</source>
-            <translation>séquence%1· hachage %2</translation>
+            <translation>seq %1 · hash %2</translation>
         </message>
         <message>
             <location line="+19" />
             <source>No game state yet: the game has not started, or this seat has not received a state from the host.</source>
-            <translation>Aucun état de jeu pour l'instant : le jeu n'a pas démarré ou ce siège n'a pas reçu d'état de l'hôte.</translation>
+            <translation>Pas encore d'état de jeu : la partie n'a pas commencé, ou cette place n'a pas encore reçu d'état de l'hôte.</translation>
         </message>
         <message>
             <location line="+14" />
@@ -1041,7 +1042,7 @@
         <message>
             <location line="+11" />
             <source>yes</source>
-            <translation>Oui</translation>
+            <translation>oui</translation>
         </message>
         <message>
             <location line="+0" />
@@ -1051,42 +1052,42 @@
         <message>
             <location line="+11" />
             <source>Created: %1</source>
-            <translation>Créé : %1</translation>
+            <translation>Créée : %1</translation>
         </message>
         <message>
             <location line="+1" />
             <source>Game: %1</source>
-            <translation>Jeu : %1</translation>
+            <translation>Jeu : %1</translation>
         </message>
         <message>
             <location line="+1" />
             <source>Table: %1</source>
-            <translation>Tableau : %1</translation>
+            <translation>Table : %1</translation>
         </message>
         <message>
             <location line="+1" />
             <source>We are: %1</source>
-            <translation>Nous sommes : %1</translation>
+            <translation>Nous sommes : %1</translation>
         </message>
         <message>
             <location line="+1" />
             <source>State: %1</source>
-            <translation>État : %1</translation>
+            <translation>État : %1</translation>
         </message>
         <message>
             <location line="+1" />
             <source>Seats:</source>
-            <translation>Sièges :</translation>
+            <translation>Places :</translation>
         </message>
         <message>
             <location line="+7" />
             <source>State (as shown by this seat):</source>
-            <translation>État (comme indiqué par ce siège) :</translation>
+            <translation>État (tel qu'affiché par cette place) :</translation>
         </message>
         <message>
             <location line="+1" />
             <source>Events:</source>
-            <translation>Événements :</translation>
+            <translation>Événements :</translation>
         </message>
         <message>
             <location line="+14" />
@@ -1110,7 +1111,7 @@
             <location filename="../gui/GameWindow.ui" line="+20" />
             <location line="+24" />
             <source>RetroGames</source>
-            <translation>Jeux rétro</translation>
+            <translation>RetroGames</translation>
         </message>
         <message>
             <location line="+148" />
@@ -1125,7 +1126,7 @@
         <message>
             <location line="+52" />
             <source>Seat</source>
-            <translation>Siège</translation>
+            <translation>Place</translation>
         </message>
         <message>
             <location line="+5" />
@@ -1140,22 +1141,22 @@
         <message>
             <location line="+8" />
             <source>Seats that are still empty when the game starts are played by the computer.</source>
-            <translation>Les sièges encore vides au début du jeu sont occupés par l'ordinateur.</translation>
+            <translation>Les places encore vides au début de la partie sont jouées par l'ordinateur.</translation>
         </message>
         <message>
             <location line="+37" />
             <source>Start game</source>
-            <translation>Commencer le jeu</translation>
+            <translation>Lancer la partie</translation>
         </message>
         <message>
             <location line="+91" />
             <source>State, sequence number and state hash of this table, its seats and every message of the table. Players looking at the same sequence number must see the same hash.</source>
-            <translation>État, numéro de séquence et hachage d'état de cette table, ses sièges et chaque message de la table. Les joueurs regardant le même numéro de séquence doivent voir le même hachage.</translation>
+            <translation>État, numéro de séquence et hash d'état de cette table, de ses places et de chaque message de la table. Les joueurs qui voient le même numéro de séquence doivent voir le même hash.</translation>
         </message>
         <message>
             <location line="+3" />
             <source>Debug…</source>
-            <translation>Déboguer…</translation>
+            <translation>Débogage…</translation>
         </message>
         <message>
             <location line="+7" />
@@ -1179,22 +1180,22 @@
         <message>
             <location filename="../games/hearts/HeartsModule.cpp" line="+41" />
             <source>Hearts</source>
-            <translation>Coeurs</translation>
+            <translation>Dame de pique</translation>
         </message>
         <message>
             <location line="+3" />
             <source>The classic trick-taking card game for 4 players. Pass three cards, avoid hearts and the queen of spades – or take them all and shoot the moon! Lowest score wins.</source>
-            <translation>Le jeu de cartes classique pour 4 joueurs. Passez trois cartes, évitez les cœurs et la dame de pique – ou prenez-les toutes et tirez sur la lune ! Le score le plus bas l'emporte.</translation>
+            <translation>Le jeu de plis classique pour 4 joueurs. Passe trois cartes, évite les cœurs et la dame de pique – ou prends-les tous et fais le grand chelem ! Le score le plus bas gagne.</translation>
         </message>
         <message>
             <location filename="../games/hearts/HeartsProtocol.cpp" line="+164" />
             <source>clubs</source>
-            <translation>clubs</translation>
+            <translation>trèfle</translation>
         </message>
         <message>
             <location line="+1" />
             <source>diamonds</source>
-            <translation>diamants</translation>
+            <translation>carreau</translation>
         </message>
         <message>
             <location line="+1" />
@@ -1204,37 +1205,37 @@
         <message>
             <location line="+1" />
             <source>hearts</source>
-            <translation>coeurs</translation>
+            <translation>cœur</translation>
         </message>
         <message>
             <location line="+16" />
             <source>Pass 3 cards to the left</source>
-            <translation>Passez 3 cartes vers la gauche</translation>
+            <translation>Passe 3 cartes à gauche</translation>
         </message>
         <message>
             <location line="+1" />
             <source>Pass 3 cards to the right</source>
-            <translation>Passez 3 cartes vers la droite</translation>
+            <translation>Passe 3 cartes à droite</translation>
         </message>
         <message>
             <location line="+1" />
             <source>Pass 3 cards across</source>
-            <translation>Passez 3 cartes à travers</translation>
+            <translation>Passe 3 cartes en face</translation>
         </message>
         <message>
             <location line="+2" />
             <source>No passing this hand</source>
-            <translation>Pas de passage de cette main</translation>
+            <translation>Pas d'échange pour cette donne</translation>
         </message>
         <message>
             <location line="+6" />
             <source>You</source>
-            <translation>Vous</translation>
+            <translation>Toi</translation>
         </message>
         <message>
             <location line="+5" />
             <source>Hand %1 – %2.</source>
-            <translation>Main%1–%2.</translation>
+            <translation>Donne %1 – %2.</translation>
         </message>
         <message>
             <location line="+2" />
@@ -1244,27 +1245,27 @@
         <message>
             <location line="+4" />
             <source>Hearts are broken!</source>
-            <translation>Les cœurs sont brisés !</translation>
+            <translation>Les cœurs sont ouverts !</translation>
         </message>
         <message>
             <location line="+2" />
             <source>%1 took the trick (+%2).</source>
-            <translation>%1 a pris le relais (+%2).</translation>
+            <translation>%1 remporte le pli (+%2).</translation>
         </message>
         <message>
             <location line="+1" />
             <source>%1 took the trick.</source>
-            <translation>%1 a pris le relais.</translation>
+            <translation>%1 remporte le pli.</translation>
         </message>
         <message>
             <location line="+2" />
             <source>%1 shot the moon!</source>
-            <translation>%1 a tiré sur la lune !</translation>
+            <translation>%1 a fait le grand chelem !</translation>
         </message>
         <message>
             <location line="+4" />
             <source>%1 won the game with %2 points!</source>
-            <translation>%1 a gagné la partie avec des points %2 !</translation>
+            <translation>%1 a gagné la partie avec %2 points !</translation>
         </message>
     </context>
     <context>
@@ -1272,37 +1273,37 @@
         <message>
             <location filename="../games/hearts/HeartsTable.ui" line="+14" />
             <source>Hearts</source>
-            <translation>Coeurs</translation>
+            <translation>Dame de pique</translation>
         </message>
         <message>
             <location line="+153" />
             <source>Pass 3 cards</source>
-            <translation>Passez 3 cartes</translation>
+            <translation>Passer 3 cartes</translation>
         </message>
         <message>
             <location line="+63" />
             <source>Hand over</source>
-            <translation>Remettre</translation>
+            <translation>Donne terminée</translation>
         </message>
         <message>
             <location line="+44" />
             <source>Next hand</source>
-            <translation>Main suivante</translation>
+            <translation>Donne suivante</translation>
         </message>
         <message>
             <location line="+112" />
             <source>Appearance…</source>
-            <translation>Apparition…</translation>
+            <translation>Apparence…</translation>
         </message>
         <message>
             <location line="+3" />
             <source>Change card design and table colour</source>
-            <translation>Changer le design de la carte et la couleur du tableau</translation>
+            <translation>Changer le design des cartes et la couleur de la table</translation>
         </message>
         <message>
             <location line="+7" />
             <source>Sound on</source>
-            <translation>Son sur</translation>
+            <translation>Son activé</translation>
         </message>
         <message>
             <location line="+3" />
@@ -1315,17 +1316,17 @@
         <message>
             <location filename="../gui/IncomingInviteDialog.ui" line="+14" />
             <source>Game invitation</source>
-            <translation>Invitation au jeu</translation>
+            <translation>Invitation à jouer</translation>
         </message>
         <message>
             <location line="+45" />
             <source>Someone invites you to play.</source>
-            <translation>Quelqu'un vous invite à jouer.</translation>
+            <translation>Quelqu'un t'invite à jouer.</translation>
         </message>
         <message>
             <location line="+25" />
             <source>The game you are invited to</source>
-            <translation>Le jeu auquel vous êtes invité</translation>
+            <translation>Le jeu auquel tu es invité</translation>
         </message>
         <message>
             <location line="+61" />
@@ -1340,17 +1341,17 @@
         <message>
             <location line="+3" />
             <source>Keep the invitation in the RetroGames page</source>
-            <translation>Conservez l'invitation dans la page RetroGames</translation>
+            <translation>Garder l'invitation dans la page RetroGames</translation>
         </message>
         <message>
             <location line="+20" />
             <source>Decline</source>
-            <translation>Déclin</translation>
+            <translation>Refuser</translation>
         </message>
         <message>
             <location filename="../gui/IncomingInviteDialog.cpp" line="+53" />
             <source>&lt;b&gt;%1&lt;/b&gt; invites you to a table of &lt;b&gt;%2&lt;/b&gt;.</source>
-            <translation>&lt;b&gt;%1&lt;/b&gt; vous invite à une table de&lt;b&gt;%2&lt;/b&gt;.</translation>
+            <translation>&lt;b&gt;%1&lt;/b&gt; t'invite à une table de &lt;b&gt;%2&lt;/b&gt;.</translation>
         </message>
         <message>
             <location line="+5" />
@@ -1360,7 +1361,7 @@
         <message>
             <location line="+4" />
             <source>Seats: %1</source>
-            <translation>Sièges : %1</translation>
+            <translation>Places : %1</translation>
         </message>
     </context>
     <context>
@@ -1368,12 +1369,12 @@
         <message>
             <location filename="../games/onecard/OneCardModule.cpp" line="+42" />
             <source>One Card</source>
-            <translation>Une carte</translation>
+            <translation>One Card</translation>
         </message>
         <message>
             <location line="+3" />
             <source>Fast card game for 2 to 4 players. Match the colour or the symbol, hit the next player with Skip, Reverse and Draw cards, and don't forget to call ONE!</source>
-            <translation>Jeu de cartes rapide pour 2 à 4 joueurs. Faites correspondre la couleur ou le symbole, touchez le joueur suivant avec les cartes Skip, Reverse et Draw, et n'oubliez pas d'en appeler UN !</translation>
+            <translation>Jeu de cartes rapide pour 2 à 4 joueurs. Joue la même couleur ou le même symbole, frappe le joueur suivant avec les cartes Passe, Inversion et +2, et n'oublie pas de crier ONE!</translation>
         </message>
         <message>
             <location filename="../games/onecard/OneCardProtocol.cpp" line="+164" />
@@ -1398,47 +1399,47 @@
         <message>
             <location line="+11" />
             <source>%1 Skip</source>
-            <translation>%1 Sauter</translation>
+            <translation>Passe %1</translation>
         </message>
         <message>
             <location line="+1" />
             <source>%1 Reverse</source>
-            <translation>%1 Inverse</translation>
+            <translation>Inversion %1</translation>
         </message>
         <message>
             <location line="+1" />
             <source>%1 Draw Two</source>
-            <translation>%1 tirage au sort deux</translation>
+            <translation>+2 %1</translation>
         </message>
         <message>
             <location line="+1" />
             <source>Wild</source>
-            <translation>Sauvage</translation>
+            <translation>Joker</translation>
         </message>
         <message>
             <location line="+1" />
             <source>Wild Draw Four</source>
-            <translation>Tirage sauvage quatre</translation>
+            <translation>Joker +4</translation>
         </message>
         <message>
             <location line="+8" />
             <source>You</source>
-            <translation>Vous</translation>
+            <translation>Toi</translation>
         </message>
         <message>
             <location line="+5" />
             <source>Round %1 – %2 starts.</source>
-            <translation>Le tour%1–%2commence.</translation>
+            <translation>Manche %1 – %2 commence.</translation>
         </message>
         <message>
             <location line="+3" />
             <source>%1 played %2 → %3.</source>
-            <translation>%1 a joué%2→%3.</translation>
+            <translation>%1 a joué %2 → %3.</translation>
         </message>
         <message>
             <location line="+1" />
             <source>%1 played %2.</source>
-            <translation>%1 a joué à %2.</translation>
+            <translation>%1 a joué %2.</translation>
         </message>
         <message>
             <location line="+2" />
@@ -1448,52 +1449,52 @@
         <message>
             <location line="+1" />
             <source>%1 could not draw, the deck is empty.</source>
-            <translation>%1 n'a pas pu piocher, le jeu est vide.</translation>
+            <translation>%1 n'a pas pu piocher, la pioche est vide.</translation>
         </message>
         <message>
             <location line="+2" />
             <source>%1 passed.</source>
-            <translation>%1 a réussi.</translation>
+            <translation>%1 a passé.</translation>
         </message>
         <message>
             <location line="+2" />
             <source>%1 skipped.</source>
-            <translation>%1 ignoré.</translation>
+            <translation>%1 passe son tour.</translation>
         </message>
         <message>
             <location line="+2" />
             <source>Direction reversed.</source>
-            <translation>Direction inversée.</translation>
+            <translation>Sens inversé.</translation>
         </message>
         <message>
             <location line="+2" />
             <source>%1 drew %2 cards.</source>
-            <translation>%1 a tiré des cartes %2.</translation>
+            <translation>%1 a pioché %2 cartes.</translation>
         </message>
         <message>
             <location line="+2" />
             <source>%1: “ONE!”</source>
-            <translation>%1 : « UN ! »</translation>
+            <translation>%1 : « ONE! »</translation>
         </message>
         <message>
             <location line="+2" />
             <source>%1 caught %2 without ONE!</source>
-            <translation>%1 a attrapé%2sans UN !</translation>
+            <translation>%1 a surpris %2 sans ONE!</translation>
         </message>
         <message>
             <location line="+2" />
             <source>The discard pile was shuffled into the deck.</source>
-            <translation>La pile de défausse a été mélangée dans la pioche.</translation>
+            <translation>La défausse a été mélangée dans la pioche.</translation>
         </message>
         <message>
             <location line="+2" />
             <source>%1 won the round (+%2 points).</source>
-            <translation>%1 a remporté la manche (+ points %2).</translation>
+            <translation>%1 a gagné la manche (+%2 points).</translation>
         </message>
         <message>
             <location line="+2" />
             <source>%1 won the match with %2 points!</source>
-            <translation>%1 a remporté le match avec des points %2 !</translation>
+            <translation>%1 a gagné la partie avec %2 points !</translation>
         </message>
     </context>
     <context>
@@ -1501,7 +1502,7 @@
         <message>
             <location filename="../games/onecard/OneCardColorDialog.ui" line="+14" />
             <source>Choose a colour</source>
-            <translation>Choisissez une couleur</translation>
+            <translation>Choisis une couleur</translation>
         </message>
         <message>
             <location line="+16" />
@@ -1534,17 +1535,17 @@
         <message>
             <location filename="../games/onecard/OneCardTable.ui" line="+14" />
             <source>One Card</source>
-            <translation>Une carte</translation>
+            <translation>One Card</translation>
         </message>
         <message>
             <location line="+182" />
             <source>Round over</source>
-            <translation>Arrondir</translation>
+            <translation>Manche terminée</translation>
         </message>
         <message>
             <location line="+41" />
             <source>Next round</source>
-            <translation>Prochain tour</translation>
+            <translation>Manche suivante</translation>
         </message>
         <message>
             <location line="+60" />
@@ -1559,32 +1560,32 @@
         <message>
             <location line="+52" />
             <source>Keep card</source>
-            <translation>Conserver la carte</translation>
+            <translation>Garder la carte</translation>
         </message>
         <message>
             <location line="+3" />
             <source>Keep the card you drew and end your turn</source>
-            <translation>Gardez la carte que vous avez piochée et terminez votre tour</translation>
+            <translation>Garder la carte piochée et finir ton tour</translation>
         </message>
         <message>
             <location line="+7" />
             <source>Draw</source>
-            <translation>Dessiner</translation>
+            <translation>Piocher</translation>
         </message>
         <message>
             <location line="+3" />
             <source>Draw a card (or click the deck)</source>
-            <translation>Piochez une carte (ou cliquez sur le jeu)</translation>
+            <translation>Piocher une carte (ou clique sur la pioche)</translation>
         </message>
         <message>
             <location line="+13" />
             <source>ONE!</source>
-            <translation>UN!</translation>
+            <translation>ONE!</translation>
         </message>
         <message>
             <location line="+3" />
             <source>Call ONE before or right after playing your second-to-last card</source>
-            <translation>Appelez ONE avant ou juste après avoir joué votre avant-dernière carte</translation>
+            <translation>Crie ONE avant ou juste après avoir joué ton avant-dernière carte</translation>
         </message>
     </context>
     <context>
@@ -1613,12 +1614,12 @@
         <message>
             <location filename="../games/poker/PokerModule.cpp" line="+41" />
             <source>Texas Hold'em Poker</source>
-            <translation>Poker Texas Hold'em</translation>
+            <translation>Texas Hold'em Poker</translation>
         </message>
         <message>
             <location line="+3" />
             <source>No-limit Texas Hold'em tournament for 2 to 10 players, with a table in the style of PokerTH. Everybody starts with 5,000 chips, the blinds go up every 10 hands – the last player with chips wins.</source>
-            <translation>Tournoi No-limit Texas Hold'em pour 2 à 10 joueurs, avec une table dans le style de PokerTH. Tout le monde commence avec 5 000 jetons, les blinds augmentent toutes les 10 mains – le dernier joueur avec des jetons gagne.</translation>
+            <translation>Tournoi de Texas Hold'em No-Limit pour 2 à 10 joueurs, avec une table dans le style de PokerTH. Chacun commence avec 5 000 jetons, les blindes augmentent toutes les 10 mains – le dernier joueur avec des jetons gagne.</translation>
         </message>
         <message>
             <location filename="../games/poker/PokerProtocol.cpp" line="+224" />
@@ -1633,7 +1634,7 @@
         <message>
             <location line="+1" />
             <source>Two Pair</source>
-            <translation>Deux paires</translation>
+            <translation>Double paire</translation>
         </message>
         <message>
             <location line="+1" />
@@ -1643,17 +1644,17 @@
         <message>
             <location line="+1" />
             <source>Straight</source>
-            <translation>Droit</translation>
+            <translation>Quinte</translation>
         </message>
         <message>
             <location line="+1" />
             <source>Flush</source>
-            <translation>Rincer</translation>
+            <translation>Couleur</translation>
         </message>
         <message>
             <location line="+1" />
             <source>Full House</source>
-            <translation>Salle comble</translation>
+            <translation>Full</translation>
         </message>
         <message>
             <location line="+1" />
@@ -1663,142 +1664,142 @@
         <message>
             <location line="+1" />
             <source>Royal Flush</source>
-            <translation>Quinte Flush Royale</translation>
+            <translation>Quinte flush royale</translation>
         </message>
         <message>
             <location line="+0" />
             <source>Straight Flush</source>
-            <translation>Chasse d'eau droite</translation>
+            <translation>Quinte flush</translation>
         </message>
         <message>
             <location line="+8" />
             <source>Blind %1</source>
-            <translation>Store %1</translation>
+            <translation>Blinde %1</translation>
         </message>
         <message>
             <location line="+1" />
             <source>Fold</source>
-            <translation>Plier</translation>
+            <translation>Se coucher</translation>
         </message>
         <message>
             <location line="+1" />
             <source>Check</source>
-            <translation>Vérifiez</translation>
+            <translation>Parole</translation>
         </message>
         <message>
             <location line="+1" />
             <source>Call</source>
-            <translation>Appeler</translation>
+            <translation>Suivre</translation>
         </message>
         <message>
             <location line="+1" />
             <source>Raise %1</source>
-            <translation>Augmenter %1</translation>
+            <translation>Relance %1</translation>
         </message>
         <message>
             <location line="+1" />
             <source>All-In</source>
-            <translation>Tout-en-un</translation>
+            <translation>Tapis</translation>
         </message>
         <message>
             <location line="+8" />
             <source>You</source>
-            <translation>Vous</translation>
+            <translation>Toi</translation>
         </message>
         <message>
             <location line="+6" />
             <source>— Hand %1 — You deal.</source>
-            <translation>— Main%1— Vous faites affaire.</translation>
+            <translation>— Main %1 — Tu distribues.</translation>
         </message>
         <message>
             <location line="+1" />
             <source>— Hand %1 — %2 deals.</source>
-            <translation>— Main%1— Offres %2.</translation>
+            <translation>— Main %1 — %2 distribue.</translation>
         </message>
         <message>
             <location line="+1" />
             <source>Blinds go up: %1 / %2.</source>
-            <translation>Les stores montent :%1/%2.</translation>
+            <translation>Les blindes augmentent : %1 / %2.</translation>
         </message>
         <message>
             <location line="+1" />
             <source>%1 posts the blind (%2).</source>
-            <translation>%1 affiche le store (%2).</translation>
+            <translation>%1 paie la blinde (%2).</translation>
         </message>
         <message>
             <location line="+1" />
             <source>%1 folds.</source>
-            <translation>%1 se plie.</translation>
+            <translation>%1 se couche.</translation>
         </message>
         <message>
             <location line="+1" />
             <source>%1 checks.</source>
-            <translation>Vérifications %1.</translation>
+            <translation>%1 checke.</translation>
         </message>
         <message>
             <location line="+1" />
             <source>%1 calls %2.</source>
-            <translation>%1 appelle%2.</translation>
+            <translation>%1 suit %2.</translation>
         </message>
         <message>
             <location line="+1" />
             <source>%1 raises to %2.</source>
-            <translation>%1 relance à%2.</translation>
+            <translation>%1 relance à %2.</translation>
         </message>
         <message>
             <location line="+1" />
             <source>%1 is all-in (%2).</source>
-            <translation>%1 est tout-en-un (%2).</translation>
+            <translation>%1 fait tapis (%2).</translation>
         </message>
         <message>
             <location line="+1" />
             <source>Flop: %1 %2 %3</source>
-            <translation>Flop :%1%2 %3</translation>
+            <translation>Flop : %1 %2 %3</translation>
         </message>
         <message>
             <location line="+1" />
             <source>Turn: %1</source>
-            <translation>Tourner : %1</translation>
+            <translation>Turn : %1</translation>
         </message>
         <message>
             <location line="+1" />
             <source>River: %1</source>
-            <translation>Rivière : %1</translation>
+            <translation>River : %1</translation>
         </message>
         <message>
             <location line="+2" />
             <source>%1 shows %2 %3 – %4.</source>
-            <translation>%1 affiche%2%3 –%4.</translation>
+            <translation>%1 montre %2 %3 – %4.</translation>
         </message>
         <message>
             <location line="+1" />
             <source>%1 shows %2 %3.</source>
-            <translation>%1 affiche%2%3 .</translation>
+            <translation>%1 montre %2 %3.</translation>
         </message>
         <message>
             <location line="+2" />
             <source>%1 wins %2.</source>
-            <translation>%1 remporte %2.</translation>
+            <translation>%1 gagne %2.</translation>
         </message>
         <message>
             <location line="+1" />
             <source>%1 wins %2 from side pot %3 with %4.</source>
-            <translation>%1 remporte%2du side pot%3avec %4.</translation>
+            <translation>%1 gagne %2 du pot annexe %3 avec %4.</translation>
         </message>
         <message>
             <location line="+1" />
             <source>%1 wins %2 with %3.</source>
-            <translation>%1 remporte%2avec %3.</translation>
+            <translation>%1 gagne %2 avec %3.</translation>
         </message>
         <message>
             <location line="+1" />
             <source>%1 is out of chips – place %2.</source>
-            <translation>%1 n’a plus de puces – placez %2.</translation>
+            <translation>%1 n'a plus de jetons – place %2.</translation>
         </message>
         <message>
             <location line="+1" />
             <source>%1 won the tournament!</source>
-            <translation>%1 a remporté le tournoi !</translation>
+            <translation>%1 a gagné le tournoi !</translation>
         </message>
     </context>
     <context>
@@ -1811,32 +1812,32 @@
         <message>
             <location line="+21" />
             <source>Table</source>
-            <translation>Tableau</translation>
+            <translation>Table</translation>
         </message>
         <message>
             <location line="+6" />
             <source>Default – seat boxes on a full table cloth</source>
-            <translation>Par défaut – des loges sur une nappe pleine</translation>
+            <translation>Par défaut – cases des joueurs sur tout le tapis</translation>
         </message>
         <message>
             <location line="+7" />
             <source>Classic – oval table with a wooden rail</source>
-            <translation>Classique – table ovale avec rail en bois</translation>
+            <translation>Classique – table ovale avec bordure en bois</translation>
         </message>
         <message>
             <location line="+10" />
             <source>Bet display</source>
-            <translation>Affichage des paris</translation>
+            <translation>Affichage des mises</translation>
         </message>
         <message>
             <location line="+6" />
             <source>Bet inside the player box</source>
-            <translation>Pariez dans la boîte du joueur</translation>
+            <translation>Mise dans la case du joueur</translation>
         </message>
         <message>
             <location line="+7" />
             <source>Bet next to the player box</source>
-            <translation>Pariez à côté de la case du joueur</translation>
+            <translation>Mise à côté de la case du joueur</translation>
         </message>
     </context>
     <context>
@@ -1855,12 +1856,12 @@
         <message>
             <location line="+125" />
             <source>Check/Fold</source>
-            <translation>Vérifier/Plier</translation>
+            <translation>Check/Coucher</translation>
         </message>
         <message>
             <location line="+3" />
             <source>When your turn comes: check if you can, otherwise fold</source>
-            <translation>Quand vient votre tour : vérifiez si vous le pouvez, sinon couchez-vous</translation>
+            <translation>Quand ton tour arrive : checke si possible, sinon couche-toi</translation>
         </message>
         <message>
             <location line="+25" />
@@ -1870,17 +1871,17 @@
         <message>
             <location line="+3" />
             <source>Smallest raise</source>
-            <translation>Plus petite augmentation</translation>
+            <translation>Plus petite relance</translation>
         </message>
         <message>
             <location line="+7" />
             <source>½ Pot</source>
-            <translation>½ marmite</translation>
+            <translation>½ pot</translation>
         </message>
         <message>
             <location line="+3" />
             <source>Raise half the pot</source>
-            <translation>Lever la moitié du pot</translation>
+            <translation>Relancer de la moitié du pot</translation>
         </message>
         <message>
             <location line="+7" />
@@ -1890,47 +1891,47 @@
         <message>
             <location line="+3" />
             <source>Raise the size of the pot</source>
-            <translation>Augmenter la taille du pot</translation>
+            <translation>Relancer du montant du pot</translation>
         </message>
         <message>
             <location line="+39" />
             <source>Fold</source>
-            <translation>Plier</translation>
+            <translation>Se coucher</translation>
         </message>
         <message>
             <location line="+3" />
             <source>Give up this hand</source>
-            <translation>Abandonnez cette main</translation>
+            <translation>Abandonner cette main</translation>
         </message>
         <message>
             <location line="+7" />
             <source>Check</source>
-            <translation>Vérifiez</translation>
+            <translation>Parole</translation>
         </message>
         <message>
             <location line="+3" />
             <source>Check, or call the current bet</source>
-            <translation>Vérifiez ou suivez le pari actuel</translation>
+            <translation>Checker, ou suivre la mise en cours</translation>
         </message>
         <message>
             <location line="+7" />
             <source>Raise</source>
-            <translation>Augmenter</translation>
+            <translation>Relancer</translation>
         </message>
         <message>
             <location line="+3" />
             <source>Bet or raise the amount on the left</source>
-            <translation>Misez ou augmentez le montant à gauche</translation>
+            <translation>Miser ou relancer du montant à gauche</translation>
         </message>
         <message>
             <location line="+7" />
             <source>All-In</source>
-            <translation>Tout-en-un</translation>
+            <translation>Tapis</translation>
         </message>
         <message>
             <location line="+3" />
             <source>Put all your chips in</source>
-            <translation>Mettez tous vos jetons dans</translation>
+            <translation>Mettre tous tes jetons</translation>
         </message>
         <message>
             <location line="+64" />
@@ -1948,7 +1949,7 @@
         <message>
             <location line="-41" />
             <source>Blinds</source>
-            <translation>Stores</translation>
+            <translation>Blindes</translation>
         </message>
         <message>
             <location line="+17" />
@@ -1968,7 +1969,7 @@
         <message>
             <location line="+15" />
             <source>Table…</source>
-            <translation>Tableau…</translation>
+            <translation>Table…</translation>
         </message>
         <message>
             <location line="+3" />
@@ -1983,12 +1984,12 @@
         <message>
             <location line="+3" />
             <source>Card back, card faces and table cloth</source>
-            <translation>Dos de la carte, faces des cartes et nappe</translation>
+            <translation>Dos des cartes, faces des cartes et tapis</translation>
         </message>
         <message>
             <location line="+7" />
             <source>Sound on</source>
-            <translation>Son sur</translation>
+            <translation>Son activé</translation>
         </message>
         <message>
             <location line="+3" />
@@ -2001,12 +2002,12 @@
         <message>
             <location filename="../RetroGamesPlugin.cpp" line="+144" />
             <source>&lt;h3&gt;RetroGames&lt;/h3&gt;&lt;p&gt;Play card and board games with your contacts over encrypted GXS tunnels. Empty seats are filled with computer players.&lt;/p&gt;&lt;p&gt;Games:&lt;/p&gt;&lt;ul&gt;</source>
-            <translation>&lt;h3&gt; RetroGames&lt;/h3&gt;&lt;p&gt; Jouez à des jeux de cartes et de société avec vos contacts via des tunnels GXS cryptés. Les sièges vides sont remplis de joueurs informatiques.&lt;/p&gt;&lt;p&gt; Jeux :&lt;/p&gt;&lt;ul&gt;</translation>
+            <translation>&lt;h3&gt;RetroGames&lt;/h3&gt;&lt;p&gt;Joue à des jeux de cartes et de plateau avec tes contacts via des tunnels GXS chiffrés. Les places vides sont occupées par des joueurs ordinateur.&lt;/p&gt;&lt;p&gt;Jeux :&lt;/p&gt;&lt;ul&gt;</translation>
         </message>
         <message>
             <location line="+7" />
             <source>&lt;p&gt;Version %1.%2.%3 (commit %4)&lt;/p&gt;</source>
-            <translation>&lt;p&gt; Version%1. %2.%3(validation%4) &lt;/p&gt;</translation>
+            <translation>&lt;p&gt;Version %1.%2.%3 (commit %4)&lt;/p&gt;</translation>
         </message>
         <message>
             <location line="+4" />
@@ -2021,17 +2022,17 @@
         <message>
             <location filename="../core/GameTunnelService.cpp" line="+93" />
             <source>no remote identity on this tunnel</source>
-            <translation>pas d'identité distante sur ce tunnel</translation>
+            <translation>aucune identité distante sur ce tunnel</translation>
         </message>
         <message>
             <location line="+1" />
             <source>no own identity on this tunnel</source>
-            <translation>pas d'identité propre sur ce tunnel</translation>
+            <translation>aucune identité propre sur ce tunnel</translation>
         </message>
         <message>
             <location line="+1" />
             <source>the tunnel leads to ourselves</source>
-            <translation>le tunnel mène à nous</translation>
+            <translation>le tunnel mène à nous-mêmes</translation>
         </message>
         <message>
             <location line="+1" />
@@ -2041,27 +2042,27 @@
         <message>
             <location line="+1" />
             <source>the other side is one of our own identities</source>
-            <translation>l'autre côté est l'une de nos propres identités</translation>
+            <translation>l'autre côté est une de nos propres identités</translation>
         </message>
         <message>
             <location line="+1" />
             <source>our side is not one of our identities</source>
-            <translation>notre côté ne fait pas partie de nos identités</translation>
+            <translation>notre côté n'est pas une de nos identités</translation>
         </message>
         <message>
             <location line="+1" />
             <source>the other identity is banned</source>
-            <translation>l'autre identité est interdite</translation>
+            <translation>l'autre identité est bannie</translation>
         </message>
         <message>
             <location line="+14" />
             <source>empty or too big (limit %1 bytes)</source>
-            <translation>vide ou trop grand (limite d'octets %1)</translation>
+            <translation>vide ou trop gros (limite %1 octets)</translation>
         </message>
         <message>
             <location line="+14" />
             <source>not a RetroGames packet, or another protocol version</source>
-            <translation>pas un paquet RetroGames, ou une autre version du protocole</translation>
+            <translation>pas un paquet RetroGames, ou autre version du protocole</translation>
         </message>
         <message>
             <location line="+8" />
@@ -2071,7 +2072,7 @@
         <message>
             <location line="+16" />
             <source>GXS tunnels are not available</source>
-            <translation>Les tunnels GXS ne sont pas disponibles</translation>
+            <translation>les tunnels GXS ne sont pas disponibles</translation>
         </message>
         <message>
             <location line="+4" />
@@ -2081,17 +2082,17 @@
         <message>
             <location line="+5" />
             <source>Could not open a tunnel (error %1)</source>
-            <translation>Impossible d'ouvrir un tunnel (erreur%1)</translation>
+            <translation>Impossible d'ouvrir un tunnel (erreur %1)</translation>
         </message>
         <message>
             <location line="+1" />
             <source>could not open a tunnel (error %1)</source>
-            <translation>impossible d'ouvrir un tunnel (erreur%1)</translation>
+            <translation>impossible d'ouvrir un tunnel (erreur %1)</translation>
         </message>
         <message>
             <location line="+5" />
             <source>tunnel requested: %1</source>
-            <translation>tunnel demandé : %1</translation>
+            <translation>tunnel demandé : %1</translation>
         </message>
         <message>
             <location line="+1" />
@@ -2101,7 +2102,7 @@
         <message>
             <location line="+18" />
             <source>the peer closed its tunnel to us – opening our own</source>
-            <translation>le pair nous a fermé son tunnel – ouvrant le nôtre</translation>
+            <translation>le pair a fermé son tunnel vers nous – ouverture du nôtre</translation>
         </message>
         <message>
             <location line="+13" />
@@ -2116,7 +2117,7 @@
         <message>
             <location line="+6" />
             <source>not sent: RetroShare refused (tunnel unknown)</source>
-            <translation>non envoyé : RetroShare refusé (tunnel inconnu)</translation>
+            <translation>non envoyé : refusé par RetroShare (tunnel inconnu)</translation>
         </message>
         <message>
             <location line="+1" />
@@ -2126,27 +2127,27 @@
         <message>
             <location line="+2" />
             <source>queued until the tunnel can talk (%1)</source>
-            <translation>en file d'attente jusqu'à ce que le tunnel puisse parler (%1)</translation>
+            <translation>en file d'attente jusqu'à ce que le tunnel puisse communiquer (%1)</translation>
         </message>
         <message numerus="yes">
             <location line="+2" />
             <source>%n packet(s) not acknowledged yet</source>
             <translation>
-                <numerusform>Paquet(s)%npas encore reconnu(s)</numerusform>
-                <numerusform>Paquet(s)%npas encore reconnu(s)</numerusform>
+                <numerusform>%n paquet pas encore confirmé</numerusform>
+                <numerusform>%n paquets pas encore confirmés</numerusform>
             </translation>
         </message>
         <message>
             <location line="+22" />
             <source>tunnel not used any more, closing it in 5 minutes</source>
-            <translation>tunnel n'est plus utilisé, le fermant en 5 minutes</translation>
+            <translation>tunnel plus utilisé, fermeture dans 5 minutes</translation>
         </message>
         <message numerus="yes">
             <location line="+17" />
             <source>closing tunnel (%n packet(s) still not acknowledged)</source>
             <translation>
-                <numerusform>fermeture du tunnel (paquet(s)%ntoujours non reconnu)</numerusform>
-                <numerusform>fermeture du tunnel (paquet(s)%ntoujours non reconnu)</numerusform>
+                <numerusform>fermeture du tunnel (%n paquet toujours non confirmé)</numerusform>
+                <numerusform>fermeture du tunnel (%n paquets toujours non confirmés)</numerusform>
             </translation>
         </message>
         <message>
@@ -2167,7 +2168,7 @@
         <message>
             <location line="+1" />
             <source>joined</source>
-            <translation>rejoint</translation>
+            <translation>a rejoint</translation>
         </message>
         <message>
             <location line="+1" />
@@ -2177,13 +2178,13 @@
         <message>
             <location line="+1" />
             <source>left</source>
-            <translation>gauche</translation>
+            <translation>parti</translation>
         </message>
         <message>
             <location line="+1" />
             <location filename="../gui/GameTableDebugDialog.cpp" line="-256" />
             <source>bot</source>
-            <translation>robot</translation>
+            <translation>bot</translation>
         </message>
         <message>
             <location line="+8" />
@@ -2195,13 +2196,13 @@
             <location line="+1" />
             <location filename="../gui/GameTableDebugDialog.cpp" line="+1" />
             <source>playing</source>
-            <translation>jouer</translation>
+            <translation>en jeu</translation>
         </message>
         <message>
             <location line="+1" />
             <location filename="../gui/GameTableDebugDialog.cpp" line="+1" />
             <source>ended</source>
-            <translation>terminé</translation>
+            <translation>terminée</translation>
         </message>
         <message>
             <location line="+7" />
@@ -2212,15 +2213,15 @@
             <location line="+2" />
             <location filename="../gui/GameTableDebugDialog.cpp" line="-12" />
             <source>gone</source>
-            <translation>parti</translation>
+            <translation>disparu</translation>
         </message>
         <message numerus="yes">
             <location line="+3" />
             <location filename="../gui/GameTableDebugDialog.cpp" line="+3" />
             <source>, %n not acknowledged</source>
             <translation>
-                <numerusform>,%nnon reconnu</numerusform>
-                <numerusform>,%nnon reconnu</numerusform>
+                <numerusform>, %n non confirmé</numerusform>
+                <numerusform>, %n non confirmés</numerusform>
             </translation>
         </message>
         <message>
@@ -2231,7 +2232,7 @@
         <message>
             <location line="+1" />
             <source>remote player</source>
-            <translation>lecteur distant</translation>
+            <translation>joueur distant</translation>
         </message>
         <message>
             <location filename="../gui/RetroGamesPage.cpp" line="+76" />
@@ -2246,12 +2247,12 @@
         <message>
             <location line="+1" />
             <source>%1 days ago</source>
-            <translation>%1 il y a jours</translation>
+            <translation>il y a %1 jours</translation>
         </message>
         <message>
             <location line="+68" />
             <source>ID:</source>
-            <translation>Identifiant :</translation>
+            <translation>ID:</translation>
         </message>
         <message>
             <location filename="../games/common/PlayingCards.cpp" line="-606" />
@@ -2286,7 +2287,7 @@
         <message>
             <location line="+1" />
             <source>Large index</source>
-            <translation>Grand indice</translation>
+            <translation>Grand index</translation>
         </message>
         <message>
             <location line="+1" />
@@ -2323,7 +2324,7 @@
             <location line="+87" />
             <location line="+34" />
             <source>RetroGames</source>
-            <translation>Jeux rétro</translation>
+            <translation>RetroGames</translation>
         </message>
         <message>
             <location line="+26" />
@@ -2343,7 +2344,7 @@
         <message>
             <location line="+3" />
             <source>Debug…</source>
-            <translation>Déboguer…</translation>
+            <translation>Débogage…</translation>
         </message>
         <message>
             <location line="+35" />
@@ -2353,17 +2354,17 @@
         <message>
             <location line="+58" />
             <source>New table</source>
-            <translation>Nouveau tableau</translation>
+            <translation>Nouvelle table</translation>
         </message>
         <message>
             <location line="+8" />
             <source>Play as:</source>
-            <translation>Jouez comme :</translation>
+            <translation>Jouer en tant que :</translation>
         </message>
         <message>
             <location line="+19" />
             <source>Tick the players to invite – empty seats are played by the computer:</source>
-            <translation>Cochez les joueurs à inviter – les sièges vides sont joués par l'ordinateur :</translation>
+            <translation>Coche les joueurs à inviter – les places vides sont jouées par l'ordinateur :</translation>
         </message>
         <message>
             <location line="+17" />
@@ -2380,12 +2381,12 @@
         <message>
             <location line="-119" />
             <source>&lt;p align="center"&gt;&lt;b&gt;No players yet&lt;/b&gt;&lt;br/&gt;Everyone you play with is added here automatically.&lt;br/&gt;Add more from &lt;i&gt;All identities&lt;/i&gt; or paste an identity ID below.&lt;/p&gt;</source>
-            <translation>&lt;p align="center"&gt;&lt;b&gt;Aucun joueur pour l'instant&lt;/b&gt;&lt;br/&gt; Tous ceux avec qui vous jouez sont ajoutés ici automatiquement.&lt;br/&gt;Ajoutez plus de&lt;i&gt;Toutes les identités&lt;/i&gt;ou collez un identifiant ci-dessous. &lt;/p&gt;</translation>
+            <translation>&lt;p align="center"&gt;&lt;b&gt;Pas encore de joueurs&lt;/b&gt;&lt;br/&gt;Toutes les personnes avec qui tu joues sont ajoutées ici automatiquement.&lt;br/&gt;Ajoutes-en d'autres depuis &lt;i&gt;Toutes les identités&lt;/i&gt; ou colle un ID d'identité ci-dessous.&lt;/p&gt;</translation>
         </message>
         <message>
             <location line="+18" />
             <source>Paste an identity ID to add a player…</source>
-            <translation>Collez un identifiant pour ajouter un joueur…</translation>
+            <translation>Colle un ID d'identité pour ajouter un joueur…</translation>
         </message>
         <message>
             <location line="+10" />
@@ -2395,12 +2396,12 @@
         <message>
             <location line="+7" />
             <source>Remove</source>
-            <translation>Supprimer</translation>
+            <translation>Retirer</translation>
         </message>
         <message>
             <location line="+3" />
             <source>Remove the selected player from this list</source>
-            <translation>Supprimer le joueur sélectionné de cette liste</translation>
+            <translation>Retirer de cette liste le joueur sélectionné</translation>
         </message>
         <message>
             <location line="+10" />
@@ -2410,7 +2411,7 @@
         <message>
             <location line="+20" />
             <source>Search by name or ID…</source>
-            <translation>Recherche par nom ou identifiant…</translation>
+            <translation>Rechercher par nom ou ID…</translation>
         </message>
         <message>
             <location line="+10" />
@@ -2431,17 +2432,17 @@
         <message>
             <location line="+25" />
             <source>Seats:</source>
-            <translation>Sièges :</translation>
+            <translation>Places :</translation>
         </message>
         <message>
             <location line="+46" />
             <source>Play against the computer – all other seats are played by bots</source>
-            <translation>Jouez contre l'ordinateur – tous les autres sièges sont joués par des robots</translation>
+            <translation>Jouer contre l'ordinateur – toutes les autres places sont jouées par des bots</translation>
         </message>
         <message>
             <location line="+39" />
             <source>Create table and invite</source>
-            <translation>Créer une table et inviter</translation>
+            <translation>Créer la table et inviter</translation>
         </message>
         <message>
             <location line="+40" />
@@ -2463,7 +2464,7 @@
         <message>
             <location line="-26" />
             <source>Received</source>
-            <translation>Reçu</translation>
+            <translation>Reçue</translation>
         </message>
         <message>
             <location line="+5" />
@@ -2474,7 +2475,7 @@
         <message>
             <location line="-25" />
             <source>My tables</source>
-            <translation>Mes tableaux</translation>
+            <translation>Mes tables</translation>
         </message>
         <message>
             <location line="+15" />
@@ -2490,40 +2491,40 @@
             <location filename="../gui/RetroGamesPage.cpp" line="-432" />
             <location line="+75" />
             <source>GXS tunnels not ready yet</source>
-            <translation>Les tunnels GXS ne sont pas encore prêts</translation>
+            <translation>Tunnels GXS pas encore prêts</translation>
         </message>
         <message>
             <location line="-32" />
             <source>%1 players</source>
-            <translation>Joueurs %1</translation>
+            <translation>%1 joueurs</translation>
         </message>
         <message>
             <location line="+1" />
             <source>%1 to %2 players</source>
-            <translation>Joueurs%1vers %2</translation>
+            <translation>%1 à %2 joueurs</translation>
         </message>
         <message numerus="yes">
             <location line="+44" />
             <source>%n game(s)</source>
             <translation>
-                <numerusform>Jeu(s) %n</numerusform>
-                <numerusform>Jeu(s) %n</numerusform>
+                <numerusform>%n partie</numerusform>
+                <numerusform>%n parties</numerusform>
             </translation>
         </message>
         <message>
             <location line="+0" />
             <source>last played %1</source>
-            <translation>dernière lecture %1</translation>
+            <translation>dernière partie %1</translation>
         </message>
         <message>
             <location line="+2" />
             <source>Added %1 · no games yet</source>
-            <translation>Ajouté%1· aucun jeu pour l'instant</translation>
+            <translation>Ajouté %1 · pas encore de parties</translation>
         </message>
         <message>
             <location line="+2" />
             <source>In your players</source>
-            <translation>Dans vos joueurs</translation>
+            <translation>Dans tes joueurs</translation>
         </message>
         <message>
             <location line="+8" />
@@ -2543,7 +2544,7 @@
         <message>
             <location line="+1" />
             <source>Contact</source>
-            <translation>Contacter</translation>
+            <translation>Contact</translation>
         </message>
         <message>
             <location line="+0" />
@@ -2560,17 +2561,17 @@
         <message>
             <location line="-9" />
             <source>Paste the identity ID (32 hexadecimal characters) of the player to add.</source>
-            <translation>Collez l'identifiant (32 caractères hexadécimaux) du joueur à ajouter.</translation>
+            <translation>Colle l'ID d'identité (32 caractères hexadécimaux) du joueur à ajouter.</translation>
         </message>
         <message>
             <location line="+5" />
             <source>That is one of your own identities.</source>
-            <translation>C'est l'une de vos propres identités.</translation>
+            <translation>C'est une de tes propres identités.</translation>
         </message>
         <message>
             <location line="+4" />
             <source>This player is already in your list.</source>
-            <translation>Ce joueur est déjà dans votre liste.</translation>
+            <translation>Ce joueur est déjà dans ta liste.</translation>
         </message>
         <message>
             <location line="+16" />
@@ -2585,40 +2586,40 @@
         <message>
             <location line="+2" />
             <source>Remove from my players</source>
-            <translation>Supprimer de mes lecteurs</translation>
+            <translation>Retirer de mes joueurs</translation>
         </message>
         <message>
             <location line="+4" />
             <source>Copy identity ID</source>
-            <translation>Copier l'identifiant d'identité</translation>
+            <translation>Copier l'ID d'identité</translation>
         </message>
         <message>
             <location line="+20" />
             <source>&lt;span style='color:#c0392b'&gt;%1 has at most %2 players.&lt;/span&gt;</source>
-            <translation>&lt;span style='color:#c0392b'&gt;%1possède au maximum des lecteurs %2. &lt;/span&gt;</translation>
+            <translation>&lt;span style='color:#c0392b'&gt;%1 accepte au maximum %2 joueurs.&lt;/span&gt;</translation>
         </message>
         <message>
             <location line="+32" />
             <source>&lt;span style='color:gray'&gt;Nobody invited yet – click players above to invite them.&lt;/span&gt;</source>
-            <translation>&lt;span style='color:gray'&gt; Personne n'a encore été invité – cliquez sur les joueurs ci-dessus pour les inviter. &lt;/span&gt;</translation>
+            <translation>&lt;span style='color:gray'&gt;Personne n'est encore invité – clique sur des joueurs ci-dessus pour les inviter.&lt;/span&gt;</translation>
         </message>
         <message>
             <location line="+5" />
             <source>&lt;b&gt;Invited:&lt;/b&gt; %1</source>
-            <translation>&lt;b&gt; Invité :&lt;/b&gt;%1</translation>
+            <translation>&lt;b&gt;Invités :&lt;/b&gt; %1</translation>
         </message>
         <message numerus="yes">
             <location line="+87" />
             <source>You + %n invited</source>
             <translation>
-                <numerusform>Vous +%ninvité</numerusform>
-                <numerusform>Vous +%ninvité</numerusform>
+                <numerusform>Toi + %n invité</numerusform>
+                <numerusform>Toi + %n invités</numerusform>
             </translation>
         </message>
         <message>
             <location line="+5" />
             <source>You + %1 invited + %2 computer</source>
-            <translation>Vous +%1invité + ordinateur %2</translation>
+            <translation>Toi + %1 invité(s) + %2 ordinateur</translation>
         </message>
         <message>
             <location line="+46" />
@@ -2628,12 +2629,12 @@
         <message>
             <location line="+1" />
             <source>Join the table</source>
-            <translation>Rejoignez la table</translation>
+            <translation>Rejoindre la table</translation>
         </message>
         <message>
             <location line="+2" />
             <source>Decline</source>
-            <translation>Déclin</translation>
+            <translation>Refuser</translation>
         </message>
         <message>
             <location line="+5" />
@@ -2648,7 +2649,7 @@
         <message>
             <location line="+2" />
             <source>Leave</source>
-            <translation>Partir</translation>
+            <translation>Quitter</translation>
         </message>
         <message>
             <location line="+16" />
@@ -2666,67 +2667,67 @@
         <message>
             <location line="+3" />
             <source>Classic Rummy for 2 to 4 players. Draw, build sets and runs, lay off on any meld on the table and be the first to empty your hand – go out in one turn for a double-scoring "Rummy!"</source>
-            <translation>Rami classique pour 2 à 4 joueurs. Dessinez, construisez des ensembles et des courses, abandonnez n'importe quelle combinaison sur la table et soyez le premier à vider votre main – sortez en un tour pour un « Rami » à double score !</translation>
+            <translation>Le rami classique pour 2 à 4 joueurs. Pioche, forme des séries et des suites, complète n'importe quelle combinaison sur la table et sois le premier à vider ta main – pose tout en un seul tour pour un « Rami ! » qui compte double</translation>
         </message>
         <message>
             <location filename="../games/rummy/RummyProtocol.cpp" line="+174" />
             <source>You</source>
-            <translation>Vous</translation>
+            <translation>Toi</translation>
         </message>
         <message>
             <location line="+4" />
             <source>Round %1 – %2 starts.</source>
-            <translation>Le tour%1–%2commence.</translation>
+            <translation>Manche %1 – %2 commence.</translation>
         </message>
         <message>
             <location line="+1" />
             <source>%1 drew from the deck.</source>
-            <translation>%1 a tiré du jeu.</translation>
+            <translation>%1 a pioché dans la pioche.</translation>
         </message>
         <message>
             <location line="+1" />
             <source>%1 took %2 from the discard pile.</source>
-            <translation>%1 a pris%2de la pile de défausse.</translation>
+            <translation>%1 a pris %2 dans la défausse.</translation>
         </message>
         <message>
             <location line="+1" />
             <source>%1 put down a meld.</source>
-            <translation>%1 a déposé une fusion.</translation>
+            <translation>%1 a posé une combinaison.</translation>
         </message>
         <message>
             <location line="+1" />
             <source>%1 laid off %2.</source>
-            <translation>%1 licencié%2.</translation>
+            <translation>%1 a complété avec %2.</translation>
         </message>
         <message>
             <location line="+1" />
             <source>%1 discarded %2.</source>
-            <translation>%1 a rejeté%2.</translation>
+            <translation>%1 a défaussé %2.</translation>
         </message>
         <message>
             <location line="+1" />
             <source>The discard pile was shuffled into the deck.</source>
-            <translation>La pile de défausse a été mélangée dans la pioche.</translation>
+            <translation>La défausse a été mélangée dans la pioche.</translation>
         </message>
         <message>
             <location line="+2" />
             <source>Rummy! %1 went out in one turn: +%2.</source>
-            <translation>Rami! %1s'est éteint en un tour : +%2.</translation>
+            <translation>Rami ! %1 a fini en un seul tour : +%2.</translation>
         </message>
         <message>
             <location line="+1" />
             <source>%1 went out: +%2.</source>
-            <translation>%1 est sorti : +%2.</translation>
+            <translation>%1 a fini : +%2.</translation>
         </message>
         <message>
             <location line="+1" />
             <source>The deck ran out – nobody wins this round.</source>
-            <translation>Le jeu est épuisé – personne ne gagne ce tour.</translation>
+            <translation>La pioche est épuisée – personne ne gagne cette manche.</translation>
         </message>
         <message>
             <location line="+1" />
             <source>%1 won the game with %2 points!</source>
-            <translation>%1 a gagné la partie avec des points %2 !</translation>
+            <translation>%1 a gagné la partie avec %2 points !</translation>
         </message>
     </context>
     <context>
@@ -2739,57 +2740,57 @@
         <message>
             <location line="+185" />
             <source>Round over</source>
-            <translation>Arrondir</translation>
+            <translation>Manche terminée</translation>
         </message>
         <message>
             <location line="+44" />
             <source>Next round</source>
-            <translation>Prochain tour</translation>
+            <translation>Manche suivante</translation>
         </message>
         <message>
             <location line="+112" />
             <source>Sort by rank</source>
-            <translation>Trier par rang</translation>
+            <translation>Trier par valeur</translation>
         </message>
         <message>
             <location line="+3" />
             <source>Order the hand by suit or by rank</source>
-            <translation>Classez la main par couleur ou par rang</translation>
+            <translation>Trier la main par couleur ou par valeur</translation>
         </message>
         <message>
             <location line="+7" />
             <source>Meld</source>
-            <translation>Fusionner</translation>
+            <translation>Poser</translation>
         </message>
         <message>
             <location line="+3" />
             <source>Put the selected cards down as a set or a run</source>
-            <translation>Posez les cartes sélectionnées en set ou en course</translation>
+            <translation>Poser les cartes sélectionnées comme série ou suite</translation>
         </message>
         <message>
             <location line="+13" />
             <source>Discard</source>
-            <translation>Jeter</translation>
+            <translation>Défausser</translation>
         </message>
         <message>
             <location line="+3" />
             <source>Discard the selected card and end your turn (or double-click a card)</source>
-            <translation>Défaussez la carte sélectionnée et terminez votre tour (ou double-cliquez sur une carte)</translation>
+            <translation>Défausser la carte sélectionnée et finir ton tour (ou double-clique sur une carte)</translation>
         </message>
         <message>
             <location line="+13" />
             <source>Appearance…</source>
-            <translation>Apparition…</translation>
+            <translation>Apparence…</translation>
         </message>
         <message>
             <location line="+3" />
             <source>Change card design and table colour</source>
-            <translation>Changer le design de la carte et la couleur du tableau</translation>
+            <translation>Changer le design des cartes et la couleur de la table</translation>
         </message>
         <message>
             <location line="+7" />
             <source>Sound on</source>
-            <translation>Son sur</translation>
+            <translation>Son activé</translation>
         </message>
         <message>
             <location line="+3" />
@@ -2802,98 +2803,98 @@
         <message>
             <location filename="../games/tilerummy/TileModule.cpp" line="+41" />
             <source>Tile Rummy</source>
-            <translation>Rami en tuile</translation>
+            <translation>Rami à tuiles</translation>
         </message>
         <message>
             <location line="+3" />
             <source>The rummy game with numbered tiles for 2 to 4 players. Build groups and runs, come out with 30 points, then rearrange the whole table to get rid of your tiles. First with an empty rack wins the round.</source>
-            <translation>Le jeu de rami avec des tuiles numérotées pour 2 à 4 joueurs. Construisez des groupes et des courses, obtenez 30 points, puis réorganisez toute la table pour vous débarrasser de vos tuiles. Le premier avec un support vide remporte la manche.</translation>
+            <translation>Le jeu de rami avec des tuiles numérotées pour 2 à 4 joueurs. Forme des groupes et des suites, ouvre avec 30 points, puis réorganise toute la table pour te débarrasser de tes tuiles. Le premier dont le chevalet est vide gagne la manche.</translation>
         </message>
         <message>
             <location filename="../games/tilerummy/TileProtocol.cpp" line="+181" />
             <source>It is not your turn.</source>
-            <translation>Ce n'est pas votre tour.</translation>
+            <translation>Ce n'est pas ton tour.</translation>
         </message>
         <message>
             <location line="+1" />
             <source>Tiles of the table cannot go back to your rack.</source>
-            <translation>Les tuiles de la table ne peuvent pas retourner sur votre support.</translation>
+            <translation>Les tuiles de la table ne peuvent pas retourner sur ton chevalet.</translation>
         </message>
         <message>
             <location line="+1" />
             <source>Play at least one tile of your rack, or draw.</source>
-            <translation>Jouez au moins une tuile de votre rack, ou piochez.</translation>
+            <translation>Joue au moins une tuile de ton chevalet, ou pioche.</translation>
         </message>
         <message>
             <location line="+1" />
             <source>Every set on the table must be a valid group or run.</source>
-            <translation>Chaque ensemble sur la table doit être un groupe ou une exécution valide.</translation>
+            <translation>Chaque combinaison sur la table doit être un groupe ou une suite valide.</translation>
         </message>
         <message>
             <location line="+1" />
             <source>Your first play must be worth at least %1 points.</source>
-            <translation>Votre premier jeu doit valoir au moins des points %1.</translation>
+            <translation>Ta première pose doit valoir au moins %1 points.</translation>
         </message>
         <message>
             <location line="+2" />
             <source>Before your first play of %1 points you may only use your own tiles.</source>
-            <translation>Avant votre premier jeu de points %1, vous ne pouvez utiliser que vos propres tuiles.</translation>
+            <translation>Avant ta première pose de %1 points, tu ne peux utiliser que tes propres tuiles.</translation>
         </message>
         <message>
             <location line="+8" />
             <source>You</source>
-            <translation>Vous</translation>
+            <translation>Toi</translation>
         </message>
         <message>
             <location line="+5" />
             <source>— Round %1 — You start.</source>
-            <translation>— Tour%1— Vous commencez.</translation>
+            <translation>— Manche %1 — Tu commences.</translation>
         </message>
         <message>
             <location line="+1" />
             <source>— Round %1 — %2 starts.</source>
-            <translation>— Le tour%1—%2démarre.</translation>
+            <translation>— Manche %1 — %2 commence.</translation>
         </message>
         <message>
             <location line="+1" />
             <source>%1 came out with %2 points.</source>
-            <translation>%1 est sorti avec des points %2.</translation>
+            <translation>%1 a ouvert avec %2 points.</translation>
         </message>
         <message numerus="yes">
             <location line="+1" />
             <source>%1 played %n tile(s).</source>
             <translation>
-                <numerusform>%1 a joué les tuiles %n.</numerusform>
-                <numerusform>%1 a joué les tuiles %n.</numerusform>
+                <numerusform>%1 a joué %n tuile.</numerusform>
+                <numerusform>%1 a joué %n tuiles.</numerusform>
             </translation>
         </message>
         <message>
             <location line="+1" />
             <source>%1 drew a tile.</source>
-            <translation>%1 a dessiné une tuile.</translation>
+            <translation>%1 a pioché une tuile.</translation>
         </message>
         <message numerus="yes">
             <location line="+1" />
             <source>%1 ran out of time: %n penalty tile(s).</source>
             <translation>
-                <numerusform>%1 a manqué de temps : tuile(s) de pénalité %n.</numerusform>
-                <numerusform>%1 a manqué de temps : tuile(s) de pénalité %n.</numerusform>
+                <numerusform>%1 a dépassé le temps : %n tuile de pénalité.</numerusform>
+                <numerusform>%1 a dépassé le temps : %n tuiles de pénalité.</numerusform>
             </translation>
         </message>
         <message>
             <location line="+1" />
             <source>%1 passes (the pool is empty).</source>
-            <translation>%1 réussit (le pool est vide).</translation>
+            <translation>%1 passe (la réserve est vide).</translation>
         </message>
         <message>
             <location line="+1" />
             <source>%1 won the round: +%2.</source>
-            <translation>%1 a remporté la manche : +%2.</translation>
+            <translation>%1 a gagné la manche : +%2.</translation>
         </message>
         <message>
             <location line="+1" />
             <source>Nobody can play any more – %1 has the lowest rack: +%2.</source>
-            <translation>Plus personne ne peut jouer –%1a le rack le plus bas : +%2.</translation>
+            <translation>Plus personne ne peut jouer – %1 a le chevalet le plus faible : +%2.</translation>
         </message>
     </context>
     <context>
@@ -2902,12 +2903,12 @@
             <location filename="../games/tilerummy/TileTable.ui" line="+14" />
             <location line="+514" />
             <source>Tile Rummy</source>
-            <translation>Rami en tuile</translation>
+            <translation>Rami à tuiles</translation>
         </message>
         <message>
             <location line="-203" />
             <source>Next round</source>
-            <translation>Prochain tour</translation>
+            <translation>Manche suivante</translation>
         </message>
         <message>
             <location line="+128" />
@@ -2917,7 +2918,7 @@
         <message>
             <location line="+3" />
             <source>Sort your rack by number (groups)</source>
-            <translation>Triez votre rack par numéro (groupes)</translation>
+            <translation>Trier ton chevalet par nombre (groupes)</translation>
         </message>
         <message>
             <location line="+7" />
@@ -2927,7 +2928,7 @@
         <message>
             <location line="+3" />
             <source>Sort your rack by colour and number (runs)</source>
-            <translation>Triez votre rack par couleur et numéro (courses)</translation>
+            <translation>Trier ton chevalet par couleur et nombre (suites)</translation>
         </message>
         <message>
             <location line="+7" />
@@ -2937,22 +2938,22 @@
         <message>
             <location line="+3" />
             <source>Put everything back as it was at the start of your turn</source>
-            <translation>Remettez tout comme au début de votre tour</translation>
+            <translation>Tout remettre comme au début de ton tour</translation>
         </message>
         <message>
             <location line="+7" />
             <source>Draw</source>
-            <translation>Dessiner</translation>
+            <translation>Piocher</translation>
         </message>
         <message>
             <location line="+3" />
             <source>End your turn: play the table as it is, or draw a tile</source>
-            <translation>Terminez votre tour : jouez la table telle quelle, ou piochez une tuile</translation>
+            <translation>Finir ton tour : jouer la table telle quelle, ou piocher une tuile</translation>
         </message>
         <message>
             <location line="+64" />
             <source>Round</source>
-            <translation>Rond</translation>
+            <translation>Manche</translation>
         </message>
         <message>
             <location line="+7" />
@@ -2965,12 +2966,12 @@
         <message>
             <location line="-41" />
             <source>Pool</source>
-            <translation>Piscine</translation>
+            <translation>Réserve</translation>
         </message>
         <message>
             <location line="+17" />
             <source>Your score</source>
-            <translation>Votre score</translation>
+            <translation>Ton score</translation>
         </message>
         <message>
             <location line="+17" />
@@ -2985,12 +2986,12 @@
         <message>
             <location line="+10" />
             <source>Drag tiles from your rack onto the table. Shift + drag moves a whole set. Drop a tile on another one to push the row aside.</source>
-            <translation>Faites glisser les tuiles de votre support sur la table. Maj + glisser déplace un ensemble entier. Déposez une tuile sur une autre pour écarter la rangée.</translation>
+            <translation>Fais glisser des tuiles de ton chevalet sur la table. Maj + glisser déplace une combinaison entière. Lâche une tuile sur une autre pour pousser la rangée.</translation>
         </message>
         <message>
             <location line="+18" />
             <source>Sound on</source>
-            <translation>Son sur</translation>
+            <translation>Son activé</translation>
         </message>
         <message>
             <location line="+3" />
@@ -3003,12 +3004,12 @@
         <message>
             <location filename="../games/hearts/HeartsGame.cpp" line="+88" />
             <source>Hearts needs exactly 4 seats.</source>
-            <translation>Hearts a besoin d’exactement 4 sièges.</translation>
+            <translation>La Dame de pique nécessite exactement 4 places.</translation>
         </message>
         <message>
             <location line="+5" />
             <source>Cards are dealt. Good luck!</source>
-            <translation>Les cartes sont distribuées. Bonne chance!</translation>
+            <translation>Les cartes sont distribuées. Bonne chance !</translation>
         </message>
     </context>
     <context>
@@ -3016,7 +3017,7 @@
         <message>
             <location filename="../games/hearts/HeartsWidgets.cpp" line="+145" />
             <source>NEW</source>
-            <translation>NOUVEAU</translation>
+            <translation>NOUVELLE</translation>
         </message>
     </context>
     <context>
@@ -3024,17 +3025,17 @@
         <message>
             <location line="+160" />
             <source>%1 pts</source>
-            <translation>%1 points</translation>
+            <translation>%1 pts</translation>
         </message>
         <message>
             <location line="+1" />
             <source>+%1 this hand</source>
-            <translation>+%1cette main</translation>
+            <translation>+%1 cette donne</translation>
         </message>
         <message>
             <location line="+1" />
             <source>bot</source>
-            <translation>robot</translation>
+            <translation>bot</translation>
         </message>
         <message>
             <location line="+1" />
@@ -3044,7 +3045,7 @@
         <message>
             <location line="+11" />
             <source>✓ passed</source>
-            <translation>✓ réussi</translation>
+            <translation>✓ passé</translation>
         </message>
     </context>
     <context>
@@ -3053,92 +3054,92 @@
             <location filename="../games/hearts/HeartsTable.cpp" line="+65" />
             <location line="+3" />
             <source>Sound on</source>
-            <translation>Son sur</translation>
+            <translation>Son activé</translation>
         </message>
         <message>
             <location line="-3" />
             <location line="+3" />
             <source>Sound off</source>
-            <translation>Son coupé</translation>
+            <translation>Son désactivé</translation>
         </message>
         <message>
             <location line="+6" />
             <source>Waiting for the host to deal the cards…</source>
-            <translation>En attendant que l'hôte distribue les cartes…</translation>
+            <translation>En attente de la distribution des cartes par l'hôte…</translation>
         </message>
         <message>
             <location line="+10" />
             <location line="+151" />
             <source>You</source>
-            <translation>Vous</translation>
+            <translation>Toi</translation>
         </message>
         <message>
             <location line="-108" />
             <source>&lt;b&gt;Hand %1&lt;/b&gt;&lt;br/&gt;%2&lt;br/&gt;Your score: &lt;b&gt;%3&lt;/b&gt;</source>
-            <translation>&lt;b&gt; Main%1&lt;/b&gt;&lt;br/&gt;%2&lt;br/&gt;Votre score :&lt;b&gt;%3 &lt;/b&gt;</translation>
+            <translation>&lt;b&gt;Donne %1&lt;/b&gt;&lt;br/&gt;%2&lt;br/&gt;Ton score : &lt;b&gt;%3&lt;/b&gt;</translation>
         </message>
         <message>
             <location line="+2" />
             <source> (+%1)</source>
-            <translation>(+%1)</translation>
+            <translation> (+%1)</translation>
         </message>
         <message>
             <location line="+1" />
             <source>&lt;br/&gt;&lt;span style='color:#ff7a8a'&gt;♥ Hearts broken&lt;/span&gt;</source>
-            <translation>&lt;br/&gt;&lt;span style='color:#ff7a8a'&gt;♥ Coeurs brisés &lt;/span&gt;</translation>
+            <translation>&lt;br/&gt;&lt;span style='color:#ff7a8a'&gt;♥ Cœurs ouverts&lt;/span&gt;</translation>
         </message>
         <message>
             <location line="+49" />
             <source>Choose 3 cards to pass to %1</source>
-            <translation>Choisissez 3 cartes à transmettre à %1</translation>
+            <translation>Choisis 3 cartes à passer à %1</translation>
         </message>
         <message>
             <location line="+1" />
             <source>Your pass</source>
-            <translation>Votre passe</translation>
+            <translation>Ton échange</translation>
         </message>
         <message>
             <location line="+5" />
             <source>%1  Pass to %2</source>
-            <translation>%1 Passer à %2</translation>
+            <translation>%1  Passer à %2</translation>
         </message>
         <message numerus="yes">
             <location line="+2" />
             <source>Select %n more card(s)</source>
             <translation>
-                <numerusform>Sélectionnez%nplus de carte(s)</numerusform>
-                <numerusform>Sélectionnez%nplus de carte(s)</numerusform>
+                <numerusform>Sélectionne encore %n carte</numerusform>
+                <numerusform>Sélectionne encore %n cartes</numerusform>
             </translation>
         </message>
         <message>
             <location line="+2" />
             <source>Waiting for the others to pass…</source>
-            <translation>En attendant que les autres passent…</translation>
+            <translation>En attente que les autres passent…</translation>
         </message>
         <message>
             <location line="+6" />
             <source>You take the trick</source>
-            <translation>Vous prenez le tour</translation>
+            <translation>Tu remportes le pli</translation>
         </message>
         <message>
             <location line="+0" />
             <source>%1 takes the trick</source>
-            <translation>%1 prend le relais</translation>
+            <translation>%1 remporte le pli</translation>
         </message>
         <message>
             <location line="+2" />
             <source>Your turn</source>
-            <translation>À votre tour</translation>
+            <translation>À toi de jouer</translation>
         </message>
         <message>
             <location line="+1" />
             <source>Lead the 2 of clubs</source>
-            <translation>Mener le 2 de trèfle</translation>
+            <translation>Entame avec le 2 de trèfle</translation>
         </message>
         <message>
             <location line="+1" />
             <source>Your lead</source>
-            <translation>Votre prospect</translation>
+            <translation>À toi d'entamer</translation>
         </message>
         <message>
             <location line="+2" />
@@ -3148,27 +3149,27 @@
         <message>
             <location line="+16" />
             <source>You win the game!</source>
-            <translation>Vous gagnez la partie !</translation>
+            <translation>Tu gagnes la partie !</translation>
         </message>
         <message>
             <location line="+1" />
             <source>%1 wins the game</source>
-            <translation>%1 remporte la partie</translation>
+            <translation>%1 gagne la partie</translation>
         </message>
         <message>
             <location line="+2" />
             <source>You shot the moon!</source>
-            <translation>Vous avez tiré sur la lune !</translation>
+            <translation>Tu as fait le grand chelem !</translation>
         </message>
         <message>
             <location line="+0" />
             <source>%1 shot the moon!</source>
-            <translation>%1 a tiré sur la lune !</translation>
+            <translation>%1 a fait le grand chelem !</translation>
         </message>
         <message>
             <location line="+2" />
             <source>Hand %1 over</source>
-            <translation>Remettez %1</translation>
+            <translation>Donne %1 terminée</translation>
         </message>
         <message>
             <location line="+9" />
@@ -3178,7 +3179,7 @@
         <message>
             <location line="+0" />
             <source>This hand</source>
-            <translation>Cette main</translation>
+            <translation>Cette donne</translation>
         </message>
         <message>
             <location line="+0" />
@@ -3188,32 +3189,32 @@
         <message>
             <location line="+11" />
             <source>&lt;br/&gt;The game ends when someone reaches %1 points – lowest score wins.</source>
-            <translation>&lt;br/&gt; Le jeu se termine lorsque quelqu'un atteint les points%1– le score le plus bas gagne.</translation>
+            <translation>&lt;br/&gt;La partie se termine quand quelqu'un atteint %1 points – le score le plus bas gagne.</translation>
         </message>
         <message>
             <location line="+4" />
             <source>New game</source>
-            <translation>Nouveau jeu</translation>
+            <translation>Nouvelle partie</translation>
         </message>
         <message>
             <location line="+0" />
             <source>Next hand</source>
-            <translation>Main suivante</translation>
+            <translation>Donne suivante</translation>
         </message>
         <message>
             <location line="+12" />
             <source>Next hand in %1 s</source>
-            <translation>Prochaine main dans les %1</translation>
+            <translation>Donne suivante dans %1 s</translation>
         </message>
         <message>
             <location line="+1" />
             <source>Waiting for the host…</source>
-            <translation>En attendant l'hôte…</translation>
+            <translation>En attente de l'hôte…</translation>
         </message>
         <message>
             <location line="+2" />
             <source>Waiting for the host to start a new game…</source>
-            <translation>En attendant que l'hôte démarre une nouvelle partie…</translation>
+            <translation>En attente d'une nouvelle partie lancée par l'hôte…</translation>
         </message>
     </context>
     <context>
@@ -3221,12 +3222,12 @@
         <message>
             <location filename="../games/onecard/OneCardGame.cpp" line="+91" />
             <source>One Card needs 2 to 4 players.</source>
-            <translation>Une carte nécessite 2 à 4 joueurs.</translation>
+            <translation>One Card nécessite 2 à 4 joueurs.</translation>
         </message>
         <message>
             <location line="+3" />
             <source>Cards are dealt. Good luck!</source>
-            <translation>Les cartes sont distribuées. Bonne chance!</translation>
+            <translation>Les cartes sont distribuées. Bonne chance !</translation>
         </message>
     </context>
     <context>
@@ -3235,28 +3236,28 @@
             <location filename="../games/onecard/OneCardTable.cpp" line="+80" />
             <location line="+3" />
             <source>Sound on</source>
-            <translation>Son sur</translation>
+            <translation>Son activé</translation>
         </message>
         <message>
             <location line="-3" />
             <location line="+3" />
             <source>Sound off</source>
-            <translation>Son coupé</translation>
+            <translation>Son désactivé</translation>
         </message>
         <message>
             <location line="+7" />
             <source>Waiting for the host to deal the cards…</source>
-            <translation>En attendant que l'hôte distribue les cartes…</translation>
+            <translation>En attente de la distribution des cartes par l'hôte…</translation>
         </message>
         <message>
             <location line="+66" />
             <source>Your turn – play the drawn card or keep it</source>
-            <translation>À votre tour – jouez la carte tirée ou conservez-la</translation>
+            <translation>À toi – joue la carte piochée ou garde-la</translation>
         </message>
         <message>
             <location line="+1" />
             <source>Your turn</source>
-            <translation>À votre tour</translation>
+            <translation>À toi de jouer</translation>
         </message>
         <message>
             <location line="+2" />
@@ -3266,63 +3267,63 @@
         <message>
             <location line="+2" />
             <source>&lt;b&gt;Round %1&lt;/b&gt;&lt;br/&gt;First to %2 points&lt;br/&gt;Your score: %3</source>
-            <translation>&lt;b&gt; Ronde%1&lt;/b&gt;&lt;br/&gt;Premier aux points%2&lt;br/&gt; Votre score : %3</translation>
+            <translation>&lt;b&gt;Manche %1&lt;/b&gt;&lt;br/&gt;Premier à %2 points&lt;br/&gt;Ton score : %3</translation>
         </message>
         <message>
             <location line="+92" />
             <location line="+15" />
             <source>You</source>
-            <translation>Vous</translation>
+            <translation>Toi</translation>
         </message>
         <message>
             <location line="-13" />
             <source>You won the match!</source>
-            <translation>Vous avez gagné le match !</translation>
+            <translation>Tu as gagné la partie !</translation>
         </message>
         <message>
             <location line="+0" />
             <source>%1 won the match</source>
-            <translation>%1 a remporté le match</translation>
+            <translation>%1 a gagné la partie</translation>
         </message>
         <message>
             <location line="+2" />
             <source>You won the round!</source>
-            <translation>Vous avez gagné la manche !</translation>
+            <translation>Tu as gagné la manche !</translation>
         </message>
         <message>
             <location line="+0" />
             <source>%1 won the round</source>
-            <translation>%1 a remporté la manche</translation>
+            <translation>%1 a gagné la manche</translation>
         </message>
         <message>
             <location line="+7" />
             <source>+%1 points for %2</source>
-            <translation>+ Points%1pour %2</translation>
+            <translation>+%1 points pour %2</translation>
         </message>
         <message>
             <location line="+14" />
             <source>New match</source>
-            <translation>Nouveau match</translation>
+            <translation>Nouvelle partie</translation>
         </message>
         <message>
             <location line="+0" />
             <source>Next round</source>
-            <translation>Prochain tour</translation>
+            <translation>Manche suivante</translation>
         </message>
         <message>
             <location line="+11" />
             <source>Next round starts in %1 s</source>
-            <translation>Le prochain tour commence dans%1s</translation>
+            <translation>Prochaine manche dans %1 s</translation>
         </message>
         <message>
             <location line="+1" />
             <source>Waiting for the host…</source>
-            <translation>En attendant l'hôte…</translation>
+            <translation>En attente de l'hôte…</translation>
         </message>
         <message>
             <location line="+2" />
             <source>Waiting for the host to start a new match…</source>
-            <translation>En attendant que l'hôte commence un nouveau match…</translation>
+            <translation>En attente d'une nouvelle partie lancée par l'hôte…</translation>
         </message>
     </context>
     <context>
@@ -3330,25 +3331,25 @@
         <message>
             <location filename="../games/onecard/OneCardWidgets.cpp" line="+625" />
             <source>%1 forgot to call ONE – click to catch!</source>
-            <translation>%1 a oublié d’appeler ONE – cliquez pour attraper !</translation>
+            <translation>%1 a oublié de crier ONE – clique pour le prendre !</translation>
         </message>
         <message numerus="yes">
             <location line="+89" />
             <source>%n card(s)</source>
             <translation>
-                <numerusform>Carte(s) %n</numerusform>
-                <numerusform>Carte(s) %n</numerusform>
+                <numerusform>%n carte</numerusform>
+                <numerusform>%n cartes</numerusform>
             </translation>
         </message>
         <message>
             <location line="+0" />
             <source>%1 pts</source>
-            <translation>%1 points</translation>
+            <translation>%1 pts</translation>
         </message>
         <message>
             <location line="+1" />
             <source>bot</source>
-            <translation>robot</translation>
+            <translation>bot</translation>
         </message>
         <message>
             <location line="+1" />
@@ -3358,12 +3359,12 @@
         <message>
             <location line="+13" />
             <source>Catch!</source>
-            <translation>Attraper!</translation>
+            <translation>Pris !</translation>
         </message>
         <message>
             <location line="+0" />
             <source>ONE!</source>
-            <translation>UN!</translation>
+            <translation>ONE!</translation>
         </message>
     </context>
     <context>
@@ -3371,7 +3372,7 @@
         <message>
             <location line="-177" />
             <source>Draw (%1)</source>
-            <translation>Dessiner (%1)</translation>
+            <translation>Piocher (%1)</translation>
         </message>
     </context>
     <context>
@@ -3384,7 +3385,7 @@
         <message>
             <location line="+4" />
             <source>Shuffle up and deal!</source>
-            <translation>Mélangez et traitez !</translation>
+            <translation>Mélangez et distribuez !</translation>
         </message>
     </context>
     <context>
@@ -3393,95 +3394,95 @@
             <location filename="../games/poker/PokerTable.cpp" line="+95" />
             <location line="+3" />
             <source>Sound on</source>
-            <translation>Son sur</translation>
+            <translation>Son activé</translation>
         </message>
         <message>
             <location line="-3" />
             <location line="+3" />
             <source>Sound off</source>
-            <translation>Son coupé</translation>
+            <translation>Son désactivé</translation>
         </message>
         <message>
             <location line="+6" />
             <location line="+142" />
             <source>Waiting for the host to deal…</source>
-            <translation>En attendant que l'hôte traite…</translation>
+            <translation>En attente de la distribution par l'hôte…</translation>
         </message>
         <message>
             <location line="-131" />
             <location line="+53" />
             <location line="+125" />
             <source>You</source>
-            <translation>Vous</translation>
+            <translation>Toi</translation>
         </message>
         <message numerus="yes">
             <location line="-95" />
             <source>in %n hand(s)</source>
             <translation>
-                <numerusform>dans la(les) main(s) %n</numerusform>
-                <numerusform>dans la(les) main(s) %n</numerusform>
+                <numerusform>dans %n main</numerusform>
+                <numerusform>dans %n mains</numerusform>
             </translation>
         </message>
         <message>
             <location line="+3" />
             <source>%1 of %2</source>
-            <translation>%1 ou %2</translation>
+            <translation>%1 sur %2</translation>
         </message>
         <message>
             <location line="+4" />
             <source>Finished in place %1</source>
-            <translation>Terminé en place %1</translation>
+            <translation>Terminé à la place %1</translation>
         </message>
         <message>
             <location line="+1" />
             <source>Your hand: &lt;b&gt;%1&lt;/b&gt;</source>
-            <translation>Votre main :&lt;b&gt;%1 &lt;/b&gt;</translation>
+            <translation>Ta main : &lt;b&gt;%1&lt;/b&gt;</translation>
         </message>
         <message>
             <location line="+2" />
             <source>Your cards: %1 %2</source>
-            <translation>Vos cartes :%1%2</translation>
+            <translation>Tes cartes : %1 %2</translation>
         </message>
         <message>
             <location line="+14" />
             <source>Check</source>
-            <translation>Vérifier</translation>
+            <translation>Parole</translation>
         </message>
         <message>
             <location line="+1" />
             <source>Call %1 (all-in)</source>
-            <translation>Appelez%1(tout compris)</translation>
+            <translation>Suivre %1 (tapis)</translation>
         </message>
         <message>
             <location line="+1" />
             <source>Call %1</source>
-            <translation>Appelez %1</translation>
+            <translation>Suivre %1</translation>
         </message>
         <message>
             <location line="+1" />
             <location line="+42" />
             <source>All-In %1</source>
-            <translation>Tout-en-%1</translation>
+            <translation>Tapis %1</translation>
         </message>
         <message>
             <location line="-42" />
             <source>All-In</source>
-            <translation>Tout-en-un</translation>
+            <translation>Tapis</translation>
         </message>
         <message>
             <location line="+16" />
             <source>Bet</source>
-            <translation>Parier</translation>
+            <translation>Miser</translation>
         </message>
         <message>
             <location line="+0" />
             <source>Raise</source>
-            <translation>Augmenter</translation>
+            <translation>Relancer</translation>
         </message>
         <message>
             <location line="+7" />
             <source>You are out – watching the table</source>
-            <translation>Vous êtes absent – ​​vous regardez la table</translation>
+            <translation>Tu es éliminé – tu regardes la table</translation>
         </message>
         <message>
             <location line="+1" />
@@ -3491,17 +3492,17 @@
         <message>
             <location line="+0" />
             <source>Your turn</source>
-            <translation>À votre tour</translation>
+            <translation>À toi de jouer</translation>
         </message>
         <message>
             <location line="+1" />
             <source>%1 is thinking…</source>
-            <translation>%1 pense…</translation>
+            <translation>%1 réfléchit…</translation>
         </message>
         <message>
             <location line="+1" />
             <source>Hand over</source>
-            <translation>Remettre</translation>
+            <translation>Donne terminée</translation>
         </message>
         <message>
             <location line="+1" />
@@ -3511,7 +3512,7 @@
         <message>
             <location line="+16" />
             <source>Bet %1</source>
-            <translation>Parier %1</translation>
+            <translation>Miser %1</translation>
         </message>
         <message>
             <location line="+1" />
@@ -3521,17 +3522,17 @@
         <message>
             <location line="+9" />
             <source>You won the tournament!</source>
-            <translation>Vous avez gagné le tournoi !</translation>
+            <translation>Tu as gagné le tournoi !</translation>
         </message>
         <message>
             <location line="+1" />
             <source>%1 wins the tournament</source>
-            <translation>%1 remporte le tournoi</translation>
+            <translation>%1 gagne le tournoi</translation>
         </message>
         <message>
             <location line="+9" />
             <source>Place</source>
-            <translation>Lieu</translation>
+            <translation>Place</translation>
         </message>
         <message>
             <location line="+0" />
@@ -3541,27 +3542,27 @@
         <message>
             <location line="+0" />
             <source>Chips</source>
-            <translation>Puces</translation>
+            <translation>Jetons</translation>
         </message>
         <message>
             <location line="+12" />
             <source>Waiting for the host to start a new tournament…</source>
-            <translation>En attendant que l’hôte démarre un nouveau tournoi…</translation>
+            <translation>En attente d'un nouveau tournoi lancé par l'hôte…</translation>
         </message>
         <message>
             <location line="+9" />
             <source>Your turn – %1 s</source>
-            <translation>À votre tour –%1s</translation>
+            <translation>À toi – %1 s</translation>
         </message>
         <message>
             <location line="+4" />
             <source>Next hand in %1 s</source>
-            <translation>Prochaine main dans les %1</translation>
+            <translation>Donne suivante dans %1 s</translation>
         </message>
         <message>
             <location line="+0" />
             <source>Dealing…</source>
-            <translation>Traiter…</translation>
+            <translation>Distribution…</translation>
         </message>
     </context>
     <context>
@@ -3569,7 +3570,7 @@
         <message>
             <location filename="../games/poker/PokerWidgets.cpp" line="+216" />
             <source>Waiting for the host to deal…</source>
-            <translation>En attendant que l'hôte traite…</translation>
+            <translation>En attente de la distribution par l'hôte…</translation>
         </message>
         <message>
             <location line="+110" />
@@ -3591,53 +3592,53 @@
             <location line="-332" />
             <location line="+333" />
             <source>Turn</source>
-            <translation>Tourner</translation>
+            <translation>Turn</translation>
         </message>
         <message>
             <location line="-332" />
             <location line="+333" />
             <source>River</source>
-            <translation>Rivière</translation>
+            <translation>River</translation>
         </message>
         <message>
             <location line="-332" />
             <location line="+333" />
             <source>Showdown</source>
-            <translation>Affrontement</translation>
+            <translation>Abattage</translation>
         </message>
         <message>
             <location line="-332" />
             <location line="+333" />
             <source>Game over</source>
-            <translation>Jeu terminé</translation>
+            <translation>Partie terminée</translation>
         </message>
         <message>
             <location line="-252" />
             <location line="+357" />
             <source>Out · place %1</source>
-            <translation>Sortie · lieu %1</translation>
+            <translation>Éliminé · place %1</translation>
         </message>
         <message>
             <location line="-357" />
             <location line="+357" />
             <source>Out</source>
-            <translation>Sortie</translation>
+            <translation>Éliminé</translation>
         </message>
         <message>
             <location line="-335" />
             <location line="+314" />
             <source>+%1</source>
-            <translation>+ %1</translation>
+            <translation>+%1</translation>
         </message>
         <message>
             <location line="-101" />
             <source>Total: </source>
-            <translation>Total :</translation>
+            <translation>Total : </translation>
         </message>
         <message>
             <location line="+7" />
             <source>Bets: %1</source>
-            <translation>Paris : %1</translation>
+            <translation>Mises : %1</translation>
         </message>
         <message>
             <location line="+5" />
@@ -3647,7 +3648,7 @@
         <message>
             <location line="+13" />
             <source>Blinds: %1/%2   Hand: %3</source>
-            <translation>Stores :%1/%2Manuel : %3</translation>
+            <translation>Blindes : %1/%2   Main : %3</translation>
         </message>
         <message>
             <location line="+191" />
@@ -3665,7 +3666,7 @@
         <message>
             <location filename="../games/rummy/RummyWidgets.cpp" line="+250" />
             <source>Melds will appear here</source>
-            <translation>Les fusions apparaîtront ici</translation>
+            <translation>Les combinaisons apparaîtront ici</translation>
         </message>
     </context>
     <context>
@@ -3678,7 +3679,7 @@
         <message>
             <location line="+4" />
             <source>Cards are dealt. Good luck!</source>
-            <translation>Les cartes sont distribuées. Bonne chance!</translation>
+            <translation>Les cartes sont distribuées. Bonne chance !</translation>
         </message>
     </context>
     <context>
@@ -3686,17 +3687,17 @@
         <message>
             <location filename="../games/rummy/RummyWidgets.cpp" line="-116" />
             <source>Deck (%1)</source>
-            <translation>Pont (%1)</translation>
+            <translation>Pioche (%1)</translation>
         </message>
         <message>
             <location line="+2" />
             <source>Discard here</source>
-            <translation>Jeter ici</translation>
+            <translation>Défausse ici</translation>
         </message>
         <message>
             <location line="+0" />
             <source>Discard pile</source>
-            <translation>Jeter la pile</translation>
+            <translation>Défausse</translation>
         </message>
     </context>
     <context>
@@ -3705,59 +3706,59 @@
             <location filename="../games/rummy/RummyTable.cpp" line="+51" />
             <location line="+34" />
             <source>Sort by suit</source>
-            <translation>Trier par costume</translation>
+            <translation>Trier par couleur</translation>
         </message>
         <message>
             <location line="-34" />
             <location line="+34" />
             <source>Sort by rank</source>
-            <translation>Trier par rang</translation>
+            <translation>Trier par valeur</translation>
         </message>
         <message>
             <location line="+16" />
             <location line="+3" />
             <source>Sound on</source>
-            <translation>Son sur</translation>
+            <translation>Son activé</translation>
         </message>
         <message>
             <location line="-3" />
             <location line="+3" />
             <source>Sound off</source>
-            <translation>Son coupé</translation>
+            <translation>Son désactivé</translation>
         </message>
         <message>
             <location line="+6" />
             <source>Waiting for the host to deal the cards…</source>
-            <translation>En attendant que l'hôte distribue les cartes…</translation>
+            <translation>En attente de la distribution des cartes par l'hôte…</translation>
         </message>
         <message>
             <location line="+12" />
             <location line="+198" />
             <source>You</source>
-            <translation>Vous</translation>
+            <translation>Toi</translation>
         </message>
         <message>
             <location line="-122" />
             <source>&lt;b&gt;Round %1&lt;/b&gt;&lt;br/&gt;First to %2 points&lt;br/&gt;Your score: &lt;b&gt;%3&lt;/b&gt;</source>
-            <translation>&lt;b&gt; Ronde%1&lt;/b&gt;&lt;br/&gt;Premier aux points%2&lt;br/&gt; Votre score :&lt;b&gt;%3 &lt;/b&gt;</translation>
+            <translation>&lt;b&gt;Manche %1&lt;/b&gt;&lt;br/&gt;Premier à %2 points&lt;br/&gt;Ton score : &lt;b&gt;%3&lt;/b&gt;</translation>
         </message>
         <message numerus="yes">
             <location line="+26" />
             <source>%n card(s)</source>
             <translation>
-                <numerusform>Carte(s) %n</numerusform>
-                <numerusform>Carte(s) %n</numerusform>
+                <numerusform>%n carte</numerusform>
+                <numerusform>%n cartes</numerusform>
             </translation>
         </message>
         <message>
             <location line="+0" />
             <source>%1 pts</source>
-            <translation>%1 points</translation>
+            <translation>%1 pts</translation>
         </message>
         <message>
             <location line="+1" />
             <source>bot</source>
-            <translation>robot</translation>
+            <translation>bot</translation>
         </message>
         <message>
             <location line="+2" />
@@ -3768,55 +3769,55 @@
             <location line="+37" />
             <source>Meld %n card(s)</source>
             <translation>
-                <numerusform>Fusionner les cartes %n</numerusform>
-                <numerusform>Fusionner les cartes %n</numerusform>
+                <numerusform>Poser %n carte</numerusform>
+                <numerusform>Poser %n cartes</numerusform>
             </translation>
         </message>
         <message>
             <location line="+0" />
             <source>Meld</source>
-            <translation>Fusionner</translation>
+            <translation>Poser</translation>
         </message>
         <message>
             <location line="+7" />
             <location line="+3" />
             <source>Your turn</source>
-            <translation>À votre tour</translation>
+            <translation>À toi de jouer</translation>
         </message>
         <message>
             <location line="-2" />
             <source>Draw a card: click the deck or the discard pile</source>
-            <translation>Piochez une carte : cliquez sur la pioche ou sur la pile de défausse</translation>
+            <translation>Pioche une carte : clique sur la pioche ou la défausse</translation>
         </message>
         <message>
             <location line="+4" />
             <source>Select cards to meld or lay off – then discard one card to end your turn</source>
-            <translation>Sélectionnez les cartes à fusionner ou à éliminer, puis défaussez une carte pour terminer votre tour.</translation>
+            <translation>Sélectionne des cartes à poser ou à ajouter – puis défausse une carte pour finir ton tour</translation>
         </message>
         <message>
             <location line="+2" />
             <source>Press “Meld” to put these cards down</source>
-            <translation>Appuyez sur « Fusionner » pour poser ces cartes</translation>
+            <translation>Appuie sur « Poser » pour poser ces cartes</translation>
         </message>
         <message>
             <location line="+2" />
             <source>Click a glowing meld to lay off %1, or discard it</source>
-            <translation>Cliquez sur une fusion lumineuse pour licencier%1ou jetez-la</translation>
+            <translation>Clique sur une combinaison en surbrillance pour y ajouter %1, ou défausse-la</translation>
         </message>
         <message>
             <location line="+2" />
             <source>Discard %1 to end your turn</source>
-            <translation>Défaussez%1pour terminer votre tour</translation>
+            <translation>Défausse %1 pour finir ton tour</translation>
         </message>
         <message>
             <location line="+1" />
             <source>You cannot discard the card you just took from the pile</source>
-            <translation>Vous ne pouvez pas défausser la carte que vous venez de prendre de la pile</translation>
+            <translation>Tu ne peux pas défausser la carte que tu viens de prendre dans la défausse</translation>
         </message>
         <message>
             <location line="+2" />
             <source>These cards do not make a set or a run</source>
-            <translation>Ces cartes ne font ni set ni course</translation>
+            <translation>Ces cartes ne forment ni série ni suite</translation>
         </message>
         <message>
             <location line="+2" />
@@ -3826,37 +3827,37 @@
         <message>
             <location line="+15" />
             <source>You win the game!</source>
-            <translation>Vous gagnez la partie !</translation>
+            <translation>Tu gagnes la partie !</translation>
         </message>
         <message>
             <location line="+0" />
             <source>%1 wins the game</source>
-            <translation>%1 remporte la partie</translation>
+            <translation>%1 gagne la partie</translation>
         </message>
         <message>
             <location line="+2" />
             <source>Nobody could go out</source>
-            <translation>Personne ne pouvait sortir</translation>
+            <translation>Personne n'a pu finir</translation>
         </message>
         <message>
             <location line="+2" />
             <source>Rummy! You went out in one turn</source>
-            <translation>Rami! Vous êtes sorti d'un seul coup</translation>
+            <translation>Rami ! Tu as fini en un seul tour</translation>
         </message>
         <message>
             <location line="+0" />
             <source>Rummy! %1 went out in one turn</source>
-            <translation>Rami! %1est sorti en un tour</translation>
+            <translation>Rami ! %1 a fini en un seul tour</translation>
         </message>
         <message>
             <location line="+2" />
             <source>You went out!</source>
-            <translation>Tu es sorti !</translation>
+            <translation>Tu as fini !</translation>
         </message>
         <message>
             <location line="+0" />
             <source>%1 went out</source>
-            <translation>%1 est sorti</translation>
+            <translation>%1 a fini</translation>
         </message>
         <message>
             <location line="+8" />
@@ -3871,7 +3872,7 @@
         <message>
             <location line="+0" />
             <source>This round</source>
-            <translation>Ce tour</translation>
+            <translation>Cette manche</translation>
         </message>
         <message>
             <location line="+0" />
@@ -3881,32 +3882,32 @@
         <message>
             <location line="+10" />
             <source>&lt;br/&gt;First to %1 points wins. Cards left count against the others: ace 1, faces 10.</source>
-            <translation>&lt;br/&gt; Le premier aux points%1gagne. Les cartes restantes comptent contre les autres : as 1, faces 10.</translation>
+            <translation>&lt;br/&gt;Le premier à %1 points gagne. Les cartes restantes comptent contre les autres : as 1, figures 10.</translation>
         </message>
         <message>
             <location line="+4" />
             <source>New game</source>
-            <translation>Nouveau jeu</translation>
+            <translation>Nouvelle partie</translation>
         </message>
         <message>
             <location line="+0" />
             <source>Next round</source>
-            <translation>Prochain tour</translation>
+            <translation>Manche suivante</translation>
         </message>
         <message>
             <location line="+11" />
             <source>Next round in %1 s</source>
-            <translation>Prochain tour dans%1s</translation>
+            <translation>Manche suivante dans %1 s</translation>
         </message>
         <message>
             <location line="+1" />
             <source>Waiting for the host…</source>
-            <translation>En attendant l'hôte…</translation>
+            <translation>En attente de l'hôte…</translation>
         </message>
         <message>
             <location line="+2" />
             <source>Waiting for the host to start a new game…</source>
-            <translation>En attendant que l'hôte démarre une nouvelle partie…</translation>
+            <translation>En attente d'une nouvelle partie lancée par l'hôte…</translation>
         </message>
     </context>
     <context>
@@ -3914,12 +3915,12 @@
         <message>
             <location filename="../games/tilerummy/TileGame.cpp" line="+73" />
             <source>Tile Rummy needs 2 to 4 players.</source>
-            <translation>Tile Rummy a besoin de 2 à 4 joueurs.</translation>
+            <translation>Le rami à tuiles nécessite 2 à 4 joueurs.</translation>
         </message>
         <message>
             <location line="+4" />
             <source>Tiles are shuffled. Good luck!</source>
-            <translation>Les tuiles sont mélangées. Bonne chance!</translation>
+            <translation>Les tuiles sont mélangées. Bonne chance !</translation>
         </message>
     </context>
     <context>
@@ -3928,8 +3929,8 @@
             <location filename="../games/tilerummy/TileWidgets.cpp" line="+672" />
             <source>%n tile(s)</source>
             <translation>
-                <numerusform>Tuile(s) %n</numerusform>
-                <numerusform>Tuile(s) %n</numerusform>
+                <numerusform>%n tuile</numerusform>
+                <numerusform>%n tuiles</numerusform>
             </translation>
         </message>
     </context>
@@ -3939,35 +3940,35 @@
             <location filename="../games/tilerummy/TileTable.cpp" line="+65" />
             <location line="+3" />
             <source>Sound on</source>
-            <translation>Son sur</translation>
+            <translation>Son activé</translation>
         </message>
         <message>
             <location line="-3" />
             <location line="+3" />
             <source>Sound off</source>
-            <translation>Son coupé</translation>
+            <translation>Son désactivé</translation>
         </message>
         <message>
             <location line="+12" />
             <location line="+140" />
             <source>Waiting for the host to shuffle the tiles…</source>
-            <translation>En attendant que l'hôte mélange les tuiles…</translation>
+            <translation>En attente du mélange des tuiles par l'hôte…</translation>
         </message>
         <message>
             <location line="-128" />
             <location line="+178" />
             <source>You</source>
-            <translation>Vous</translation>
+            <translation>Toi</translation>
         </message>
         <message>
             <location line="-77" />
             <source>Draw</source>
-            <translation>Dessiner</translation>
+            <translation>Piocher</translation>
         </message>
         <message>
             <location line="+3" />
             <source>Draw a tile</source>
-            <translation>Dessine une tuile</translation>
+            <translation>Piocher une tuile</translation>
         </message>
         <message>
             <location line="+0" />
@@ -3977,12 +3978,12 @@
         <message>
             <location line="+2" />
             <source>Play tiles from your rack – or draw.</source>
-            <translation>Jouez des tuiles depuis votre rack – ou piochez.</translation>
+            <translation>Joue des tuiles de ton chevalet – ou pioche.</translation>
         </message>
         <message>
             <location line="+1" />
             <source>First play: sets of your own tiles worth %1 points or more.</source>
-            <translation>Premier jeu : des ensembles de vos propres tuiles valant des points%1ou plus.</translation>
+            <translation>Première pose : combinaisons de tes propres tuiles valant %1 points ou plus.</translation>
         </message>
         <message>
             <location line="+6" />
@@ -3992,17 +3993,17 @@
         <message>
             <location line="+2" />
             <source>Looks good – press &lt;b&gt;Done&lt;/b&gt;.</source>
-            <translation>Ça a l’air bien – appuyez sur&lt;b&gt;Terminé&lt;/b&gt;.</translation>
+            <translation>Ça a l'air bon – appuie sur &lt;b&gt;Terminé&lt;/b&gt;.</translation>
         </message>
         <message>
             <location line="+1" />
             <source>First play: &lt;b&gt;%1&lt;/b&gt; points – press &lt;b&gt;Done&lt;/b&gt;.</source>
-            <translation>Première lecture : points&lt;b&gt;%1&lt;/b&gt;– appuyez sur&lt;b&gt;Terminé&lt;/b&gt;.</translation>
+            <translation>Première pose : &lt;b&gt;%1&lt;/b&gt; points – appuie sur &lt;b&gt;Terminé&lt;/b&gt;.</translation>
         </message>
         <message>
             <location line="+3" />
             <source>First play: %1 / %2 points</source>
-            <translation>Premier jeu : points%1/ %2</translation>
+            <translation>Première pose : %1 / %2 points</translation>
         </message>
         <message>
             <location line="+11" />
@@ -4012,7 +4013,7 @@
         <message>
             <location line="+0" />
             <source>Your turn</source>
-            <translation>A ton tour</translation>
+            <translation>À toi de jouer</translation>
         </message>
         <message>
             <location line="+1" />
@@ -4022,35 +4023,35 @@
         <message>
             <location line="+1" />
             <source>Round over</source>
-            <translation>Arrondir</translation>
+            <translation>Manche terminée</translation>
         </message>
         <message numerus="yes">
             <location line="+23" />
             <source>%n tile(s)</source>
             <translation>
-                <numerusform>Tuile(s) %n</numerusform>
-                <numerusform>Tuile(s) %n</numerusform>
+                <numerusform>%n tuile</numerusform>
+                <numerusform>%n tuiles</numerusform>
             </translation>
         </message>
         <message>
             <location line="+11" />
             <source>Nobody can play – you have the lowest rack!</source>
-            <translation>Personne ne peut jouer – vous avez le rack le plus bas !</translation>
+            <translation>Personne ne peut jouer – tu as le chevalet le plus faible !</translation>
         </message>
         <message>
             <location line="+1" />
             <source>Nobody can play – %1 has the lowest rack</source>
-            <translation>Personne ne peut jouer –%1a le rack le plus bas</translation>
+            <translation>Personne ne peut jouer – %1 a le chevalet le plus faible</translation>
         </message>
         <message>
             <location line="+2" />
             <source>Rummy! You won the round!</source>
-            <translation>Rami! Vous avez gagné la manche !</translation>
+            <translation>Rami ! Tu as gagné la manche !</translation>
         </message>
         <message>
             <location line="+0" />
             <source>%1 won the round</source>
-            <translation>%1 a remporté la manche</translation>
+            <translation>%1 a gagné la manche</translation>
         </message>
         <message>
             <location line="+2" />
@@ -4065,7 +4066,7 @@
         <message>
             <location line="+0" />
             <source>Round</source>
-            <translation>Rond</translation>
+            <translation>Manche</translation>
         </message>
         <message>
             <location line="+0" />
@@ -4075,17 +4076,17 @@
         <message>
             <location line="+25" />
             <source>Your turn – %1 s</source>
-            <translation>À votre tour –%1s</translation>
+            <translation>À toi – %1 s</translation>
         </message>
         <message>
             <location line="+8" />
             <source>The next round starts in %1 s.</source>
-            <translation>Le prochain tour commence dans%1s.</translation>
+            <translation>La prochaine manche commence dans %1 s.</translation>
         </message>
         <message>
             <location line="+1" />
             <source>Waiting for the next round…</source>
-            <translation>En attendant le prochain tour…</translation>
+            <translation>En attente de la prochaine manche…</translation>
         </message>
     </context>
 </TS>

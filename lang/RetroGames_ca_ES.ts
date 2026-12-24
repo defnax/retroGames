@@ -1,4 +1,5 @@
-<?xml version='1.0' encoding='utf-8'?>
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE TS>
 <TS version="2.1" language="ca_ES">
     <context>
         <name>CardAppearanceDialog</name>
@@ -10,12 +11,12 @@
         <message>
             <location line="+6" />
             <source>Card back</source>
-            <translation>Enrere de la targeta</translation>
+            <translation>Revers de les cartes</translation>
         </message>
         <message>
             <location line="+37" />
             <source>Card faces</source>
-            <translation>Cares de la targeta</translation>
+            <translation>Cares de les cartes</translation>
         </message>
         <message>
             <location line="+31" />
@@ -28,7 +29,7 @@
         <message>
             <location filename="../games/common/PlayingCards.cpp" line="+619" />
             <source>NEW</source>
-            <translation>NOU</translation>
+            <translation>NOVA</translation>
         </message>
     </context>
     <context>
@@ -41,12 +42,12 @@
         <message>
             <location line="+1" />
             <source>Down – looking for a route</source>
-            <translation>Avall – buscant una ruta</translation>
+            <translation>Caigut – cercant una ruta</translation>
         </message>
         <message>
             <location line="+1" />
             <source>Can talk</source>
-            <translation>Pot parlar</translation>
+            <translation>Pot comunicar</translation>
         </message>
         <message>
             <location line="+1" />
@@ -61,17 +62,17 @@
         <message>
             <location line="+6" />
             <source>in</source>
-            <translation>en</translation>
+            <translation>entrada</translation>
         </message>
         <message>
             <location line="+1" />
             <source>out</source>
-            <translation>fora</translation>
+            <translation>sortida</translation>
         </message>
         <message>
             <location line="+1" />
             <source>dropped</source>
-            <translation>deixat caure</translation>
+            <translation>descartat</translation>
         </message>
         <message>
             <location line="+1" />
@@ -99,7 +100,7 @@
         <message>
             <location line="+26" />
             <source>Filter: name, table, message, note…</source>
-            <translation>Filtre: nom, taula, missatge, nota...</translation>
+            <translation>Filtre: nom, taula, missatge, nota…</translation>
         </message>
         <message>
             <location line="+10" />
@@ -119,17 +120,17 @@
         <message>
             <location line="+3" />
             <source>Copy the shown lines, e.g. to send them to a developer</source>
-            <translation>Copieu les línies mostrades, p. per enviar-los a un desenvolupador</translation>
+            <translation>Copia les línies mostrades, p. ex. per enviar-les a un desenvolupador</translation>
         </message>
         <message>
             <location line="+7" />
             <source>Clear</source>
-            <translation>Clar</translation>
+            <translation>Neteja</translation>
         </message>
         <message>
             <location line="+19" />
             <source>Time</source>
-            <translation>Temps</translation>
+            <translation>Hora</translation>
         </message>
         <message>
             <location line="+5" />
@@ -140,7 +141,7 @@
             <location line="+5" />
             <location line="+80" />
             <source>Peer</source>
-            <translation>Peer</translation>
+            <translation>Parell</translation>
         </message>
         <message>
             <location line="-75" />
@@ -177,7 +178,7 @@
         <message>
             <location line="+21" />
             <source>All GXS tunnels of this RetroShare (every plugin shares them). "RetroGames" counts the tables and invitations of RetroGames using a tunnel. "Pending" packets were sent but not acknowledged by the other side yet.</source>
-            <translation>Tots els túnels GXS d'aquest RetroShare (tots els connectors els comparteixen). "RetroGames" compta les taules i les invitacions de RetroGames mitjançant un túnel. Els paquets "pendents" s'han enviat, però l'altra part encara no els ha reconegut.</translation>
+            <translation>Tots els túnels GXS d'aquest RetroShare (tots els connectors els comparteixen). «RetroGames» compta les taules i invitacions de RetroGames que fan servir un túnel. Els paquets «Pendents» s'han enviat però l'altre costat encara no els ha confirmat.</translation>
         </message>
         <message>
             <location line="+30" />
@@ -187,7 +188,7 @@
         <message>
             <location line="+5" />
             <source>Side</source>
-            <translation>Lateral</translation>
+            <translation>Costat</translation>
         </message>
         <message>
             <location line="+5" />
@@ -202,27 +203,27 @@
         <message>
             <location line="+5" />
             <source>Pending</source>
-            <translation>Pendent</translation>
+            <translation>Pendents</translation>
         </message>
         <message>
             <location line="+5" />
             <source>Packets out</source>
-            <translation>Paquets fora</translation>
+            <translation>Paquets de sortida</translation>
         </message>
         <message>
             <location line="+5" />
             <source>Packets in</source>
-            <translation>Paquets dins</translation>
+            <translation>Paquets d'entrada</translation>
         </message>
         <message>
             <location line="+5" />
             <source>Bytes out</source>
-            <translation>Bytes fora</translation>
+            <translation>Bytes de sortida</translation>
         </message>
         <message>
             <location line="+5" />
             <source>Bytes in</source>
-            <translation>Bytes en</translation>
+            <translation>Bytes d'entrada</translation>
         </message>
         <message>
             <location line="+9" />
@@ -257,17 +258,17 @@
         <message>
             <location line="+37" />
             <source>Close</source>
-            <translation>Tancar</translation>
+            <translation>Tanca</translation>
         </message>
         <message>
             <location filename="../gui/GameDebugDialog.cpp" line="+193" />
             <source>%1 packets in, %2 out, %3 dropped</source>
-            <translation>Paquets%1entrats,%2sortits,%3caigut</translation>
+            <translation>%1 paquets d'entrada, %2 de sortida, %3 descartats</translation>
         </message>
         <message>
             <location line="+16" />
             <source>we opened it</source>
-            <translation>l'hem obert</translation>
+            <translation>obert per nosaltres</translation>
         </message>
         <message>
             <location line="+0" />
@@ -278,19 +279,19 @@
             <location line="+2" />
             <source>used %n time(s)</source>
             <translation>
-                <numerusform>temps(s)%nutilitzat</numerusform>
-                <numerusform>temps(s)%nutilitzat</numerusform>
+                <numerusform>utilitzat %n vegada</numerusform>
+                <numerusform>utilitzat %n vegades</numerusform>
             </translation>
         </message>
         <message>
             <location line="+16" />
             <source>no GXS tunnels</source>
-            <translation>sense túnels GXS</translation>
+            <translation>cap túnel GXS</translation>
         </message>
         <message>
             <location line="+16" />
             <source>we host (%1)</source>
-            <translation>allotgem (%1)</translation>
+            <translation>som amfitrions (%1)</translation>
         </message>
         <message>
             <location line="+3" />
@@ -305,37 +306,37 @@
         <message>
             <location line="+0" />
             <source>, NOT confirmed by the host yet</source>
-            <translation>, NO confirmat per l'amfitrió encara</translation>
+            <translation>, encara NO confirmat per l'amfitrió</translation>
         </message>
         <message>
             <location line="+8" />
             <source>Seat %1%2</source>
-            <translation>Seient%1%2</translation>
+            <translation>Seient %1%2</translation>
         </message>
         <message>
             <location line="+0" />
             <source> (we)</source>
-            <translation>(nosaltres)</translation>
+            <translation> (nosaltres)</translation>
         </message>
         <message>
             <location line="+3" />
             <source>, kept for %1</source>
-            <translation>, conservat per a %1</translation>
+            <translation>, conservat durant %1</translation>
         </message>
         <message>
             <location line="+2" />
             <source>, invitation arrived</source>
-            <translation>, va arribar la invitació</translation>
+            <translation>, ha arribat la invitació</translation>
         </message>
         <message>
             <location line="+0" />
             <source>, tunnel up, no receipt yet</source>
-            <translation>, túnel cap amunt, encara no hi ha rebut</translation>
+            <translation>, túnel actiu, encara sense confirmació de recepció</translation>
         </message>
         <message>
             <location line="+0" />
             <source>, tunnel not up</source>
-            <translation>, túnel no amunt</translation>
+            <translation>, túnel no actiu</translation>
         </message>
         <message>
             <location line="+6" />
@@ -350,7 +351,7 @@
         <message>
             <location line="+6" />
             <source>Invitation %1 %2</source>
-            <translation>Invitació%1%2</translation>
+            <translation>Invitació %1 %2</translation>
         </message>
         <message>
             <location line="+1" />
@@ -360,12 +361,12 @@
         <message>
             <location line="+1" />
             <source>received %1</source>
-            <translation>rebut %1</translation>
+            <translation>rebuda %1</translation>
         </message>
         <message>
             <location line="+6" />
             <source>no tables or invitations</source>
-            <translation>sense taules ni invitacions</translation>
+            <translation>cap taula ni invitació</translation>
         </message>
     </context>
     <context>
@@ -378,17 +379,17 @@
         <message>
             <location line="+4" />
             <source>Please choose one of your identities.</source>
-            <translation>Si us plau, trieu una de les vostres identitats.</translation>
+            <translation>Tria una de les teves identitats.</translation>
         </message>
         <message>
             <location line="+4" />
             <source>%1 allows at most %2 players.</source>
-            <translation>%1 permet com a màxim jugadors %2.</translation>
+            <translation>%1 admet com a màxim %2 jugadors.</translation>
         </message>
         <message>
             <location line="+4" />
             <source>Invite at least %1 players.</source>
-            <translation>Convida almenys jugadors de %1.</translation>
+            <translation>Convida almenys %1 jugadors.</translation>
         </message>
         <message>
             <location line="+12" />
@@ -403,17 +404,17 @@
         <message>
             <location line="+47" />
             <source>the host invited us again – answering on this tunnel</source>
-            <translation>l'amfitrió ens va tornar a convidar – responent en aquest túnel</translation>
+            <translation>l'amfitrió ens ha tornat a convidar – responent per aquest túnel</translation>
         </message>
         <message>
             <location line="+12" />
             <source>ignored: invitation is from another identity</source>
-            <translation>ignorat: la invitació és d'una altra identitat</translation>
+            <translation>ignorada: la invitació és d'una altra identitat</translation>
         </message>
         <message>
             <location line="+20" />
             <source>no table or invitation with this id here (%1)</source>
-            <translation>no hi ha cap taula ni invitació amb aquest identificador aquí (%1)</translation>
+            <translation>aquí no hi ha cap taula ni invitació amb aquest id (%1)</translation>
         </message>
         <message>
             <location line="+39" />
@@ -423,7 +424,7 @@
         <message>
             <location line="+9" />
             <source>invitation to %1 received</source>
-            <translation>invitació a%1rebuda</translation>
+            <translation>invitació a %1 rebuda</translation>
         </message>
     </context>
     <context>
@@ -431,83 +432,83 @@
         <message>
             <location filename="../core/GameSession.cpp" line="+306" />
             <source>talking to the host over another tunnel from now on</source>
-            <translation>parlant amb l'amfitrió per un altre túnel a partir d'ara</translation>
+            <translation>a partir d'ara es parla amb l'amfitrió per un altre túnel</translation>
         </message>
         <message>
             <location line="+21" />
             <source>our tunnel to the host was closed – reconnecting</source>
-            <translation>el nostre túnel cap a l'amfitrió estava tancat, tornant a connectar</translation>
+            <translation>el nostre túnel cap a l'amfitrió s'ha tancat – reconnectant</translation>
         </message>
         <message>
             <location line="+1" />
             <source>our tunnel to the host is gone – opening a new one</source>
-            <translation>el nostre túnel cap a l'amfitrió ha desaparegut - obre un de nou</translation>
+            <translation>el nostre túnel cap a l'amfitrió ha desaparegut – obrint-ne un de nou</translation>
         </message>
         <message>
             <location line="+6" />
             <source>the host has not confirmed us yet – sending accept again</source>
-            <translation>l'amfitrió encara no ens ha confirmat – enviant acceptar de nou</translation>
+            <translation>l'amfitrió encara no ens ha confirmat – tornant a enviar l'acceptació</translation>
         </message>
         <message>
             <location line="+10" />
             <location line="+205" />
             <source>tunnel to %1 was closed – reconnecting</source>
-            <translation>es va tancar el túnel a%1– tornant a connectar</translation>
+            <translation>el túnel cap a %1 s'ha tancat – reconnectant</translation>
         </message>
         <message>
             <location line="-204" />
             <source>tunnel to %1 is gone – opening a new one</source>
-            <translation>túnel a%1ha desaparegut – obre un de nou</translation>
+            <translation>el túnel cap a %1 ha desaparegut – obrint-ne un de nou</translation>
         </message>
         <message>
             <location line="+38" />
             <source>late join: takes over the bot</source>
-            <translation>late join: es fa càrrec del bot</translation>
+            <translation>entrada tardana: substitueix el bot</translation>
         </message>
         <message>
             <location line="+10" />
             <source>%1 from an identity not expected at this table</source>
-            <translation>%1 d'una identitat que no s'esperava en aquesta taula</translation>
+            <translation>%1 d'una identitat no esperada en aquesta taula</translation>
         </message>
         <message>
             <location line="+25" />
             <source>%1 joined the table</source>
-            <translation>%1 es va unir a la taula</translation>
+            <translation>%1 s'ha unit a la taula</translation>
         </message>
         <message>
             <location line="+7" />
             <source>accept again – confirming once more</source>
-            <translation>acceptar de nou – confirmant una vegada més</translation>
+            <translation>nova acceptació – confirmant un altre cop</translation>
         </message>
         <message>
             <location line="+6" />
             <source>accept during the game – sending the start again</source>
-            <translation>acceptar durant el joc – enviant de nou l'inici</translation>
+            <translation>acceptació durant la partida – tornant a enviar l'inici</translation>
         </message>
         <message>
             <location line="+17" />
             <source>left the table</source>
-            <translation>va deixar la taula</translation>
+            <translation>ha deixat la taula</translation>
         </message>
         <message>
             <location line="+10" />
             <source>%1 not from the host – ignored</source>
-            <translation>%1 no de l'amfitrió – ignorat</translation>
+            <translation>%1 no ve de l'amfitrió – ignorat</translation>
         </message>
         <message>
             <location line="+13" />
             <source>the game started</source>
-            <translation>el joc va començar</translation>
+            <translation>la partida ha començat</translation>
         </message>
         <message>
             <location line="+6" />
             <source>start ignored: %1 seats</source>
-            <translation>inici ignorat: seients %1</translation>
+            <translation>inici ignorat: %1 seients</translation>
         </message>
         <message>
             <location line="+23" />
             <source>The game started without you.</source>
-            <translation>El joc va començar sense tu.</translation>
+            <translation>La partida ha començat sense tu.</translation>
         </message>
         <message>
             <location line="+2" />
@@ -517,22 +518,22 @@
         <message>
             <location line="+2" />
             <source>The host closed the table.</source>
-            <translation>L'amfitrió va tancar la taula.</translation>
+            <translation>L'amfitrió ha tancat la taula.</translation>
         </message>
         <message>
             <location line="+12" />
             <source>Connected to the host again.</source>
-            <translation>Connectat de nou a l'amfitrió.</translation>
+            <translation>Tornes a estar connectat a l'amfitrió.</translation>
         </message>
         <message>
             <location line="+6" />
             <source>the tunnel to the host was closed – reconnecting</source>
-            <translation>el túnel cap a l'amfitrió estava tancat, tornant a connectar-se</translation>
+            <translation>el túnel cap a l'amfitrió s'ha tancat – reconnectant</translation>
         </message>
         <message>
             <location line="+7" />
             <source>Connection to the host lost, waiting for it to come back…</source>
-            <translation>S'ha perdut la connexió amb l'amfitrió, esperant que torni...</translation>
+            <translation>S'ha perdut la connexió amb l'amfitrió, esperant que torni…</translation>
         </message>
         <message>
             <location line="+3" />
@@ -542,7 +543,7 @@
         <message>
             <location line="+49" />
             <source>lost the connection</source>
-            <translation>perdut la connexió</translation>
+            <translation>ha perdut la connexió</translation>
         </message>
         <message>
             <location line="+21" />
@@ -552,37 +553,37 @@
         <message>
             <location line="+8" />
             <source>%1 %2 – a bot plays on.</source>
-            <translation>%1 %2: hi juga un bot.</translation>
+            <translation>%1 %2 – un bot continua jugant.</translation>
         </message>
         <message>
             <location line="+38" />
             <source>%1 joined and takes over from the bot.</source>
-            <translation>%1 es va unir i agafa el relleu del bot.</translation>
+            <translation>%1 s'ha unit i substitueix el bot.</translation>
         </message>
         <message>
             <location line="+37" />
             <source>start pressed</source>
-            <translation>començar premut</translation>
+            <translation>inici premut</translation>
         </message>
         <message>
             <location line="+3" />
             <source>%1 has not joined (yet) – a bot keeps the seat</source>
-            <translation>%1 no s'ha unit (encara) – un bot manté el seient</translation>
+            <translation>%1 (encara) no s'ha unit – un bot ocupa el seient</translation>
         </message>
         <message>
             <location line="+87" />
             <source>seq %1, hash %2</source>
-            <translation>seq%1, hash %2</translation>
+            <translation>seq %1, hash %2</translation>
         </message>
         <message>
             <location line="+47" />
             <source>You closed the table.</source>
-            <translation>Vas tancar la taula.</translation>
+            <translation>Has tancat la taula.</translation>
         </message>
         <message>
             <location line="+5" />
             <source>You left the table.</source>
-            <translation>Vas abandonar la taula.</translation>
+            <translation>Has deixat la taula.</translation>
         </message>
         <message>
             <location line="+7" />
@@ -602,27 +603,27 @@
         <message>
             <location line="+8" />
             <source>You're in! Waiting for the host to start the game</source>
-            <translation>Estàs dins! Esperant que l'amfitrió comenci el joc</translation>
+            <translation>Ja hi ets! Esperant que l'amfitrió comenci la partida</translation>
         </message>
         <message>
             <location line="+1" />
             <source>Telling %1 that you join…</source>
-            <translation>Dient a%1que t'uneixes a...</translation>
+            <translation>Avisant %1 que t'hi uneixes…</translation>
         </message>
         <message>
             <location line="+7" />
             <source>%1 joined, waiting for %2 more</source>
-            <translation>%1 s'ha unit, esperant que%2més</translation>
+            <translation>%1 presents, esperant %2 més</translation>
         </message>
         <message>
             <location line="+1" />
             <source>Everyone is here – start when you're ready!</source>
-            <translation>Tothom és aquí: comença quan estiguis preparat!</translation>
+            <translation>Ja hi som tots – comença quan vulguis!</translation>
         </message>
         <message>
             <location line="+1" />
             <source>Nobody else is coming – the computer fills the seats!</source>
-            <translation>No ve ningú més: l'ordinador omple els seients!</translation>
+            <translation>No vindrà ningú més – l'ordinador ocupa els seients!</translation>
         </message>
         <message>
             <location line="+2" />
@@ -632,7 +633,7 @@
         <message>
             <location line="+8" />
             <source>Connection lost…</source>
-            <translation>S'ha perdut la connexió...</translation>
+            <translation>Connexió perduda…</translation>
         </message>
         <message>
             <location line="+2" />
@@ -642,17 +643,17 @@
         <message>
             <location line="+2" />
             <source>Invitation received, deciding…</source>
-            <translation>Invitació rebuda, decidint...</translation>
+            <translation>Invitació rebuda, decidint…</translation>
         </message>
         <message>
             <location line="+1" />
             <source>Invitation sent…</source>
-            <translation>Invitació enviada...</translation>
+            <translation>Invitació enviada…</translation>
         </message>
         <message>
             <location line="+0" />
             <source>Connecting to %1…</source>
-            <translation>S'està connectant a%1…</translation>
+            <translation>Connectant amb %1…</translation>
         </message>
         <message>
             <location line="+1" />
@@ -663,37 +664,37 @@
         <message>
             <location line="-51" />
             <source>No answer – bot plays</source>
-            <translation>Sense resposta: el bot juga</translation>
+            <translation>Sense resposta – juga un bot</translation>
         </message>
         <message>
             <location line="+0" />
             <source>Declined</source>
-            <translation>S'ha rebutjat</translation>
+            <translation>Ha rebutjat</translation>
         </message>
         <message>
             <location line="+1" />
             <source>Left – bot plays</source>
-            <translation>Esquerra: el bot juga</translation>
+            <translation>Ha marxat – juga un bot</translation>
         </message>
         <message>
             <location line="+2" />
             <source>Computer player</source>
-            <translation>Reproductor d'ordinador</translation>
+            <translation>Jugador ordinador</translation>
         </message>
         <message>
             <location line="+1" />
             <source>Bot until %1 joins</source>
-            <translation>Bot fins que%1s'uneixi</translation>
+            <translation>Bot fins que s'uneixi %1</translation>
         </message>
         <message>
             <location line="+1" />
             <source>Bot – invitation sent to %1</source>
-            <translation>Bot: invitació enviada a %1</translation>
+            <translation>Bot – invitació enviada a %1</translation>
         </message>
         <message>
             <location line="+1" />
             <source>Bot – still connecting to %1</source>
-            <translation>Bot: encara es connecta a %1</translation>
+            <translation>Bot – encara connectant amb %1</translation>
         </message>
         <message>
             <location line="+43" />
@@ -703,7 +704,7 @@
         <message>
             <location line="+2" />
             <source>Confirming…</source>
-            <translation>S'està confirmant...</translation>
+            <translation>Confirmant…</translation>
         </message>
     </context>
     <context>
@@ -735,27 +736,27 @@
             <location line="-178" />
             <location line="+261" />
             <source>Cards</source>
-            <translation>Targetes</translation>
+            <translation>Cartes</translation>
         </message>
         <message>
             <location line="-227" />
             <source>Show a window when an invitation arrives</source>
-            <translation>Mostra una finestra quan arriba una invitació</translation>
+            <translation>Mostra una finestra quan arribi una invitació</translation>
         </message>
         <message>
             <location line="+7" />
             <source>Without the window, new invitations are counted on the RetroGames button and listed on the page.</source>
-            <translation>Sense la finestra, les invitacions noves es compten al botó RetroGames i s'enumeren a la pàgina.</translation>
+            <translation>Sense la finestra, les invitacions noves es compten al botó de RetroGames i es llisten a la pàgina.</translation>
         </message>
         <message>
             <location line="+13" />
             <source>Beep when an invitation arrives</source>
-            <translation>Bip quan arriba una invitació</translation>
+            <translation>Fes un so quan arribi una invitació</translation>
         </message>
         <message>
             <location line="+7" />
             <source>Only accept invitations from "My players"</source>
-            <translation>Accepteu només invitacions de "Els meus jugadors"</translation>
+            <translation>Accepta només invitacions de «Els meus jugadors»</translation>
         </message>
         <message>
             <location line="+3" />
@@ -765,7 +766,7 @@
         <message>
             <location line="+7" />
             <source>Others are declined automatically, the host sees a bot in that seat.</source>
-            <translation>Altres es rebutgen automàticament, l'amfitrió veu un bot en aquest seient.</translation>
+            <translation>Les altres es rebutgen automàticament i l'amfitrió veu un bot en aquell seient.</translation>
         </message>
         <message>
             <location line="+13" />
@@ -775,17 +776,17 @@
         <message>
             <location line="+6" />
             <source>Show the "Debug…" button on game tables</source>
-            <translation>Mostra el botó "Depura..." a les taules de joc</translation>
+            <translation>Mostra el botó «Depuració…» a les taules de joc</translation>
         </message>
         <message>
             <location line="+3" />
             <source>Opens the debug window of a table: its packets, tunnels and game state</source>
-            <translation>Obre la finestra de depuració d'una taula: els seus paquets, túnels i estat del joc</translation>
+            <translation>Obre la finestra de depuració d'una taula: els seus paquets, túnels i l'estat del joc</translation>
         </message>
         <message>
             <location line="+49" />
             <source>Add the people I play with to "My players" automatically</source>
-            <translation>Afegeix les persones amb qui jugo a "Els meus jugadors" automàticament</translation>
+            <translation>Afegeix automàticament a «Els meus jugadors» la gent amb qui jugo</translation>
         </message>
         <message>
             <location line="+46" />
@@ -795,22 +796,22 @@
         <message>
             <location line="+28" />
             <source>All on</source>
-            <translation>Tot a</translation>
+            <translation>Tots activats</translation>
         </message>
         <message>
             <location line="+7" />
             <source>All off</source>
-            <translation>Tot apagat</translation>
+            <translation>Tots desactivats</translation>
         </message>
         <message>
             <location line="+48" />
             <source>Card back, card faces and table cloth of the card games (One Card, Hearts, Rummy, Poker).</source>
-            <translation>Cartell posterior, cares de cartes i estovalles dels jocs de cartes (One Card, Hearts, Rummy, Poker).</translation>
+            <translation>Revers de les cartes, cares de les cartes i tapet dels jocs de cartes (One Card, Cors, Rummy, Pòquer).</translation>
         </message>
         <message>
             <location line="+15" />
             <source>Card appearance…</source>
-            <translation>Aspecte de la targeta...</translation>
+            <translation>Aparença de les cartes…</translation>
         </message>
     </context>
     <context>
@@ -843,12 +844,12 @@
         <message>
             <location line="+3" />
             <source>Sequence number of the last state this seat shows and the hash of the part of it every seat sees. Seats at the same sequence number must show the same hash; a different hash means the tables are out of sync.</source>
-            <translation>Número de seqüència de l'últim estat que mostra aquest seient i el hash de la part que veu cada seient. Els seients amb el mateix número de seqüència han de mostrar el mateix hash; un hash diferent significa que les taules no estan sincronitzades.</translation>
+            <translation>Número de seqüència de l'últim estat que mostra aquest seient i hash de la part que veuen tots els seients. Els seients amb el mateix número de seqüència han de mostrar el mateix hash; un hash diferent vol dir que les taules estan dessincronitzades.</translation>
         </message>
         <message>
             <location line="+13" />
             <source>font-weight: 600;</source>
-            <translation>pes de la lletra: 600;</translation>
+            <translation>font-weight: 600;</translation>
         </message>
         <message>
             <location line="+26" />
@@ -863,7 +864,7 @@
         <message>
             <location line="+7" />
             <source>Show a line for every state this seat received (seq and hash)</source>
-            <translation>Mostra una línia per a cada estat que ha rebut aquest seient (seq i hash)</translation>
+            <translation>Mostra una línia per cada estat que ha rebut aquest seient (seq i hash)</translation>
         </message>
         <message>
             <location line="+3" />
@@ -873,7 +874,7 @@
         <message>
             <location line="+35" />
             <source>Time</source>
-            <translation>Temps</translation>
+            <translation>Hora</translation>
         </message>
         <message>
             <location line="+5" />
@@ -883,7 +884,7 @@
         <message>
             <location line="+5" />
             <source>Peer</source>
-            <translation>Peer</translation>
+            <translation>Parell</translation>
         </message>
         <message>
             <location line="+5" />
@@ -916,7 +917,7 @@
         <message>
             <location line="-72" />
             <source>The last state the host sent to this seat (for the host: the state of its own seat). Own cards and legal moves are only in the state of their seat, so they are not part of the hash.</source>
-            <translation>L'últim estat que l'amfitrió va enviar a aquest seient (per a l'amfitrió: l'estat del seu propi seient). Les cartes pròpies i els moviments legals només es troben a l'estat del seu seient, de manera que no formen part del hash.</translation>
+            <translation>L'últim estat que l'amfitrió ha enviat a aquest seient (per a l'amfitrió: l'estat del seu propi seient). Les cartes pròpies i les jugades permeses només són a l'estat del seu seient, per tant no formen part del hash.</translation>
         </message>
         <message>
             <location line="+21" />
@@ -936,7 +937,7 @@
         <message>
             <location line="+5" />
             <source>Kind</source>
-            <translation>amable</translation>
+            <translation>Tipus</translation>
         </message>
         <message>
             <location line="+5" />
@@ -956,7 +957,7 @@
         <message>
             <location line="+17" />
             <source>Copy the state shown in the State tab</source>
-            <translation>Copieu l'estat que es mostra a la pestanya Estat</translation>
+            <translation>Copia l'estat mostrat a la pestanya Estat</translation>
         </message>
         <message>
             <location line="+3" />
@@ -966,7 +967,7 @@
         <message>
             <location line="+7" />
             <source>Copy game, table, seats, state and events, e.g. to send them to a developer</source>
-            <translation>Copia joc, taula, seients, estat i esdeveniments, p. per enviar-los a un desenvolupador</translation>
+            <translation>Copia el joc, la taula, els seients, l'estat i els esdeveniments, p. ex. per enviar-los a un desenvolupador</translation>
         </message>
         <message>
             <location line="+3" />
@@ -976,17 +977,17 @@
         <message>
             <location line="+7" />
             <source>Save the report to a text file</source>
-            <translation>Deseu l'informe en un fitxer de text</translation>
+            <translation>Desa l'informe en un fitxer de text</translation>
         </message>
         <message>
             <location line="+3" />
             <source>Save report…</source>
-            <translation>Desa l'informe...</translation>
+            <translation>Desa l'informe…</translation>
         </message>
         <message>
             <location line="+20" />
             <source>Close</source>
-            <translation>Tancar</translation>
+            <translation>Tanca</translation>
         </message>
         <message>
             <location filename="../gui/GameTableDebugDialog.cpp" line="-76" />
@@ -996,7 +997,7 @@
         <message>
             <location line="+113" />
             <source>%1 (%2, protocol %3)</source>
-            <translation>%1 (%2, protocol%3)</translation>
+            <translation>%1 (%2, protocol %3)</translation>
         </message>
         <message>
             <location line="+6" />
@@ -1006,17 +1007,17 @@
         <message>
             <location line="+2" />
             <source>host (%1), %2</source>
-            <translation>host (%1), %2</translation>
+            <translation>amfitrió (%1), %2</translation>
         </message>
         <message>
             <location line="+1" />
             <source>guest of %1 as %2, %3</source>
-            <translation>convidat de%1com a%2, %3</translation>
+            <translation>convidat de %1 com a %2, %3</translation>
         </message>
         <message>
             <location line="+4" />
             <source> – tunnel to the host %1: %2</source>
-            <translation>– túnel cap a l'amfitrió%1: %2</translation>
+            <translation> – túnel cap a l'amfitrió %1: %2</translation>
         </message>
         <message>
             <location line="+9" />
@@ -1026,12 +1027,12 @@
         <message>
             <location line="+1" />
             <source>seq %1 · hash %2</source>
-            <translation>seq%1· hash %2</translation>
+            <translation>seq %1 · hash %2</translation>
         </message>
         <message>
             <location line="+19" />
             <source>No game state yet: the game has not started, or this seat has not received a state from the host.</source>
-            <translation>Encara no hi ha estat del joc: el joc no ha començat o aquest seient no ha rebut cap estat de l'amfitrió.</translation>
+            <translation>Encara no hi ha estat de joc: la partida no ha començat, o aquest seient no ha rebut cap estat de l'amfitrió.</translation>
         </message>
         <message>
             <location line="+14" />
@@ -1051,7 +1052,7 @@
         <message>
             <location line="+11" />
             <source>Created: %1</source>
-            <translation>Creat: %1</translation>
+            <translation>Creada: %1</translation>
         </message>
         <message>
             <location line="+1" />
@@ -1081,7 +1082,7 @@
         <message>
             <location line="+7" />
             <source>State (as shown by this seat):</source>
-            <translation>Estat (tal com mostra aquest seient):</translation>
+            <translation>Estat (tal com el mostra aquest seient):</translation>
         </message>
         <message>
             <location line="+1" />
@@ -1140,38 +1141,38 @@
         <message>
             <location line="+8" />
             <source>Seats that are still empty when the game starts are played by the computer.</source>
-            <translation>Els seients que encara estan buits quan comença el joc són jugats per l'ordinador.</translation>
+            <translation>Els seients que encara estiguin buits quan comenci la partida els jugarà l'ordinador.</translation>
         </message>
         <message>
             <location line="+37" />
             <source>Start game</source>
-            <translation>Comença el joc</translation>
+            <translation>Comença la partida</translation>
         </message>
         <message>
             <location line="+91" />
             <source>State, sequence number and state hash of this table, its seats and every message of the table. Players looking at the same sequence number must see the same hash.</source>
-            <translation>Estat, número de seqüència i hash d'estat d'aquesta taula, els seus seients i tots els missatges de la taula. Els jugadors que miren el mateix número de seqüència han de veure el mateix hash.</translation>
+            <translation>Estat, número de seqüència i hash de l'estat d'aquesta taula, dels seus seients i de cada missatge de la taula. Els jugadors que vegin el mateix número de seqüència han de veure el mateix hash.</translation>
         </message>
         <message>
             <location line="+3" />
             <source>Debug…</source>
-            <translation>Depuració...</translation>
+            <translation>Depuració…</translation>
         </message>
         <message>
             <location line="+7" />
             <location filename="../gui/GameWindow.cpp" line="+159" />
             <source>Leave table</source>
-            <translation>Surt de la taula</translation>
+            <translation>Deixa la taula</translation>
         </message>
         <message>
             <location filename="../gui/GameWindow.cpp" line="+0" />
             <source>Close</source>
-            <translation>Tancar</translation>
+            <translation>Tanca</translation>
         </message>
         <message>
             <location line="+17" />
             <source>Leave this table?</source>
-            <translation>Deixar aquesta taula?</translation>
+            <translation>Vols deixar aquesta taula?</translation>
         </message>
     </context>
     <context>
@@ -1184,12 +1185,12 @@
         <message>
             <location line="+3" />
             <source>The classic trick-taking card game for 4 players. Pass three cards, avoid hearts and the queen of spades – or take them all and shoot the moon! Lowest score wins.</source>
-            <translation>El clàssic joc de cartes per fer trucs per a 4 jugadors. Passa tres cartes, evita els cors i la reina de piques, o agafa-les totes i dispara a la lluna! La puntuació més baixa guanya.</translation>
+            <translation>El clàssic joc de bases per a 4 jugadors. Passa tres cartes, evita els cors i la dama de piques – o endu-te'ls tots i dispara a la lluna! Guanya la puntuació més baixa.</translation>
         </message>
         <message>
             <location filename="../games/hearts/HeartsProtocol.cpp" line="+164" />
             <source>clubs</source>
-            <translation>clubs</translation>
+            <translation>trèvols</translation>
         </message>
         <message>
             <location line="+1" />
@@ -1214,17 +1215,17 @@
         <message>
             <location line="+1" />
             <source>Pass 3 cards to the right</source>
-            <translation>Passeu 3 cartes a la dreta</translation>
+            <translation>Passa 3 cartes a la dreta</translation>
         </message>
         <message>
             <location line="+1" />
             <source>Pass 3 cards across</source>
-            <translation>Passa 3 cartes a través</translation>
+            <translation>Passa 3 cartes al de davant</translation>
         </message>
         <message>
             <location line="+2" />
             <source>No passing this hand</source>
-            <translation>No passar aquesta mà</translation>
+            <translation>En aquesta mà no es passen cartes</translation>
         </message>
         <message>
             <location line="+6" />
@@ -1234,37 +1235,37 @@
         <message>
             <location line="+5" />
             <source>Hand %1 – %2.</source>
-            <translation>Mà%1–%2.</translation>
+            <translation>Mà %1 – %2.</translation>
         </message>
         <message>
             <location line="+2" />
             <source>Cards passed.</source>
-            <translation>Targetes passades.</translation>
+            <translation>Cartes passades.</translation>
         </message>
         <message>
             <location line="+4" />
             <source>Hearts are broken!</source>
-            <translation>Els cors estan trencats!</translation>
+            <translation>S'han obert els cors!</translation>
         </message>
         <message>
             <location line="+2" />
             <source>%1 took the trick (+%2).</source>
-            <translation>%1 va agafar el truc (+ %2).</translation>
+            <translation>%1 s'endú la basa (+%2).</translation>
         </message>
         <message>
             <location line="+1" />
             <source>%1 took the trick.</source>
-            <translation>%1 va prendre el truc.</translation>
+            <translation>%1 s'endú la basa.</translation>
         </message>
         <message>
             <location line="+2" />
             <source>%1 shot the moon!</source>
-            <translation>%1 va disparar la lluna!</translation>
+            <translation>%1 ha disparat a la lluna!</translation>
         </message>
         <message>
             <location line="+4" />
             <source>%1 won the game with %2 points!</source>
-            <translation>%1 va guanyar el joc amb punts %2!</translation>
+            <translation>%1 ha guanyat la partida amb %2 punts!</translation>
         </message>
     </context>
     <context>
@@ -1282,7 +1283,7 @@
         <message>
             <location line="+63" />
             <source>Hand over</source>
-            <translation>Entrega</translation>
+            <translation>Mà acabada</translation>
         </message>
         <message>
             <location line="+44" />
@@ -1297,7 +1298,7 @@
         <message>
             <location line="+3" />
             <source>Change card design and table colour</source>
-            <translation>Canvia el disseny de la targeta i el color de la taula</translation>
+            <translation>Canvia el disseny de les cartes i el color de la taula</translation>
         </message>
         <message>
             <location line="+7" />
@@ -1307,7 +1308,7 @@
         <message>
             <location line="+3" />
             <source>Sound effects on/off</source>
-            <translation>Efectes de so activat/desactivat</translation>
+            <translation>Efectes de so activats/desactivats</translation>
         </message>
     </context>
     <context>
@@ -1315,7 +1316,7 @@
         <message>
             <location filename="../gui/IncomingInviteDialog.ui" line="+14" />
             <source>Game invitation</source>
-            <translation>Invitació de joc</translation>
+            <translation>Invitació a jugar</translation>
         </message>
         <message>
             <location line="+45" />
@@ -1325,7 +1326,7 @@
         <message>
             <location line="+25" />
             <source>The game you are invited to</source>
-            <translation>El joc al qual estàs convidat</translation>
+            <translation>El joc al qual et conviden</translation>
         </message>
         <message>
             <location line="+61" />
@@ -1340,17 +1341,17 @@
         <message>
             <location line="+3" />
             <source>Keep the invitation in the RetroGames page</source>
-            <translation>Conserveu la invitació a la pàgina de RetroGames</translation>
+            <translation>Desa la invitació a la pàgina de RetroGames</translation>
         </message>
         <message>
             <location line="+20" />
             <source>Decline</source>
-            <translation>Declinar</translation>
+            <translation>Rebutja</translation>
         </message>
         <message>
             <location filename="../gui/IncomingInviteDialog.cpp" line="+53" />
             <source>&lt;b&gt;%1&lt;/b&gt; invites you to a table of &lt;b&gt;%2&lt;/b&gt;.</source>
-            <translation>&lt;b&gt;%1&lt;/b&gt; us convida a una taula de&lt;b&gt;%2&lt;/b&gt;.</translation>
+            <translation>&lt;b&gt;%1&lt;/b&gt; et convida a una taula de &lt;b&gt;%2&lt;/b&gt;.</translation>
         </message>
         <message>
             <location line="+5" />
@@ -1368,12 +1369,12 @@
         <message>
             <location filename="../games/onecard/OneCardModule.cpp" line="+42" />
             <source>One Card</source>
-            <translation>Una targeta</translation>
+            <translation>One Card</translation>
         </message>
         <message>
             <location line="+3" />
             <source>Fast card game for 2 to 4 players. Match the colour or the symbol, hit the next player with Skip, Reverse and Draw cards, and don't forget to call ONE!</source>
-            <translation>Joc de cartes ràpid per a 2 a 4 jugadors. Fes coincidir el color o el símbol, colpeja el següent jugador amb les cartes Saltar, Invertir i Robar, i no t'oblidis de trucar a ONE!</translation>
+            <translation>Joc de cartes ràpid per a 2 a 4 jugadors. Fes coincidir el color o el símbol, ataca el jugador següent amb les cartes Salta, Canvi de sentit i Roba, i no t'oblidis de cridar ONE!</translation>
         </message>
         <message>
             <location filename="../games/onecard/OneCardProtocol.cpp" line="+164" />
@@ -1398,27 +1399,27 @@
         <message>
             <location line="+11" />
             <source>%1 Skip</source>
-            <translation>%1 Omet</translation>
+            <translation>Salta %1</translation>
         </message>
         <message>
             <location line="+1" />
             <source>%1 Reverse</source>
-            <translation>%1 invers</translation>
+            <translation>Canvi de sentit %1</translation>
         </message>
         <message>
             <location line="+1" />
             <source>%1 Draw Two</source>
-            <translation>%1 Sorteig dos</translation>
+            <translation>Roba dues %1</translation>
         </message>
         <message>
             <location line="+1" />
             <source>Wild</source>
-            <translation>Salvatge</translation>
+            <translation>Comodí</translation>
         </message>
         <message>
             <location line="+1" />
             <source>Wild Draw Four</source>
-            <translation>Wild Draw Four</translation>
+            <translation>Comodí roba quatre</translation>
         </message>
         <message>
             <location line="+8" />
@@ -1428,72 +1429,72 @@
         <message>
             <location line="+5" />
             <source>Round %1 – %2 starts.</source>
-            <translation>Comença la ronda%1– %2.</translation>
+            <translation>Ronda %1 – comença %2.</translation>
         </message>
         <message>
             <location line="+3" />
             <source>%1 played %2 → %3.</source>
-            <translation>%1 va jugar%2→%3.</translation>
+            <translation>%1 ha jugat %2 → %3.</translation>
         </message>
         <message>
             <location line="+1" />
             <source>%1 played %2.</source>
-            <translation>%1 va jugar a%2.</translation>
+            <translation>%1 ha jugat %2.</translation>
         </message>
         <message>
             <location line="+2" />
             <source>%1 drew a card.</source>
-            <translation>%1 va treure una targeta.</translation>
+            <translation>%1 ha robat una carta.</translation>
         </message>
         <message>
             <location line="+1" />
             <source>%1 could not draw, the deck is empty.</source>
-            <translation>%1 no ha pogut dibuixar, la baralla està buida.</translation>
+            <translation>%1 no ha pogut robar, el munt és buit.</translation>
         </message>
         <message>
             <location line="+2" />
             <source>%1 passed.</source>
-            <translation>%1 aprovat.</translation>
+            <translation>%1 ha passat.</translation>
         </message>
         <message>
             <location line="+2" />
             <source>%1 skipped.</source>
-            <translation>%1 s'ha omès.</translation>
+            <translation>%1 perd el torn.</translation>
         </message>
         <message>
             <location line="+2" />
             <source>Direction reversed.</source>
-            <translation>Direcció invertida.</translation>
+            <translation>S'ha invertit el sentit.</translation>
         </message>
         <message>
             <location line="+2" />
             <source>%1 drew %2 cards.</source>
-            <translation>%1 va treure targetes %2.</translation>
+            <translation>%1 ha robat %2 cartes.</translation>
         </message>
         <message>
             <location line="+2" />
             <source>%1: “ONE!”</source>
-            <translation>%1: "UN!"</translation>
+            <translation>%1: «ONE!»</translation>
         </message>
         <message>
             <location line="+2" />
             <source>%1 caught %2 without ONE!</source>
-            <translation>%1 va atrapar%2sense UNA!</translation>
+            <translation>%1 ha enxampat %2 sense ONE!</translation>
         </message>
         <message>
             <location line="+2" />
             <source>The discard pile was shuffled into the deck.</source>
-            <translation>La pila de descarts es va remenar a la coberta.</translation>
+            <translation>La pila de descart s'ha barrejat al munt.</translation>
         </message>
         <message>
             <location line="+2" />
             <source>%1 won the round (+%2 points).</source>
-            <translation>%1 va guanyar la ronda (+%2punts).</translation>
+            <translation>%1 ha guanyat la ronda (+%2 punts).</translation>
         </message>
         <message>
             <location line="+2" />
             <source>%1 won the match with %2 points!</source>
-            <translation>%1 va guanyar el partit amb punts %2!</translation>
+            <translation>%1 ha guanyat la partida amb %2 punts!</translation>
         </message>
     </context>
     <context>
@@ -1501,12 +1502,12 @@
         <message>
             <location filename="../games/onecard/OneCardColorDialog.ui" line="+14" />
             <source>Choose a colour</source>
-            <translation>Trieu un color</translation>
+            <translation>Tria un color</translation>
         </message>
         <message>
             <location line="+16" />
             <source>Which colour do you want?</source>
-            <translation>De quin color vols?</translation>
+            <translation>Quin color vols?</translation>
         </message>
         <message>
             <location line="+15" />
@@ -1534,22 +1535,22 @@
         <message>
             <location filename="../games/onecard/OneCardTable.ui" line="+14" />
             <source>One Card</source>
-            <translation>Una targeta</translation>
+            <translation>One Card</translation>
         </message>
         <message>
             <location line="+182" />
             <source>Round over</source>
-            <translation>Arrodonit</translation>
+            <translation>Ronda acabada</translation>
         </message>
         <message>
             <location line="+41" />
             <source>Next round</source>
-            <translation>Següent ronda</translation>
+            <translation>Ronda següent</translation>
         </message>
         <message>
             <location line="+60" />
             <source>Sound effects on/off</source>
-            <translation>Efectes de so activat/desactivat</translation>
+            <translation>Efectes de so activats/desactivats</translation>
         </message>
         <message>
             <location line="+3" />
@@ -1559,32 +1560,32 @@
         <message>
             <location line="+52" />
             <source>Keep card</source>
-            <translation>Guarda la targeta</translation>
+            <translation>Queda't la carta</translation>
         </message>
         <message>
             <location line="+3" />
             <source>Keep the card you drew and end your turn</source>
-            <translation>Conserveu la carta que heu dibuixat i acabeu el vostre torn</translation>
+            <translation>Queda't la carta robada i acaba el torn</translation>
         </message>
         <message>
             <location line="+7" />
             <source>Draw</source>
-            <translation>Sorteig</translation>
+            <translation>Roba</translation>
         </message>
         <message>
             <location line="+3" />
             <source>Draw a card (or click the deck)</source>
-            <translation>Dibuixa una carta (o fes clic a la baralla)</translation>
+            <translation>Roba una carta (o fes clic al munt)</translation>
         </message>
         <message>
             <location line="+13" />
             <source>ONE!</source>
-            <translation>UNA!</translation>
+            <translation>ONE!</translation>
         </message>
         <message>
             <location line="+3" />
             <source>Call ONE before or right after playing your second-to-last card</source>
-            <translation>Truca a ONE abans o just després de jugar la teva penúltima carta</translation>
+            <translation>Crida ONE abans o just després de jugar la penúltima carta</translation>
         </message>
     </context>
     <context>
@@ -1597,7 +1598,7 @@
         <message>
             <location line="+0" />
             <source>Connecting…</source>
-            <translation>S'està connectant…</translation>
+            <translation>Connectant…</translation>
         </message>
     </context>
     <context>
@@ -1618,12 +1619,12 @@
         <message>
             <location line="+3" />
             <source>No-limit Texas Hold'em tournament for 2 to 10 players, with a table in the style of PokerTH. Everybody starts with 5,000 chips, the blinds go up every 10 hands – the last player with chips wins.</source>
-            <translation>Torneig de Texas Hold'em sense límit per a 2 a 10 jugadors, amb una taula a l'estil de PokerTH. Tothom comença amb 5.000 fitxes, les cegues pujan cada 10 mans: guanya l'últim jugador amb fitxes.</translation>
+            <translation>Torneig de Texas Hold'em sense límit per a 2 a 10 jugadors, amb una taula a l'estil de PokerTH. Tothom comença amb 5.000 fitxes, les cegues pugen cada 10 mans – guanya l'últim jugador amb fitxes.</translation>
         </message>
         <message>
             <location filename="../games/poker/PokerProtocol.cpp" line="+224" />
             <source>High Card</source>
-            <translation>Targeta alta</translation>
+            <translation>Carta alta</translation>
         </message>
         <message>
             <location line="+1" />
@@ -1633,72 +1634,72 @@
         <message>
             <location line="+1" />
             <source>Two Pair</source>
-            <translation>Dos parells</translation>
+            <translation>Doble parella</translation>
         </message>
         <message>
             <location line="+1" />
             <source>Three of a Kind</source>
-            <translation>Tres d'una espècie</translation>
+            <translation>Trio</translation>
         </message>
         <message>
             <location line="+1" />
             <source>Straight</source>
-            <translation>Recte</translation>
+            <translation>Escala</translation>
         </message>
         <message>
             <location line="+1" />
             <source>Flush</source>
-            <translation>Ras</translation>
+            <translation>Color</translation>
         </message>
         <message>
             <location line="+1" />
             <source>Full House</source>
-            <translation>Ple complet</translation>
+            <translation>Full</translation>
         </message>
         <message>
             <location line="+1" />
             <source>Four of a Kind</source>
-            <translation>Quatre d'una espècie</translation>
+            <translation>Pòquer</translation>
         </message>
         <message>
             <location line="+1" />
             <source>Royal Flush</source>
-            <translation>Escalera Reial</translation>
+            <translation>Escala reial</translation>
         </message>
         <message>
             <location line="+0" />
             <source>Straight Flush</source>
-            <translation>Escalada directa</translation>
+            <translation>Escala de color</translation>
         </message>
         <message>
             <location line="+8" />
             <source>Blind %1</source>
-            <translation>Cec %1</translation>
+            <translation>Cega %1</translation>
         </message>
         <message>
             <location line="+1" />
             <source>Fold</source>
-            <translation>Plegar</translation>
+            <translation>Retira't</translation>
         </message>
         <message>
             <location line="+1" />
             <source>Check</source>
-            <translation>Comprovar</translation>
+            <translation>Passa</translation>
         </message>
         <message>
             <location line="+1" />
             <source>Call</source>
-            <translation>Truca</translation>
+            <translation>Iguala</translation>
         </message>
         <message>
             <location line="+1" />
             <source>Raise %1</source>
-            <translation>Aixeca %1</translation>
+            <translation>Apuja %1</translation>
         </message>
         <message>
             <location line="+1" />
             <source>All-In</source>
-            <translation>All-In</translation>
+            <translation>All-in</translation>
         </message>
         <message>
             <location line="+8" />
@@ -1708,72 +1709,72 @@
         <message>
             <location line="+6" />
             <source>— Hand %1 — You deal.</source>
-            <translation>— Mà%1— Vostè tracta.</translation>
+            <translation>— Mà %1 — Reparteixes tu.</translation>
         </message>
         <message>
             <location line="+1" />
             <source>— Hand %1 — %2 deals.</source>
-            <translation>— Mà%1—%2ofertes.</translation>
+            <translation>— Mà %1 — Reparteix %2.</translation>
         </message>
         <message>
             <location line="+1" />
             <source>Blinds go up: %1 / %2.</source>
-            <translation>Pugen les persianes:%1/%2.</translation>
+            <translation>Les cegues pugen: %1 / %2.</translation>
         </message>
         <message>
             <location line="+1" />
             <source>%1 posts the blind (%2).</source>
-            <translation>%1 publica el cec (%2).</translation>
+            <translation>%1 posa la cega (%2).</translation>
         </message>
         <message>
             <location line="+1" />
             <source>%1 folds.</source>
-            <translation>%1 plega.</translation>
+            <translation>%1 es retira.</translation>
         </message>
         <message>
             <location line="+1" />
             <source>%1 checks.</source>
-            <translation>Comprovacions %1.</translation>
+            <translation>%1 passa.</translation>
         </message>
         <message>
             <location line="+1" />
             <source>%1 calls %2.</source>
-            <translation>%1 truca a %2.</translation>
+            <translation>%1 iguala %2.</translation>
         </message>
         <message>
             <location line="+1" />
             <source>%1 raises to %2.</source>
-            <translation>%1 puja a%2.</translation>
+            <translation>%1 apuja a %2.</translation>
         </message>
         <message>
             <location line="+1" />
             <source>%1 is all-in (%2).</source>
-            <translation>%1 és tot-en (%2).</translation>
+            <translation>%1 va all-in (%2).</translation>
         </message>
         <message>
             <location line="+1" />
             <source>Flop: %1 %2 %3</source>
-            <translation>Flop:%1%2 %3</translation>
+            <translation>Flop: %1 %2 %3</translation>
         </message>
         <message>
             <location line="+1" />
             <source>Turn: %1</source>
-            <translation>Torn: %1</translation>
+            <translation>Turn: %1</translation>
         </message>
         <message>
             <location line="+1" />
             <source>River: %1</source>
-            <translation>Riu: %1</translation>
+            <translation>River: %1</translation>
         </message>
         <message>
             <location line="+2" />
             <source>%1 shows %2 %3 – %4.</source>
-            <translation>%1 mostra%2%3 –%4.</translation>
+            <translation>%1 mostra %2 %3 – %4.</translation>
         </message>
         <message>
             <location line="+1" />
             <source>%1 shows %2 %3.</source>
-            <translation>%1 mostra%2%3 .</translation>
+            <translation>%1 mostra %2 %3.</translation>
         </message>
         <message>
             <location line="+2" />
@@ -1783,22 +1784,22 @@
         <message>
             <location line="+1" />
             <source>%1 wins %2 from side pot %3 with %4.</source>
-            <translation>%1 guanya%2del pot lateral%3amb %4.</translation>
+            <translation>%1 guanya %2 del pot secundari %3 amb %4.</translation>
         </message>
         <message>
             <location line="+1" />
             <source>%1 wins %2 with %3.</source>
-            <translation>%1 guanya%2amb%3.</translation>
+            <translation>%1 guanya %2 amb %3.</translation>
         </message>
         <message>
             <location line="+1" />
             <source>%1 is out of chips – place %2.</source>
-            <translation>%1 no té fitxes: col·loqueu %2.</translation>
+            <translation>%1 s'ha quedat sense fitxes – posició %2.</translation>
         </message>
         <message>
             <location line="+1" />
             <source>%1 won the tournament!</source>
-            <translation>%1 va guanyar el torneig!</translation>
+            <translation>%1 ha guanyat el torneig!</translation>
         </message>
     </context>
     <context>
@@ -1816,27 +1817,27 @@
         <message>
             <location line="+6" />
             <source>Default – seat boxes on a full table cloth</source>
-            <translation>Per defecte: caixes de seient sobre una estovalla plena</translation>
+            <translation>Per defecte – caselles dels seients sobre tot el tapet</translation>
         </message>
         <message>
             <location line="+7" />
             <source>Classic – oval table with a wooden rail</source>
-            <translation>Clàssic: taula ovalada amb barana de fusta</translation>
+            <translation>Clàssica – taula ovalada amb vora de fusta</translation>
         </message>
         <message>
             <location line="+10" />
             <source>Bet display</source>
-            <translation>Visualització d'apostes</translation>
+            <translation>Visualització de les apostes</translation>
         </message>
         <message>
             <location line="+6" />
             <source>Bet inside the player box</source>
-            <translation>Aposta dins del quadre de jugador</translation>
+            <translation>Aposta dins la casella del jugador</translation>
         </message>
         <message>
             <location line="+7" />
             <source>Bet next to the player box</source>
-            <translation>Aposta al costat del quadre de jugador</translation>
+            <translation>Aposta al costat de la casella del jugador</translation>
         </message>
     </context>
     <context>
@@ -1850,37 +1851,37 @@
         <message>
             <location line="-290" />
             <source>New tournament</source>
-            <translation>Nou torneig</translation>
+            <translation>Torneig nou</translation>
         </message>
         <message>
             <location line="+125" />
             <source>Check/Fold</source>
-            <translation>Comprovar/plegar</translation>
+            <translation>Passa/Retira't</translation>
         </message>
         <message>
             <location line="+3" />
             <source>When your turn comes: check if you can, otherwise fold</source>
-            <translation>Quan arribi el teu torn: comprova si pots, en cas contrari plega</translation>
+            <translation>Quan et toqui: passa si pots, si no, retira't</translation>
         </message>
         <message>
             <location line="+25" />
             <source>Min</source>
-            <translation>Min</translation>
+            <translation>Mín</translation>
         </message>
         <message>
             <location line="+3" />
             <source>Smallest raise</source>
-            <translation>Pujada més petita</translation>
+            <translation>Apujada mínima</translation>
         </message>
         <message>
             <location line="+7" />
             <source>½ Pot</source>
-            <translation>½ Pot</translation>
+            <translation>½ pot</translation>
         </message>
         <message>
             <location line="+3" />
             <source>Raise half the pot</source>
-            <translation>Aixequeu la meitat de l'olla</translation>
+            <translation>Apuja la meitat del pot</translation>
         </message>
         <message>
             <location line="+7" />
@@ -1890,47 +1891,47 @@
         <message>
             <location line="+3" />
             <source>Raise the size of the pot</source>
-            <translation>Puja la mida de l'olla</translation>
+            <translation>Apuja l'import del pot</translation>
         </message>
         <message>
             <location line="+39" />
             <source>Fold</source>
-            <translation>Plegar</translation>
+            <translation>Retira't</translation>
         </message>
         <message>
             <location line="+3" />
             <source>Give up this hand</source>
-            <translation>Renuncia a aquesta mà</translation>
+            <translation>Abandona aquesta mà</translation>
         </message>
         <message>
             <location line="+7" />
             <source>Check</source>
-            <translation>Comprovar</translation>
+            <translation>Passa</translation>
         </message>
         <message>
             <location line="+3" />
             <source>Check, or call the current bet</source>
-            <translation>Comprova o truca l'aposta actual</translation>
+            <translation>Passa, o iguala l'aposta actual</translation>
         </message>
         <message>
             <location line="+7" />
             <source>Raise</source>
-            <translation>Aixecar</translation>
+            <translation>Apuja</translation>
         </message>
         <message>
             <location line="+3" />
             <source>Bet or raise the amount on the left</source>
-            <translation>Aposta o puja l'import de l'esquerra</translation>
+            <translation>Aposta o apuja l'import de l'esquerra</translation>
         </message>
         <message>
             <location line="+7" />
             <source>All-In</source>
-            <translation>All-In</translation>
+            <translation>All-in</translation>
         </message>
         <message>
             <location line="+3" />
             <source>Put all your chips in</source>
-            <translation>Posa totes les teves fitxes a</translation>
+            <translation>Hi poses totes les fitxes</translation>
         </message>
         <message>
             <location line="+64" />
@@ -1948,12 +1949,12 @@
         <message>
             <location line="-41" />
             <source>Blinds</source>
-            <translation>Persianes</translation>
+            <translation>Cegues</translation>
         </message>
         <message>
             <location line="+17" />
             <source>Next level</source>
-            <translation>Següent nivell</translation>
+            <translation>Nivell següent</translation>
         </message>
         <message>
             <location line="+17" />
@@ -1963,7 +1964,7 @@
         <message>
             <location line="+20" />
             <source>Game log</source>
-            <translation>Registre del joc</translation>
+            <translation>Registre de la partida</translation>
         </message>
         <message>
             <location line="+15" />
@@ -1973,17 +1974,17 @@
         <message>
             <location line="+3" />
             <source>Table layout, bet display, PokerTH table style</source>
-            <translation>Disseny de la taula, visualització d'apostes, estil de taula PokerTH</translation>
+            <translation>Disposició de la taula, visualització de les apostes, estil de taula PokerTH</translation>
         </message>
         <message>
             <location line="+7" />
             <source>Cards…</source>
-            <translation>Targetes…</translation>
+            <translation>Cartes…</translation>
         </message>
         <message>
             <location line="+3" />
             <source>Card back, card faces and table cloth</source>
-            <translation>Part posterior de la targeta, cares de la targeta i estovalles</translation>
+            <translation>Revers de les cartes, cares de les cartes i tapet</translation>
         </message>
         <message>
             <location line="+7" />
@@ -2001,17 +2002,17 @@
         <message>
             <location filename="../RetroGamesPlugin.cpp" line="+144" />
             <source>&lt;h3&gt;RetroGames&lt;/h3&gt;&lt;p&gt;Play card and board games with your contacts over encrypted GXS tunnels. Empty seats are filled with computer players.&lt;/p&gt;&lt;p&gt;Games:&lt;/p&gt;&lt;ul&gt;</source>
-            <translation>&lt;h3&gt; RetroGames&lt;/h3&gt;&lt;p&gt; Juga a jocs de cartes i de taula amb els teus contactes a través de túnels GXS xifrats. Els seients buits estan plens de reproductors d'ordinador.&lt;/p&gt;&lt;p&gt; Jocs:&lt;/p&gt;&lt;ul&gt;</translation>
+            <translation>&lt;h3&gt;RetroGames&lt;/h3&gt;&lt;p&gt;Juga a jocs de cartes i de taula amb els teus contactes a través de túnels GXS xifrats. Els seients buits els ocupen jugadors ordinador.&lt;/p&gt;&lt;p&gt;Jocs:&lt;/p&gt;&lt;ul&gt;</translation>
         </message>
         <message>
             <location line="+7" />
             <source>&lt;p&gt;Version %1.%2.%3 (commit %4)&lt;/p&gt;</source>
-            <translation>&lt;p&gt; Versió%1.%2.%3(commit%4) &lt;/p&gt;</translation>
+            <translation>&lt;p&gt;Versió %1.%2.%3 (commit %4)&lt;/p&gt;</translation>
         </message>
         <message>
             <location line="+4" />
             <source>About RetroGames</source>
-            <translation>Sobre RetroGames</translation>
+            <translation>Quant a RetroGames</translation>
         </message>
         <message>
             <location filename="../core/GameSession.cpp" line="-891" />
@@ -2026,12 +2027,12 @@
         <message>
             <location line="+1" />
             <source>no own identity on this tunnel</source>
-            <translation>no hi ha identitat pròpia en aquest túnel</translation>
+            <translation>cap identitat pròpia en aquest túnel</translation>
         </message>
         <message>
             <location line="+1" />
             <source>the tunnel leads to ourselves</source>
-            <translation>el túnel ens porta a nosaltres</translation>
+            <translation>el túnel porta a nosaltres mateixos</translation>
         </message>
         <message>
             <location line="+1" />
@@ -2041,7 +2042,7 @@
         <message>
             <location line="+1" />
             <source>the other side is one of our own identities</source>
-            <translation>l'altre costat és una de les nostres pròpies identitats</translation>
+            <translation>l'altre costat és una de les nostres identitats</translation>
         </message>
         <message>
             <location line="+1" />
@@ -2051,27 +2052,27 @@
         <message>
             <location line="+1" />
             <source>the other identity is banned</source>
-            <translation>l'altra identitat està prohibida</translation>
+            <translation>l'altra identitat està bandejada</translation>
         </message>
         <message>
             <location line="+14" />
             <source>empty or too big (limit %1 bytes)</source>
-            <translation>buit o massa gran (límit bytes %1)</translation>
+            <translation>buit o massa gran (límit %1 bytes)</translation>
         </message>
         <message>
             <location line="+14" />
             <source>not a RetroGames packet, or another protocol version</source>
-            <translation>no és un paquet de RetroGames, ni una altra versió de protocol</translation>
+            <translation>no és un paquet de RetroGames, o és una altra versió del protocol</translation>
         </message>
         <message>
             <location line="+8" />
             <source>RetroShare does not know this tunnel (any more)</source>
-            <translation>RetroShare no coneix aquest túnel (ja)</translation>
+            <translation>RetroShare no coneix (ja) aquest túnel</translation>
         </message>
         <message>
             <location line="+16" />
             <source>GXS tunnels are not available</source>
-            <translation>Els túnels GXS no estan disponibles</translation>
+            <translation>els túnels GXS no estan disponibles</translation>
         </message>
         <message>
             <location line="+4" />
@@ -2081,12 +2082,12 @@
         <message>
             <location line="+5" />
             <source>Could not open a tunnel (error %1)</source>
-            <translation>No s'ha pogut obrir un túnel (error%1)</translation>
+            <translation>No s'ha pogut obrir un túnel (error %1)</translation>
         </message>
         <message>
             <location line="+1" />
             <source>could not open a tunnel (error %1)</source>
-            <translation>No s'ha pogut obrir un túnel (error %1)</translation>
+            <translation>no s'ha pogut obrir un túnel (error %1)</translation>
         </message>
         <message>
             <location line="+5" />
@@ -2101,12 +2102,12 @@
         <message>
             <location line="+18" />
             <source>the peer closed its tunnel to us – opening our own</source>
-            <translation>el pare ens va tancar el seu túnel – obrint el nostre</translation>
+            <translation>el parell ha tancat el seu túnel cap a nosaltres – obrint el nostre</translation>
         </message>
         <message>
             <location line="+13" />
             <source>not sent: no tunnel</source>
-            <translation>no enviat: sense túnel</translation>
+            <translation>no enviat: no hi ha túnel</translation>
         </message>
         <message>
             <location line="+8" />
@@ -2116,48 +2117,48 @@
         <message>
             <location line="+6" />
             <source>not sent: RetroShare refused (tunnel unknown)</source>
-            <translation>no enviat: RetroShare rebutjat (túnel desconegut)</translation>
+            <translation>no enviat: RetroShare l'ha rebutjat (túnel desconegut)</translation>
         </message>
         <message>
             <location line="+1" />
             <source>queued, tunnel unknown</source>
-            <translation>en cua, túnel desconegut</translation>
+            <translation>a la cua, túnel desconegut</translation>
         </message>
         <message>
             <location line="+2" />
             <source>queued until the tunnel can talk (%1)</source>
-            <translation>a la cua fins que el túnel pugui parlar (%1)</translation>
+            <translation>a la cua fins que el túnel pugui comunicar (%1)</translation>
         </message>
         <message numerus="yes">
             <location line="+2" />
             <source>%n packet(s) not acknowledged yet</source>
             <translation>
-                <numerusform>Els paquets%nencara no s'han reconegut</numerusform>
-                <numerusform>Els paquets%nencara no s'han reconegut</numerusform>
+                <numerusform>%n paquet encara sense confirmar</numerusform>
+                <numerusform>%n paquets encara sense confirmar</numerusform>
             </translation>
         </message>
         <message>
             <location line="+22" />
             <source>tunnel not used any more, closing it in 5 minutes</source>
-            <translation>el túnel ja no s'utilitza, tancant-lo en 5 minuts</translation>
+            <translation>túnel ja no utilitzat, es tancarà d'aquí a 5 minuts</translation>
         </message>
         <message numerus="yes">
             <location line="+17" />
             <source>closing tunnel (%n packet(s) still not acknowledged)</source>
             <translation>
-                <numerusform>túnel de tancament ( els paquets%nencara no s'han reconegut)</numerusform>
-                <numerusform>túnel de tancament ( els paquets%nencara no s'han reconegut)</numerusform>
+                <numerusform>tancant el túnel (%n paquet encara sense confirmar)</numerusform>
+                <numerusform>tancant el túnel (%n paquets encara sense confirmar)</numerusform>
             </translation>
         </message>
         <message>
             <location line="+1" />
             <source>closing tunnel</source>
-            <translation>túnel de tancament</translation>
+            <translation>tancant el túnel</translation>
         </message>
         <message>
             <location filename="../gui/GameDebugDialog.cpp" line="-237" />
             <source>host</source>
-            <translation>host</translation>
+            <translation>amfitrió</translation>
         </message>
         <message>
             <location line="+1" />
@@ -2177,7 +2178,7 @@
         <message>
             <location line="+1" />
             <source>left</source>
-            <translation>esquerra</translation>
+            <translation>ha marxat</translation>
         </message>
         <message>
             <location line="+1" />
@@ -2201,7 +2202,7 @@
             <location line="+1" />
             <location filename="../gui/GameTableDebugDialog.cpp" line="+1" />
             <source>ended</source>
-            <translation>acabat</translation>
+            <translation>acabada</translation>
         </message>
         <message>
             <location line="+7" />
@@ -2212,15 +2213,15 @@
             <location line="+2" />
             <location filename="../gui/GameTableDebugDialog.cpp" line="-12" />
             <source>gone</source>
-            <translation>marxat</translation>
+            <translation>desaparegut</translation>
         </message>
         <message numerus="yes">
             <location line="+3" />
             <location filename="../gui/GameTableDebugDialog.cpp" line="+3" />
             <source>, %n not acknowledged</source>
             <translation>
-                <numerusform>,%nno reconegut</numerusform>
-                <numerusform>,%nno reconegut</numerusform>
+                <numerusform>, %n sense confirmar</numerusform>
+                <numerusform>, %n sense confirmar</numerusform>
             </translation>
         </message>
         <message>
@@ -2246,7 +2247,7 @@
         <message>
             <location line="+1" />
             <source>%1 days ago</source>
-            <translation>%1 fa dies</translation>
+            <translation>fa %1 dies</translation>
         </message>
         <message>
             <location line="+68" />
@@ -2323,12 +2324,12 @@
             <location line="+87" />
             <location line="+34" />
             <source>RetroGames</source>
-            <translation>RetroJocs</translation>
+            <translation>RetroGames</translation>
         </message>
         <message>
             <location line="+26" />
             <source>Invitations, players, sound effects and cards</source>
-            <translation>Invitacions, jugadors, efectes de so i targetes</translation>
+            <translation>Invitacions, jugadors, efectes de so i cartes</translation>
         </message>
         <message>
             <location line="+3" />
@@ -2338,12 +2339,12 @@
         <message>
             <location line="+7" />
             <source>Packets, tunnels and tables of RetroGames – to find out why a connection does not work</source>
-            <translation>Paquets, túnels i taules de RetroGames – per esbrinar per què una connexió no funciona</translation>
+            <translation>Paquets, túnels i taules de RetroGames – per esbrinar per què no funciona una connexió</translation>
         </message>
         <message>
             <location line="+3" />
             <source>Debug…</source>
-            <translation>Depuració...</translation>
+            <translation>Depuració…</translation>
         </message>
         <message>
             <location line="+35" />
@@ -2358,12 +2359,12 @@
         <message>
             <location line="+8" />
             <source>Play as:</source>
-            <translation>Juga com:</translation>
+            <translation>Juga com a:</translation>
         </message>
         <message>
             <location line="+19" />
             <source>Tick the players to invite – empty seats are played by the computer:</source>
-            <translation>Marqueu els jugadors per convidar: l'ordinador juga els seients buits:</translation>
+            <translation>Marca els jugadors que vols convidar – els seients buits els juga l'ordinador:</translation>
         </message>
         <message>
             <location line="+17" />
@@ -2380,12 +2381,12 @@
         <message>
             <location line="-119" />
             <source>&lt;p align="center"&gt;&lt;b&gt;No players yet&lt;/b&gt;&lt;br/&gt;Everyone you play with is added here automatically.&lt;br/&gt;Add more from &lt;i&gt;All identities&lt;/i&gt; or paste an identity ID below.&lt;/p&gt;</source>
-            <translation>&lt;p align="center"&gt;&lt;b&gt;Encara no hi ha jugadors&lt;/b&gt;&lt;br/&gt; Tothom amb qui jugueu s'afegeix aquí automàticament.&lt;br/&gt;Afegeix més de&lt;i&gt;Totes les identitats&lt;/i&gt;o enganxeu una identitat a continuació. &lt;/p&gt;</translation>
+            <translation>&lt;p align="center"&gt;&lt;b&gt;Encara no hi ha jugadors&lt;/b&gt;&lt;br/&gt;Tothom amb qui jugues s'afegeix aquí automàticament.&lt;br/&gt;Afegeix-ne més des de &lt;i&gt;Totes les identitats&lt;/i&gt; o enganxa un ID d'identitat a sota.&lt;/p&gt;</translation>
         </message>
         <message>
             <location line="+18" />
             <source>Paste an identity ID to add a player…</source>
-            <translation>Enganxeu un identificador d'identitat per afegir un jugador...</translation>
+            <translation>Enganxa un ID d'identitat per afegir un jugador…</translation>
         </message>
         <message>
             <location line="+10" />
@@ -2410,12 +2411,12 @@
         <message>
             <location line="+20" />
             <source>Search by name or ID…</source>
-            <translation>Cerca per nom o ID...</translation>
+            <translation>Cerca per nom o ID…</translation>
         </message>
         <message>
             <location line="+10" />
             <source>Refresh</source>
-            <translation>Actualitzar</translation>
+            <translation>Actualitza</translation>
         </message>
         <message>
             <location line="+9" />
@@ -2436,12 +2437,12 @@
         <message>
             <location line="+46" />
             <source>Play against the computer – all other seats are played by bots</source>
-            <translation>Juga contra l'ordinador: tots els altres seients els juguen robots</translation>
+            <translation>Juga contra l'ordinador – tots els altres seients els juguen bots</translation>
         </message>
         <message>
             <location line="+39" />
             <source>Create table and invite</source>
-            <translation>Crea una taula i convida</translation>
+            <translation>Crea la taula i convida</translation>
         </message>
         <message>
             <location line="+40" />
@@ -2463,7 +2464,7 @@
         <message>
             <location line="-26" />
             <source>Received</source>
-            <translation>Rebut</translation>
+            <translation>Rebuda</translation>
         </message>
         <message>
             <location line="+5" />
@@ -2490,40 +2491,40 @@
             <location filename="../gui/RetroGamesPage.cpp" line="-432" />
             <location line="+75" />
             <source>GXS tunnels not ready yet</source>
-            <translation>Els túnels GXS encara no estan preparats</translation>
+            <translation>Els túnels GXS encara no estan a punt</translation>
         </message>
         <message>
             <location line="-32" />
             <source>%1 players</source>
-            <translation>Jugadors %1</translation>
+            <translation>%1 jugadors</translation>
         </message>
         <message>
             <location line="+1" />
             <source>%1 to %2 players</source>
-            <translation>%1 als jugadors %2</translation>
+            <translation>De %1 a %2 jugadors</translation>
         </message>
         <message numerus="yes">
             <location line="+44" />
             <source>%n game(s)</source>
             <translation>
-                <numerusform>Joc(s) %n</numerusform>
-                <numerusform>Joc(s) %n</numerusform>
+                <numerusform>%n partida</numerusform>
+                <numerusform>%n partides</numerusform>
             </translation>
         </message>
         <message>
             <location line="+0" />
             <source>last played %1</source>
-            <translation>darrera jugada %1</translation>
+            <translation>última partida %1</translation>
         </message>
         <message>
             <location line="+2" />
             <source>Added %1 · no games yet</source>
-            <translation>S'ha afegit%1· encara no hi ha jocs</translation>
+            <translation>Afegit %1 · encara cap partida</translation>
         </message>
         <message>
             <location line="+2" />
             <source>In your players</source>
-            <translation>En els teus jugadors</translation>
+            <translation>Entre els teus jugadors</translation>
         </message>
         <message>
             <location line="+8" />
@@ -2560,12 +2561,12 @@
         <message>
             <location line="-9" />
             <source>Paste the identity ID (32 hexadecimal characters) of the player to add.</source>
-            <translation>Enganxeu l'identificador d'identitat (32 caràcters hexadecimals) del jugador per afegir.</translation>
+            <translation>Enganxa l'ID d'identitat (32 caràcters hexadecimals) del jugador que vols afegir.</translation>
         </message>
         <message>
             <location line="+5" />
             <source>That is one of your own identities.</source>
-            <translation>Aquesta és una de les vostres pròpies identitats.</translation>
+            <translation>És una de les teves pròpies identitats.</translation>
         </message>
         <message>
             <location line="+4" />
@@ -2590,40 +2591,40 @@
         <message>
             <location line="+4" />
             <source>Copy identity ID</source>
-            <translation>Copia l'identificador d'identitat</translation>
+            <translation>Copia l'ID d'identitat</translation>
         </message>
         <message>
             <location line="+20" />
             <source>&lt;span style='color:#c0392b'&gt;%1 has at most %2 players.&lt;/span&gt;</source>
-            <translation>&lt;span style='color:#c0392b'&gt;%1té com a màxim%2jugadors. &lt;/span&gt;</translation>
+            <translation>&lt;span style='color:#c0392b'&gt;%1 admet com a màxim %2 jugadors.&lt;/span&gt;</translation>
         </message>
         <message>
             <location line="+32" />
             <source>&lt;span style='color:gray'&gt;Nobody invited yet – click players above to invite them.&lt;/span&gt;</source>
-            <translation>&lt;span style='color:gray'&gt; Encara no s'ha convidat ningú: feu clic als jugadors de dalt per convidar-los. &lt;/span&gt;</translation>
+            <translation>&lt;span style='color:gray'&gt;Encara no hi ha cap convidat – fes clic als jugadors de dalt per convidar-los.&lt;/span&gt;</translation>
         </message>
         <message>
             <location line="+5" />
             <source>&lt;b&gt;Invited:&lt;/b&gt; %1</source>
-            <translation>&lt;b&gt; Convidat:&lt;/b&gt;%1</translation>
+            <translation>&lt;b&gt;Convidats:&lt;/b&gt; %1</translation>
         </message>
         <message numerus="yes">
             <location line="+87" />
             <source>You + %n invited</source>
             <translation>
-                <numerusform>Tu +%nheu convidat</numerusform>
-                <numerusform>Tu +%nheu convidat</numerusform>
+                <numerusform>Tu + %n convidat</numerusform>
+                <numerusform>Tu + %n convidats</numerusform>
             </translation>
         </message>
         <message>
             <location line="+5" />
             <source>You + %1 invited + %2 computer</source>
-            <translation>Tu +%1convidat +%2ordinador</translation>
+            <translation>Tu + %1 convidats + %2 ordinador</translation>
         </message>
         <message>
             <location line="+46" />
             <source>Join</source>
-            <translation>Uneix-te</translation>
+            <translation>Uneix-t'hi</translation>
         </message>
         <message>
             <location line="+1" />
@@ -2633,7 +2634,7 @@
         <message>
             <location line="+2" />
             <source>Decline</source>
-            <translation>Declinar</translation>
+            <translation>Rebutja</translation>
         </message>
         <message>
             <location line="+5" />
@@ -2648,12 +2649,12 @@
         <message>
             <location line="+2" />
             <source>Leave</source>
-            <translation>marxar</translation>
+            <translation>Surt</translation>
         </message>
         <message>
             <location line="+16" />
             <source>Leave this table?</source>
-            <translation>Deixar aquesta taula?</translation>
+            <translation>Vols deixar aquesta taula?</translation>
         </message>
     </context>
     <context>
@@ -2666,7 +2667,7 @@
         <message>
             <location line="+3" />
             <source>Classic Rummy for 2 to 4 players. Draw, build sets and runs, lay off on any meld on the table and be the first to empty your hand – go out in one turn for a double-scoring "Rummy!"</source>
-            <translation>Rummy clàssic per a 2 a 4 jugadors. Dibuixa, crea sets i carreres, deixa't en qualsevol combinació a la taula i sigues el primer a buidar-te la mà: surt en un torn per un "Rummy!" de doble puntuació.</translation>
+            <translation>El rummy clàssic per a 2 a 4 jugadors. Roba, forma grups i escales, afegeix cartes a qualsevol combinació de la taula i sigues el primer a buidar la mà – tanca en un sol torn per a un «Rummy!» que puntua doble</translation>
         </message>
         <message>
             <location filename="../games/rummy/RummyProtocol.cpp" line="+174" />
@@ -2676,57 +2677,57 @@
         <message>
             <location line="+4" />
             <source>Round %1 – %2 starts.</source>
-            <translation>Comença la ronda%1– %2.</translation>
+            <translation>Ronda %1 – comença %2.</translation>
         </message>
         <message>
             <location line="+1" />
             <source>%1 drew from the deck.</source>
-            <translation>%1 va treure de la coberta.</translation>
+            <translation>%1 ha robat del munt.</translation>
         </message>
         <message>
             <location line="+1" />
             <source>%1 took %2 from the discard pile.</source>
-            <translation>%1 va agafar%2de la pila de descart.</translation>
+            <translation>%1 ha agafat %2 de la pila de descart.</translation>
         </message>
         <message>
             <location line="+1" />
             <source>%1 put down a meld.</source>
-            <translation>%1 va eliminar una fusió.</translation>
+            <translation>%1 ha baixat una combinació.</translation>
         </message>
         <message>
             <location line="+1" />
             <source>%1 laid off %2.</source>
-            <translation>%1 va acomiadar %2.</translation>
+            <translation>%1 ha afegit %2.</translation>
         </message>
         <message>
             <location line="+1" />
             <source>%1 discarded %2.</source>
-            <translation>%1 descartat%2.</translation>
+            <translation>%1 ha descartat %2.</translation>
         </message>
         <message>
             <location line="+1" />
             <source>The discard pile was shuffled into the deck.</source>
-            <translation>La pila de descarts es va remenar a la coberta.</translation>
+            <translation>La pila de descart s'ha barrejat al munt.</translation>
         </message>
         <message>
             <location line="+2" />
             <source>Rummy! %1 went out in one turn: +%2.</source>
-            <translation>Rummy! %1va sortir en un torn: +%2.</translation>
+            <translation>Rummy! %1 ha tancat en un sol torn: +%2.</translation>
         </message>
         <message>
             <location line="+1" />
             <source>%1 went out: +%2.</source>
-            <translation>%1 va sortir: +%2.</translation>
+            <translation>%1 ha tancat: +%2.</translation>
         </message>
         <message>
             <location line="+1" />
             <source>The deck ran out – nobody wins this round.</source>
-            <translation>La baralla es va esgotar: ningú guanya aquesta ronda.</translation>
+            <translation>S'ha acabat el munt – ningú guanya aquesta ronda.</translation>
         </message>
         <message>
             <location line="+1" />
             <source>%1 won the game with %2 points!</source>
-            <translation>%1 va guanyar el joc amb punts %2!</translation>
+            <translation>%1 ha guanyat la partida amb %2 punts!</translation>
         </message>
     </context>
     <context>
@@ -2739,42 +2740,42 @@
         <message>
             <location line="+185" />
             <source>Round over</source>
-            <translation>Arrodonit</translation>
+            <translation>Ronda acabada</translation>
         </message>
         <message>
             <location line="+44" />
             <source>Next round</source>
-            <translation>Següent ronda</translation>
+            <translation>Ronda següent</translation>
         </message>
         <message>
             <location line="+112" />
             <source>Sort by rank</source>
-            <translation>Ordena per rang</translation>
+            <translation>Ordena per valor</translation>
         </message>
         <message>
             <location line="+3" />
             <source>Order the hand by suit or by rank</source>
-            <translation>Ordena la mà per vestit o per rang</translation>
+            <translation>Ordena la mà per pal o per valor</translation>
         </message>
         <message>
             <location line="+7" />
             <source>Meld</source>
-            <translation>Meld</translation>
+            <translation>Baixa</translation>
         </message>
         <message>
             <location line="+3" />
             <source>Put the selected cards down as a set or a run</source>
-            <translation>Posa les cartes seleccionades com un conjunt o una carrera</translation>
+            <translation>Baixa les cartes seleccionades com a grup o escala</translation>
         </message>
         <message>
             <location line="+13" />
             <source>Discard</source>
-            <translation>Descartar</translation>
+            <translation>Descarta</translation>
         </message>
         <message>
             <location line="+3" />
             <source>Discard the selected card and end your turn (or double-click a card)</source>
-            <translation>Descarta la carta seleccionada i acaba el teu torn (o fes doble clic en una carta)</translation>
+            <translation>Descarta la carta seleccionada i acaba el torn (o fes doble clic en una carta)</translation>
         </message>
         <message>
             <location line="+13" />
@@ -2784,7 +2785,7 @@
         <message>
             <location line="+3" />
             <source>Change card design and table colour</source>
-            <translation>Canvia el disseny de la targeta i el color de la taula</translation>
+            <translation>Canvia el disseny de les cartes i el color de la taula</translation>
         </message>
         <message>
             <location line="+7" />
@@ -2794,7 +2795,7 @@
         <message>
             <location line="+3" />
             <source>Sound effects on/off</source>
-            <translation>Efectes de so activat/desactivat</translation>
+            <translation>Efectes de so activats/desactivats</translation>
         </message>
     </context>
     <context>
@@ -2802,12 +2803,12 @@
         <message>
             <location filename="../games/tilerummy/TileModule.cpp" line="+41" />
             <source>Tile Rummy</source>
-            <translation>Rajola Rummy</translation>
+            <translation>Rummy de fitxes</translation>
         </message>
         <message>
             <location line="+3" />
             <source>The rummy game with numbered tiles for 2 to 4 players. Build groups and runs, come out with 30 points, then rearrange the whole table to get rid of your tiles. First with an empty rack wins the round.</source>
-            <translation>El joc de rummy amb fitxes numerades per a 2 a 4 jugadors. Crea grups i carreres, surt amb 30 punts i després reorganitza tota la taula per desfer-te de les teves fitxes. El primer amb un bastidor buit guanya la ronda.</translation>
+            <translation>El rummy amb fitxes numerades per a 2 a 4 jugadors. Forma grups i escales, obre amb 30 punts i després reorganitza tota la taula per desfer-te de les teves fitxes. El primer que buida el faristol guanya la ronda.</translation>
         </message>
         <message>
             <location filename="../games/tilerummy/TileProtocol.cpp" line="+181" />
@@ -2817,27 +2818,27 @@
         <message>
             <location line="+1" />
             <source>Tiles of the table cannot go back to your rack.</source>
-            <translation>Les fitxes de la taula no poden tornar al vostre bastidor.</translation>
+            <translation>Les fitxes de la taula no poden tornar al teu faristol.</translation>
         </message>
         <message>
             <location line="+1" />
             <source>Play at least one tile of your rack, or draw.</source>
-            <translation>Juga almenys una fitxa del teu bastidor o dibuixa.</translation>
+            <translation>Juga almenys una fitxa del teu faristol, o roba.</translation>
         </message>
         <message>
             <location line="+1" />
             <source>Every set on the table must be a valid group or run.</source>
-            <translation>Cada conjunt a la taula ha de ser un grup o cursa vàlid.</translation>
+            <translation>Cada combinació de la taula ha de ser un grup o una escala vàlids.</translation>
         </message>
         <message>
             <location line="+1" />
             <source>Your first play must be worth at least %1 points.</source>
-            <translation>La teva primera jugada ha de valer almenys%1punts.</translation>
+            <translation>La teva primera jugada ha de valer almenys %1 punts.</translation>
         </message>
         <message>
             <location line="+2" />
             <source>Before your first play of %1 points you may only use your own tiles.</source>
-            <translation>Abans de jugar per primera vegada amb els punts %1, només podeu utilitzar les vostres fitxes.</translation>
+            <translation>Abans de la teva primera jugada de %1 punts només pots fer servir les teves fitxes.</translation>
         </message>
         <message>
             <location line="+8" />
@@ -2847,53 +2848,53 @@
         <message>
             <location line="+5" />
             <source>— Round %1 — You start.</source>
-            <translation>— Ronda%1— Comenceu.</translation>
+            <translation>— Ronda %1 — Comences tu.</translation>
         </message>
         <message>
             <location line="+1" />
             <source>— Round %1 — %2 starts.</source>
-            <translation>— Comença la ronda%1— %2.</translation>
+            <translation>— Ronda %1 — Comença %2.</translation>
         </message>
         <message>
             <location line="+1" />
             <source>%1 came out with %2 points.</source>
-            <translation>%1 va sortir amb punts %2.</translation>
+            <translation>%1 ha obert amb %2 punts.</translation>
         </message>
         <message numerus="yes">
             <location line="+1" />
             <source>%1 played %n tile(s).</source>
             <translation>
-                <numerusform>%1 ha jugat fitxes %n.</numerusform>
-                <numerusform>%1 ha jugat fitxes %n.</numerusform>
+                <numerusform>%1 ha jugat %n fitxa.</numerusform>
+                <numerusform>%1 ha jugat %n fitxes.</numerusform>
             </translation>
         </message>
         <message>
             <location line="+1" />
             <source>%1 drew a tile.</source>
-            <translation>%1 va dibuixar una fitxa.</translation>
+            <translation>%1 ha robat una fitxa.</translation>
         </message>
         <message numerus="yes">
             <location line="+1" />
             <source>%1 ran out of time: %n penalty tile(s).</source>
             <translation>
-                <numerusform>%1 es va acabar el temps: fitxa(s) de penalització %n.</numerusform>
-                <numerusform>%1 es va acabar el temps: fitxa(s) de penalització %n.</numerusform>
+                <numerusform>%1 s'ha quedat sense temps: %n fitxa de penalització.</numerusform>
+                <numerusform>%1 s'ha quedat sense temps: %n fitxes de penalització.</numerusform>
             </translation>
         </message>
         <message>
             <location line="+1" />
             <source>%1 passes (the pool is empty).</source>
-            <translation>%1 passa (la piscina està buida).</translation>
+            <translation>%1 passa (la reserva és buida).</translation>
         </message>
         <message>
             <location line="+1" />
             <source>%1 won the round: +%2.</source>
-            <translation>%1 va guanyar la ronda: +%2.</translation>
+            <translation>%1 ha guanyat la ronda: +%2.</translation>
         </message>
         <message>
             <location line="+1" />
             <source>Nobody can play any more – %1 has the lowest rack: +%2.</source>
-            <translation>Ningú pot jugar més:%1té el bastidor més baix: +%2.</translation>
+            <translation>Ningú pot jugar més – %1 té el faristol més baix: +%2.</translation>
         </message>
     </context>
     <context>
@@ -2902,12 +2903,12 @@
             <location filename="../games/tilerummy/TileTable.ui" line="+14" />
             <location line="+514" />
             <source>Tile Rummy</source>
-            <translation>Rajola Rummy</translation>
+            <translation>Rummy de fitxes</translation>
         </message>
         <message>
             <location line="-203" />
             <source>Next round</source>
-            <translation>Següent ronda</translation>
+            <translation>Ronda següent</translation>
         </message>
         <message>
             <location line="+128" />
@@ -2917,7 +2918,7 @@
         <message>
             <location line="+3" />
             <source>Sort your rack by number (groups)</source>
-            <translation>Ordena el teu bastidor per nombre (grups)</translation>
+            <translation>Ordena el faristol per número (grups)</translation>
         </message>
         <message>
             <location line="+7" />
@@ -2927,27 +2928,27 @@
         <message>
             <location line="+3" />
             <source>Sort your rack by colour and number (runs)</source>
-            <translation>Ordena el teu bastidor per color i nombre (trampes)</translation>
+            <translation>Ordena el faristol per color i número (escales)</translation>
         </message>
         <message>
             <location line="+7" />
             <source>Undo</source>
-            <translation>Desfer</translation>
+            <translation>Desfés</translation>
         </message>
         <message>
             <location line="+3" />
             <source>Put everything back as it was at the start of your turn</source>
-            <translation>Posa-ho tot com estava al començament del teu torn</translation>
+            <translation>Torna-ho tot com estava al començament del teu torn</translation>
         </message>
         <message>
             <location line="+7" />
             <source>Draw</source>
-            <translation>Sorteig</translation>
+            <translation>Roba</translation>
         </message>
         <message>
             <location line="+3" />
             <source>End your turn: play the table as it is, or draw a tile</source>
-            <translation>Acaba el teu torn: juga la taula tal com està, o dibuixa una fitxa</translation>
+            <translation>Acaba el torn: juga la taula tal com està, o roba una fitxa</translation>
         </message>
         <message>
             <location line="+64" />
@@ -2965,7 +2966,7 @@
         <message>
             <location line="-41" />
             <source>Pool</source>
-            <translation>Piscina</translation>
+            <translation>Reserva</translation>
         </message>
         <message>
             <location line="+17" />
@@ -2975,17 +2976,17 @@
         <message>
             <location line="+17" />
             <source>Time</source>
-            <translation>Temps</translation>
+            <translation>Hora</translation>
         </message>
         <message>
             <location line="+20" />
             <source>Game log</source>
-            <translation>Registre del joc</translation>
+            <translation>Registre de la partida</translation>
         </message>
         <message>
             <location line="+10" />
             <source>Drag tiles from your rack onto the table. Shift + drag moves a whole set. Drop a tile on another one to push the row aside.</source>
-            <translation>Arrossegueu les fitxes del bastidor a la taula. Maj + arrossegament mou tot un conjunt. Deixeu caure una fitxa sobre una altra per apartar la fila.</translation>
+            <translation>Arrossega fitxes del faristol a la taula. Maj + arrossegar mou una combinació sencera. Deixa anar una fitxa sobre una altra per apartar la fila.</translation>
         </message>
         <message>
             <location line="+18" />
@@ -3003,12 +3004,12 @@
         <message>
             <location filename="../games/hearts/HeartsGame.cpp" line="+88" />
             <source>Hearts needs exactly 4 seats.</source>
-            <translation>Hearts necessita exactament 4 seients.</translation>
+            <translation>Cors necessita exactament 4 seients.</translation>
         </message>
         <message>
             <location line="+5" />
             <source>Cards are dealt. Good luck!</source>
-            <translation>Es reparteixen cartes. Molta sort!</translation>
+            <translation>Cartes repartides. Bona sort!</translation>
         </message>
     </context>
     <context>
@@ -3016,7 +3017,7 @@
         <message>
             <location filename="../games/hearts/HeartsWidgets.cpp" line="+145" />
             <source>NEW</source>
-            <translation>NOU</translation>
+            <translation>NOVA</translation>
         </message>
     </context>
     <context>
@@ -3029,7 +3030,7 @@
         <message>
             <location line="+1" />
             <source>+%1 this hand</source>
-            <translation>+%1aquesta mà</translation>
+            <translation>+%1 aquesta mà</translation>
         </message>
         <message>
             <location line="+1" />
@@ -3044,7 +3045,7 @@
         <message>
             <location line="+11" />
             <source>✓ passed</source>
-            <translation>✓ superat</translation>
+            <translation>✓ ha passat</translation>
         </message>
     </context>
     <context>
@@ -3059,12 +3060,12 @@
             <location line="-3" />
             <location line="+3" />
             <source>Sound off</source>
-            <translation>So apagat</translation>
+            <translation>So desactivat</translation>
         </message>
         <message>
             <location line="+6" />
             <source>Waiting for the host to deal the cards…</source>
-            <translation>Esperant que l'amfitrió reparteixi les cartes...</translation>
+            <translation>Esperant que l'amfitrió reparteixi les cartes…</translation>
         </message>
         <message>
             <location line="+10" />
@@ -3075,100 +3076,100 @@
         <message>
             <location line="-108" />
             <source>&lt;b&gt;Hand %1&lt;/b&gt;&lt;br/&gt;%2&lt;br/&gt;Your score: &lt;b&gt;%3&lt;/b&gt;</source>
-            <translation>&lt;b&gt; Mà%1&lt;/b&gt;&lt;br/&gt;%2&lt;br/&gt;La teva puntuació:&lt;b&gt;%3 &lt;/b&gt;</translation>
+            <translation>&lt;b&gt;Mà %1&lt;/b&gt;&lt;br/&gt;%2&lt;br/&gt;La teva puntuació: &lt;b&gt;%3&lt;/b&gt;</translation>
         </message>
         <message>
             <location line="+2" />
             <source> (+%1)</source>
-            <translation>(+%1)</translation>
+            <translation> (+%1)</translation>
         </message>
         <message>
             <location line="+1" />
             <source>&lt;br/&gt;&lt;span style='color:#ff7a8a'&gt;♥ Hearts broken&lt;/span&gt;</source>
-            <translation>&lt;br/&gt;&lt;span style='color:#ff7a8a'&gt;♥ Cors trencats &lt;/span&gt;</translation>
+            <translation>&lt;br/&gt;&lt;span style='color:#ff7a8a'&gt;♥ Cors oberts&lt;/span&gt;</translation>
         </message>
         <message>
             <location line="+49" />
             <source>Choose 3 cards to pass to %1</source>
-            <translation>Trieu 3 cartes per passar a %1</translation>
+            <translation>Tria 3 cartes per passar a %1</translation>
         </message>
         <message>
             <location line="+1" />
             <source>Your pass</source>
-            <translation>La teva passada</translation>
+            <translation>Les teves cartes per passar</translation>
         </message>
         <message>
             <location line="+5" />
             <source>%1  Pass to %2</source>
-            <translation>%1 Passa a %2</translation>
+            <translation>%1  Passa a %2</translation>
         </message>
         <message numerus="yes">
             <location line="+2" />
             <source>Select %n more card(s)</source>
             <translation>
-                <numerusform>Seleccioneu%nmés targetes</numerusform>
-                <numerusform>Seleccioneu%nmés targetes</numerusform>
+                <numerusform>Selecciona %n carta més</numerusform>
+                <numerusform>Selecciona %n cartes més</numerusform>
             </translation>
         </message>
         <message>
             <location line="+2" />
             <source>Waiting for the others to pass…</source>
-            <translation>Esperant que passin els altres...</translation>
+            <translation>Esperant que els altres passin…</translation>
         </message>
         <message>
             <location line="+6" />
             <source>You take the trick</source>
-            <translation>Tu prens el truc</translation>
+            <translation>T'endús la basa</translation>
         </message>
         <message>
             <location line="+0" />
             <source>%1 takes the trick</source>
-            <translation>%1 agafa el truc</translation>
+            <translation>%1 s'endú la basa</translation>
         </message>
         <message>
             <location line="+2" />
             <source>Your turn</source>
-            <translation>El teu torn</translation>
+            <translation>Et toca</translation>
         </message>
         <message>
             <location line="+1" />
             <source>Lead the 2 of clubs</source>
-            <translation>Liderar el 2 de clubs</translation>
+            <translation>Surt amb el 2 de trèvols</translation>
         </message>
         <message>
             <location line="+1" />
             <source>Your lead</source>
-            <translation>El teu plom</translation>
+            <translation>Surts tu</translation>
         </message>
         <message>
             <location line="+2" />
             <source>%1 is playing…</source>
-            <translation>%1 està jugant...</translation>
+            <translation>%1 està jugant…</translation>
         </message>
         <message>
             <location line="+16" />
             <source>You win the game!</source>
-            <translation>Guanya el joc!</translation>
+            <translation>Has guanyat la partida!</translation>
         </message>
         <message>
             <location line="+1" />
             <source>%1 wins the game</source>
-            <translation>%1 guanya el joc</translation>
+            <translation>%1 guanya la partida</translation>
         </message>
         <message>
             <location line="+2" />
             <source>You shot the moon!</source>
-            <translation>Has disparat la lluna!</translation>
+            <translation>Has disparat a la lluna!</translation>
         </message>
         <message>
             <location line="+0" />
             <source>%1 shot the moon!</source>
-            <translation>%1 va disparar la lluna!</translation>
+            <translation>%1 ha disparat a la lluna!</translation>
         </message>
         <message>
             <location line="+2" />
             <source>Hand %1 over</source>
-            <translation>Entreu%1sobre</translation>
+            <translation>Mà %1 acabada</translation>
         </message>
         <message>
             <location line="+9" />
@@ -3188,12 +3189,12 @@
         <message>
             <location line="+11" />
             <source>&lt;br/&gt;The game ends when someone reaches %1 points – lowest score wins.</source>
-            <translation>&lt;br/&gt; El joc acaba quan algú aconsegueix els punts %1: guanya la puntuació més baixa.</translation>
+            <translation>&lt;br/&gt;La partida acaba quan algú arriba a %1 punts – guanya la puntuació més baixa.</translation>
         </message>
         <message>
             <location line="+4" />
             <source>New game</source>
-            <translation>Joc nou</translation>
+            <translation>Partida nova</translation>
         </message>
         <message>
             <location line="+0" />
@@ -3203,17 +3204,17 @@
         <message>
             <location line="+12" />
             <source>Next hand in %1 s</source>
-            <translation>Pròxima mà a%1s</translation>
+            <translation>Mà següent d'aquí a %1 s</translation>
         </message>
         <message>
             <location line="+1" />
             <source>Waiting for the host…</source>
-            <translation>Esperant l'amfitrió...</translation>
+            <translation>Esperant l'amfitrió…</translation>
         </message>
         <message>
             <location line="+2" />
             <source>Waiting for the host to start a new game…</source>
-            <translation>Esperant que l'amfitrió comenci un joc nou...</translation>
+            <translation>Esperant que l'amfitrió comenci una partida nova…</translation>
         </message>
     </context>
     <context>
@@ -3221,12 +3222,12 @@
         <message>
             <location filename="../games/onecard/OneCardGame.cpp" line="+91" />
             <source>One Card needs 2 to 4 players.</source>
-            <translation>Una carta necessita de 2 a 4 jugadors.</translation>
+            <translation>One Card necessita de 2 a 4 jugadors.</translation>
         </message>
         <message>
             <location line="+3" />
             <source>Cards are dealt. Good luck!</source>
-            <translation>Es reparteixen cartes. Molta sort!</translation>
+            <translation>Cartes repartides. Bona sort!</translation>
         </message>
     </context>
     <context>
@@ -3241,32 +3242,32 @@
             <location line="-3" />
             <location line="+3" />
             <source>Sound off</source>
-            <translation>So apagat</translation>
+            <translation>So desactivat</translation>
         </message>
         <message>
             <location line="+7" />
             <source>Waiting for the host to deal the cards…</source>
-            <translation>Esperant que l'amfitrió reparteixi les cartes...</translation>
+            <translation>Esperant que l'amfitrió reparteixi les cartes…</translation>
         </message>
         <message>
             <location line="+66" />
             <source>Your turn – play the drawn card or keep it</source>
-            <translation>El teu torn: juga la carta robada o guarda-la</translation>
+            <translation>Et toca – juga la carta robada o queda-te-la</translation>
         </message>
         <message>
             <location line="+1" />
             <source>Your turn</source>
-            <translation>El teu torn</translation>
+            <translation>Et toca</translation>
         </message>
         <message>
             <location line="+2" />
             <source>%1's turn</source>
-            <translation>El torn de %1</translation>
+            <translation>Torn de %1</translation>
         </message>
         <message>
             <location line="+2" />
             <source>&lt;b&gt;Round %1&lt;/b&gt;&lt;br/&gt;First to %2 points&lt;br/&gt;Your score: %3</source>
-            <translation>&lt;b&gt; Ronda%1&lt;/b&gt;&lt;br/&gt;Primer a%2punts&lt;br/&gt;La vostra puntuació: %3</translation>
+            <translation>&lt;b&gt;Ronda %1&lt;/b&gt;&lt;br/&gt;El primer a %2 punts&lt;br/&gt;La teva puntuació: %3</translation>
         </message>
         <message>
             <location line="+92" />
@@ -3277,12 +3278,12 @@
         <message>
             <location line="-13" />
             <source>You won the match!</source>
-            <translation>Has guanyat el partit!</translation>
+            <translation>Has guanyat la partida!</translation>
         </message>
         <message>
             <location line="+0" />
             <source>%1 won the match</source>
-            <translation>%1 va guanyar el partit</translation>
+            <translation>%1 ha guanyat la partida</translation>
         </message>
         <message>
             <location line="+2" />
@@ -3292,37 +3293,37 @@
         <message>
             <location line="+0" />
             <source>%1 won the round</source>
-            <translation>%1 va guanyar la ronda</translation>
+            <translation>%1 ha guanyat la ronda</translation>
         </message>
         <message>
             <location line="+7" />
             <source>+%1 points for %2</source>
-            <translation>+%1punts per a %2</translation>
+            <translation>+%1 punts per a %2</translation>
         </message>
         <message>
             <location line="+14" />
             <source>New match</source>
-            <translation>Nou partit</translation>
+            <translation>Partida nova</translation>
         </message>
         <message>
             <location line="+0" />
             <source>Next round</source>
-            <translation>Següent ronda</translation>
+            <translation>Ronda següent</translation>
         </message>
         <message>
             <location line="+11" />
             <source>Next round starts in %1 s</source>
-            <translation>La propera ronda comença a%1s</translation>
+            <translation>La ronda següent comença d'aquí a %1 s</translation>
         </message>
         <message>
             <location line="+1" />
             <source>Waiting for the host…</source>
-            <translation>Esperant l'amfitrió...</translation>
+            <translation>Esperant l'amfitrió…</translation>
         </message>
         <message>
             <location line="+2" />
             <source>Waiting for the host to start a new match…</source>
-            <translation>Esperant que l'amfitrió comenci un partit nou...</translation>
+            <translation>Esperant que l'amfitrió comenci una partida nova…</translation>
         </message>
     </context>
     <context>
@@ -3330,14 +3331,14 @@
         <message>
             <location filename="../games/onecard/OneCardWidgets.cpp" line="+625" />
             <source>%1 forgot to call ONE – click to catch!</source>
-            <translation>%1 s'ha oblidat de trucar a ONE: feu clic per agafar!</translation>
+            <translation>%1 s'ha oblidat de cridar ONE – fes clic per enxampar-lo!</translation>
         </message>
         <message numerus="yes">
             <location line="+89" />
             <source>%n card(s)</source>
             <translation>
-                <numerusform>Targeta(s) %n</numerusform>
-                <numerusform>Targeta(s) %n</numerusform>
+                <numerusform>%n carta</numerusform>
+                <numerusform>%n cartes</numerusform>
             </translation>
         </message>
         <message>
@@ -3358,12 +3359,12 @@
         <message>
             <location line="+13" />
             <source>Catch!</source>
-            <translation>Agafa!</translation>
+            <translation>Enxampat!</translation>
         </message>
         <message>
             <location line="+0" />
             <source>ONE!</source>
-            <translation>UNA!</translation>
+            <translation>ONE!</translation>
         </message>
     </context>
     <context>
@@ -3371,7 +3372,7 @@
         <message>
             <location line="-177" />
             <source>Draw (%1)</source>
-            <translation>Sorteig (%1)</translation>
+            <translation>Roba (%1)</translation>
         </message>
     </context>
     <context>
@@ -3384,7 +3385,7 @@
         <message>
             <location line="+4" />
             <source>Shuffle up and deal!</source>
-            <translation>Barreja i negocia!</translation>
+            <translation>Barregeu i repartiu!</translation>
         </message>
     </context>
     <context>
@@ -3399,13 +3400,13 @@
             <location line="-3" />
             <location line="+3" />
             <source>Sound off</source>
-            <translation>So apagat</translation>
+            <translation>So desactivat</translation>
         </message>
         <message>
             <location line="+6" />
             <location line="+142" />
             <source>Waiting for the host to deal…</source>
-            <translation>Esperant que l'amfitrió tracti...</translation>
+            <translation>Esperant que l'amfitrió reparteixi…</translation>
         </message>
         <message>
             <location line="-131" />
@@ -3418,8 +3419,8 @@
             <location line="-95" />
             <source>in %n hand(s)</source>
             <translation>
-                <numerusform>en%nmà(es)</numerusform>
-                <numerusform>en%nmà(es)</numerusform>
+                <numerusform>d'aquí a %n mà</numerusform>
+                <numerusform>d'aquí a %n mans</numerusform>
             </translation>
         </message>
         <message>
@@ -3430,43 +3431,43 @@
         <message>
             <location line="+4" />
             <source>Finished in place %1</source>
-            <translation>Acabat al lloc %1</translation>
+            <translation>Has acabat en la posició %1</translation>
         </message>
         <message>
             <location line="+1" />
             <source>Your hand: &lt;b&gt;%1&lt;/b&gt;</source>
-            <translation>La teva mà:&lt;b&gt;%1 &lt;/b&gt;</translation>
+            <translation>La teva mà: &lt;b&gt;%1&lt;/b&gt;</translation>
         </message>
         <message>
             <location line="+2" />
             <source>Your cards: %1 %2</source>
-            <translation>Les vostres targetes:%1%2</translation>
+            <translation>Les teves cartes: %1 %2</translation>
         </message>
         <message>
             <location line="+14" />
             <source>Check</source>
-            <translation>Comproveu</translation>
+            <translation>Passa</translation>
         </message>
         <message>
             <location line="+1" />
             <source>Call %1 (all-in)</source>
-            <translation>Truqueu a%1(all-in)</translation>
+            <translation>Iguala %1 (all-in)</translation>
         </message>
         <message>
             <location line="+1" />
             <source>Call %1</source>
-            <translation>Truqueu a %1</translation>
+            <translation>Iguala %1</translation>
         </message>
         <message>
             <location line="+1" />
             <location line="+42" />
             <source>All-In %1</source>
-            <translation>All-In %1</translation>
+            <translation>All-in %1</translation>
         </message>
         <message>
             <location line="-42" />
             <source>All-In</source>
-            <translation>All-In</translation>
+            <translation>All-in</translation>
         </message>
         <message>
             <location line="+16" />
@@ -3476,12 +3477,12 @@
         <message>
             <location line="+0" />
             <source>Raise</source>
-            <translation>Aixecar</translation>
+            <translation>Apuja</translation>
         </message>
         <message>
             <location line="+7" />
             <source>You are out – watching the table</source>
-            <translation>Estàs fora – mirant la taula</translation>
+            <translation>Estàs eliminat – mires la taula</translation>
         </message>
         <message>
             <location line="+1" />
@@ -3491,17 +3492,17 @@
         <message>
             <location line="+0" />
             <source>Your turn</source>
-            <translation>El teu torn</translation>
+            <translation>Et toca</translation>
         </message>
         <message>
             <location line="+1" />
             <source>%1 is thinking…</source>
-            <translation>%1 està pensant...</translation>
+            <translation>%1 està pensant…</translation>
         </message>
         <message>
             <location line="+1" />
             <source>Hand over</source>
-            <translation>Entrega</translation>
+            <translation>Mà acabada</translation>
         </message>
         <message>
             <location line="+1" />
@@ -3516,7 +3517,7 @@
         <message>
             <location line="+1" />
             <source>Raise to %1</source>
-            <translation>Puja a %1</translation>
+            <translation>Apuja a %1</translation>
         </message>
         <message>
             <location line="+9" />
@@ -3531,7 +3532,7 @@
         <message>
             <location line="+9" />
             <source>Place</source>
-            <translation>Lloc</translation>
+            <translation>Posició</translation>
         </message>
         <message>
             <location line="+0" />
@@ -3541,27 +3542,27 @@
         <message>
             <location line="+0" />
             <source>Chips</source>
-            <translation>Xips</translation>
+            <translation>Fitxes</translation>
         </message>
         <message>
             <location line="+12" />
             <source>Waiting for the host to start a new tournament…</source>
-            <translation>Esperant que l'amfitrió comenci un nou torneig...</translation>
+            <translation>Esperant que l'amfitrió comenci un torneig nou…</translation>
         </message>
         <message>
             <location line="+9" />
             <source>Your turn – %1 s</source>
-            <translation>El teu torn –%1s</translation>
+            <translation>Et toca – %1 s</translation>
         </message>
         <message>
             <location line="+4" />
             <source>Next hand in %1 s</source>
-            <translation>Pròxima mà a%1s</translation>
+            <translation>Mà següent d'aquí a %1 s</translation>
         </message>
         <message>
             <location line="+0" />
             <source>Dealing…</source>
-            <translation>Tractant…</translation>
+            <translation>Repartint…</translation>
         </message>
     </context>
     <context>
@@ -3569,7 +3570,7 @@
         <message>
             <location filename="../games/poker/PokerWidgets.cpp" line="+216" />
             <source>Waiting for the host to deal…</source>
-            <translation>Esperant que l'amfitrió tracti...</translation>
+            <translation>Esperant que l'amfitrió reparteixi…</translation>
         </message>
         <message>
             <location line="+110" />
@@ -3579,7 +3580,7 @@
         <message>
             <location line="+4" />
             <source>Pre-Flop</source>
-            <translation>Pre-Flop</translation>
+            <translation>Pre-flop</translation>
         </message>
         <message>
             <location line="+1" />
@@ -3591,48 +3592,48 @@
             <location line="-332" />
             <location line="+333" />
             <source>Turn</source>
-            <translation>Gira</translation>
+            <translation>Turn</translation>
         </message>
         <message>
             <location line="-332" />
             <location line="+333" />
             <source>River</source>
-            <translation>Riu</translation>
+            <translation>River</translation>
         </message>
         <message>
             <location line="-332" />
             <location line="+333" />
             <source>Showdown</source>
-            <translation>Enfrontament</translation>
+            <translation>Showdown</translation>
         </message>
         <message>
             <location line="-332" />
             <location line="+333" />
             <source>Game over</source>
-            <translation>S'ha acabat el joc</translation>
+            <translation>Partida acabada</translation>
         </message>
         <message>
             <location line="-252" />
             <location line="+357" />
             <source>Out · place %1</source>
-            <translation>Fora · lloc %1</translation>
+            <translation>Eliminat · posició %1</translation>
         </message>
         <message>
             <location line="-357" />
             <location line="+357" />
             <source>Out</source>
-            <translation>Fora</translation>
+            <translation>Eliminat</translation>
         </message>
         <message>
             <location line="-335" />
             <location line="+314" />
             <source>+%1</source>
-            <translation>+ %1</translation>
+            <translation>+%1</translation>
         </message>
         <message>
             <location line="-101" />
             <source>Total: </source>
-            <translation>Total:</translation>
+            <translation>Total: </translation>
         </message>
         <message>
             <location line="+7" />
@@ -3647,7 +3648,7 @@
         <message>
             <location line="+13" />
             <source>Blinds: %1/%2   Hand: %3</source>
-            <translation>Persianes:%1/%2Mà: %3</translation>
+            <translation>Cegues: %1/%2   Mà: %3</translation>
         </message>
         <message>
             <location line="+191" />
@@ -3665,7 +3666,7 @@
         <message>
             <location filename="../games/rummy/RummyWidgets.cpp" line="+250" />
             <source>Melds will appear here</source>
-            <translation>Melds apareixerà aquí</translation>
+            <translation>Aquí apareixeran les combinacions</translation>
         </message>
     </context>
     <context>
@@ -3673,12 +3674,12 @@
         <message>
             <location filename="../games/rummy/RummyGame.cpp" line="+90" />
             <source>Rummy needs 2 to 4 players.</source>
-            <translation>Rummy necessita de 2 a 4 jugadors.</translation>
+            <translation>El rummy necessita de 2 a 4 jugadors.</translation>
         </message>
         <message>
             <location line="+4" />
             <source>Cards are dealt. Good luck!</source>
-            <translation>Es reparteixen cartes. Molta sort!</translation>
+            <translation>Cartes repartides. Bona sort!</translation>
         </message>
     </context>
     <context>
@@ -3686,7 +3687,7 @@
         <message>
             <location filename="../games/rummy/RummyWidgets.cpp" line="-116" />
             <source>Deck (%1)</source>
-            <translation>Taula (%1)</translation>
+            <translation>Munt (%1)</translation>
         </message>
         <message>
             <location line="+2" />
@@ -3696,7 +3697,7 @@
         <message>
             <location line="+0" />
             <source>Discard pile</source>
-            <translation>Pila de descarta</translation>
+            <translation>Pila de descart</translation>
         </message>
     </context>
     <context>
@@ -3705,13 +3706,13 @@
             <location filename="../games/rummy/RummyTable.cpp" line="+51" />
             <location line="+34" />
             <source>Sort by suit</source>
-            <translation>Ordena per vestit</translation>
+            <translation>Ordena per pal</translation>
         </message>
         <message>
             <location line="-34" />
             <location line="+34" />
             <source>Sort by rank</source>
-            <translation>Ordena per rang</translation>
+            <translation>Ordena per valor</translation>
         </message>
         <message>
             <location line="+16" />
@@ -3723,12 +3724,12 @@
             <location line="-3" />
             <location line="+3" />
             <source>Sound off</source>
-            <translation>So apagat</translation>
+            <translation>So desactivat</translation>
         </message>
         <message>
             <location line="+6" />
             <source>Waiting for the host to deal the cards…</source>
-            <translation>Esperant que l'amfitrió reparteixi les cartes...</translation>
+            <translation>Esperant que l'amfitrió reparteixi les cartes…</translation>
         </message>
         <message>
             <location line="+12" />
@@ -3739,14 +3740,14 @@
         <message>
             <location line="-122" />
             <source>&lt;b&gt;Round %1&lt;/b&gt;&lt;br/&gt;First to %2 points&lt;br/&gt;Your score: &lt;b&gt;%3&lt;/b&gt;</source>
-            <translation>&lt;b&gt; Ronda%1&lt;/b&gt;&lt;br/&gt;Primer a%2punts&lt;br/&gt;La vostra puntuació:&lt;b&gt;%3 &lt;/b&gt;</translation>
+            <translation>&lt;b&gt;Ronda %1&lt;/b&gt;&lt;br/&gt;El primer a %2 punts&lt;br/&gt;La teva puntuació: &lt;b&gt;%3&lt;/b&gt;</translation>
         </message>
         <message numerus="yes">
             <location line="+26" />
             <source>%n card(s)</source>
             <translation>
-                <numerusform>Targeta(s) %n</numerusform>
-                <numerusform>Targeta(s) %n</numerusform>
+                <numerusform>%n carta</numerusform>
+                <numerusform>%n cartes</numerusform>
             </translation>
         </message>
         <message>
@@ -3768,95 +3769,95 @@
             <location line="+37" />
             <source>Meld %n card(s)</source>
             <translation>
-                <numerusform>Combina les targetes %n</numerusform>
-                <numerusform>Combina les targetes %n</numerusform>
+                <numerusform>Baixa %n carta</numerusform>
+                <numerusform>Baixa %n cartes</numerusform>
             </translation>
         </message>
         <message>
             <location line="+0" />
             <source>Meld</source>
-            <translation>Meld</translation>
+            <translation>Baixa</translation>
         </message>
         <message>
             <location line="+7" />
             <location line="+3" />
             <source>Your turn</source>
-            <translation>El teu torn</translation>
+            <translation>Et toca</translation>
         </message>
         <message>
             <location line="-2" />
             <source>Draw a card: click the deck or the discard pile</source>
-            <translation>Dibuixa una carta: fes clic a la baralla o a la pila de descart</translation>
+            <translation>Roba una carta: fes clic al munt o a la pila de descart</translation>
         </message>
         <message>
             <location line="+4" />
             <source>Select cards to meld or lay off – then discard one card to end your turn</source>
-            <translation>Seleccioneu cartes per combinar o acomiadar i, a continuació, descarteu-ne una per acabar el vostre torn</translation>
+            <translation>Selecciona cartes per baixar o afegir – després descarta una carta per acabar el torn</translation>
         </message>
         <message>
             <location line="+2" />
             <source>Press “Meld” to put these cards down</source>
-            <translation>Premeu "Meld" per deixar aquestes cartes</translation>
+            <translation>Prem «Baixa» per baixar aquestes cartes</translation>
         </message>
         <message>
             <location line="+2" />
             <source>Click a glowing meld to lay off %1, or discard it</source>
-            <translation>Feu clic a una fusió brillant per acomiadar%1o descarteu-la</translation>
+            <translation>Fes clic en una combinació il·luminada per afegir-hi %1, o descarta-la</translation>
         </message>
         <message>
             <location line="+2" />
             <source>Discard %1 to end your turn</source>
-            <translation>Descarta%1per acabar el teu torn</translation>
+            <translation>Descarta %1 per acabar el torn</translation>
         </message>
         <message>
             <location line="+1" />
             <source>You cannot discard the card you just took from the pile</source>
-            <translation>No pots descartar la carta que acabes de treure de la pila</translation>
+            <translation>No pots descartar la carta que acabes d'agafar de la pila</translation>
         </message>
         <message>
             <location line="+2" />
             <source>These cards do not make a set or a run</source>
-            <translation>Aquestes cartes no fan un joc ni una carrera</translation>
+            <translation>Aquestes cartes no formen ni un grup ni una escala</translation>
         </message>
         <message>
             <location line="+2" />
             <source>%1 is playing…</source>
-            <translation>%1 està jugant...</translation>
+            <translation>%1 està jugant…</translation>
         </message>
         <message>
             <location line="+15" />
             <source>You win the game!</source>
-            <translation>Guanya el joc!</translation>
+            <translation>Has guanyat la partida!</translation>
         </message>
         <message>
             <location line="+0" />
             <source>%1 wins the game</source>
-            <translation>%1 guanya el joc</translation>
+            <translation>%1 guanya la partida</translation>
         </message>
         <message>
             <location line="+2" />
             <source>Nobody could go out</source>
-            <translation>Ningú podia sortir</translation>
+            <translation>Ningú no ha pogut tancar</translation>
         </message>
         <message>
             <location line="+2" />
             <source>Rummy! You went out in one turn</source>
-            <translation>Rummy! Has sortit en un torn</translation>
+            <translation>Rummy! Has tancat en un sol torn</translation>
         </message>
         <message>
             <location line="+0" />
             <source>Rummy! %1 went out in one turn</source>
-            <translation>Rummy! %1va sortir en un torn</translation>
+            <translation>Rummy! %1 ha tancat en un sol torn</translation>
         </message>
         <message>
             <location line="+2" />
             <source>You went out!</source>
-            <translation>Has sortit!</translation>
+            <translation>Has tancat!</translation>
         </message>
         <message>
             <location line="+0" />
             <source>%1 went out</source>
-            <translation>%1 va sortir</translation>
+            <translation>%1 ha tancat</translation>
         </message>
         <message>
             <location line="+8" />
@@ -3866,7 +3867,7 @@
         <message>
             <location line="+0" />
             <source>Cards left</source>
-            <translation>Targetes restants</translation>
+            <translation>Cartes restants</translation>
         </message>
         <message>
             <location line="+0" />
@@ -3881,32 +3882,32 @@
         <message>
             <location line="+10" />
             <source>&lt;br/&gt;First to %1 points wins. Cards left count against the others: ace 1, faces 10.</source>
-            <translation>&lt;br/&gt; Guanya els punts primer a %1. Les cartes que queden compten contra les altres: as 1, cares 10.</translation>
+            <translation>&lt;br/&gt;Guanya el primer que arriba a %1 punts. Les cartes restants compten en contra dels altres: as 1, figures 10.</translation>
         </message>
         <message>
             <location line="+4" />
             <source>New game</source>
-            <translation>Joc nou</translation>
+            <translation>Partida nova</translation>
         </message>
         <message>
             <location line="+0" />
             <source>Next round</source>
-            <translation>Següent ronda</translation>
+            <translation>Ronda següent</translation>
         </message>
         <message>
             <location line="+11" />
             <source>Next round in %1 s</source>
-            <translation>Següent ronda a%1s</translation>
+            <translation>Ronda següent d'aquí a %1 s</translation>
         </message>
         <message>
             <location line="+1" />
             <source>Waiting for the host…</source>
-            <translation>Esperant l'amfitrió...</translation>
+            <translation>Esperant l'amfitrió…</translation>
         </message>
         <message>
             <location line="+2" />
             <source>Waiting for the host to start a new game…</source>
-            <translation>Esperant que l'amfitrió comenci un joc nou...</translation>
+            <translation>Esperant que l'amfitrió comenci una partida nova…</translation>
         </message>
     </context>
     <context>
@@ -3914,12 +3915,12 @@
         <message>
             <location filename="../games/tilerummy/TileGame.cpp" line="+73" />
             <source>Tile Rummy needs 2 to 4 players.</source>
-            <translation>Tile Rummy necessita de 2 a 4 jugadors.</translation>
+            <translation>El rummy de fitxes necessita de 2 a 4 jugadors.</translation>
         </message>
         <message>
             <location line="+4" />
             <source>Tiles are shuffled. Good luck!</source>
-            <translation>Les rajoles es barregen. Molta sort!</translation>
+            <translation>Fitxes barrejades. Bona sort!</translation>
         </message>
     </context>
     <context>
@@ -3928,8 +3929,8 @@
             <location filename="../games/tilerummy/TileWidgets.cpp" line="+672" />
             <source>%n tile(s)</source>
             <translation>
-                <numerusform>%n fitxa(s)</numerusform>
-                <numerusform>%n fitxa(s)</numerusform>
+                <numerusform>%n fitxa</numerusform>
+                <numerusform>%n fitxes</numerusform>
             </translation>
         </message>
     </context>
@@ -3945,13 +3946,13 @@
             <location line="-3" />
             <location line="+3" />
             <source>Sound off</source>
-            <translation>So apagat</translation>
+            <translation>So desactivat</translation>
         </message>
         <message>
             <location line="+12" />
             <location line="+140" />
             <source>Waiting for the host to shuffle the tiles…</source>
-            <translation>Esperant que l'amfitrió barregi les fitxes...</translation>
+            <translation>Esperant que l'amfitrió barregi les fitxes…</translation>
         </message>
         <message>
             <location line="-128" />
@@ -3962,12 +3963,12 @@
         <message>
             <location line="-77" />
             <source>Draw</source>
-            <translation>Sorteig</translation>
+            <translation>Roba</translation>
         </message>
         <message>
             <location line="+3" />
             <source>Draw a tile</source>
-            <translation>Dibuixa una rajola</translation>
+            <translation>Roba una fitxa</translation>
         </message>
         <message>
             <location line="+0" />
@@ -3977,12 +3978,12 @@
         <message>
             <location line="+2" />
             <source>Play tiles from your rack – or draw.</source>
-            <translation>Juga fitxes des del teu bastidor o dibuixa.</translation>
+            <translation>Juga fitxes del teu faristol – o roba.</translation>
         </message>
         <message>
             <location line="+1" />
             <source>First play: sets of your own tiles worth %1 points or more.</source>
-            <translation>Primera jugada: conjunts de fitxes pròpies per valor de punts%1o més.</translation>
+            <translation>Primera jugada: combinacions de les teves fitxes que sumin %1 punts o més.</translation>
         </message>
         <message>
             <location line="+6" />
@@ -3992,17 +3993,17 @@
         <message>
             <location line="+2" />
             <source>Looks good – press &lt;b&gt;Done&lt;/b&gt;.</source>
-            <translation>Es veu bé: premeu&lt;b&gt;Fet&lt;/b&gt;.</translation>
+            <translation>Sembla correcte – prem &lt;b&gt;Fet&lt;/b&gt;.</translation>
         </message>
         <message>
             <location line="+1" />
             <source>First play: &lt;b&gt;%1&lt;/b&gt; points – press &lt;b&gt;Done&lt;/b&gt;.</source>
-            <translation>Primera jugada:&lt;b&gt;%1&lt;/b&gt;punts – premeu&lt;b&gt;Fet&lt;/b&gt;.</translation>
+            <translation>Primera jugada: &lt;b&gt;%1&lt;/b&gt; punts – prem &lt;b&gt;Fet&lt;/b&gt;.</translation>
         </message>
         <message>
             <location line="+3" />
             <source>First play: %1 / %2 points</source>
-            <translation>Primera jugada: punts%1/ %2</translation>
+            <translation>Primera jugada: %1 / %2 punts</translation>
         </message>
         <message>
             <location line="+11" />
@@ -4012,35 +4013,35 @@
         <message>
             <location line="+0" />
             <source>Your turn</source>
-            <translation>El teu torn</translation>
+            <translation>Et toca</translation>
         </message>
         <message>
             <location line="+1" />
             <source>%1 is playing…</source>
-            <translation>%1 està jugant...</translation>
+            <translation>%1 està jugant…</translation>
         </message>
         <message>
             <location line="+1" />
             <source>Round over</source>
-            <translation>Arrodonit</translation>
+            <translation>Ronda acabada</translation>
         </message>
         <message numerus="yes">
             <location line="+23" />
             <source>%n tile(s)</source>
             <translation>
-                <numerusform>Rajola(s) %n</numerusform>
-                <numerusform>Rajola(s) %n</numerusform>
+                <numerusform>%n fitxa</numerusform>
+                <numerusform>%n fitxes</numerusform>
             </translation>
         </message>
         <message>
             <location line="+11" />
             <source>Nobody can play – you have the lowest rack!</source>
-            <translation>Ningú pot jugar: tens el bastidor més baix!</translation>
+            <translation>Ningú pot jugar – tens el faristol més baix!</translation>
         </message>
         <message>
             <location line="+1" />
             <source>Nobody can play – %1 has the lowest rack</source>
-            <translation>Ningú pot jugar:%1té el bastidor més baix</translation>
+            <translation>Ningú pot jugar – %1 té el faristol més baix</translation>
         </message>
         <message>
             <location line="+2" />
@@ -4050,7 +4051,7 @@
         <message>
             <location line="+0" />
             <source>%1 won the round</source>
-            <translation>%1 va guanyar la ronda</translation>
+            <translation>%1 ha guanyat la ronda</translation>
         </message>
         <message>
             <location line="+2" />
@@ -4060,7 +4061,7 @@
         <message>
             <location line="+0" />
             <source>Tiles left</source>
-            <translation>Rajoles esquerres</translation>
+            <translation>Fitxes restants</translation>
         </message>
         <message>
             <location line="+0" />
@@ -4075,17 +4076,17 @@
         <message>
             <location line="+25" />
             <source>Your turn – %1 s</source>
-            <translation>El teu torn –%1s</translation>
+            <translation>Et toca – %1 s</translation>
         </message>
         <message>
             <location line="+8" />
             <source>The next round starts in %1 s.</source>
-            <translation>La següent ronda comença a%1s.</translation>
+            <translation>La ronda següent comença d'aquí a %1 s.</translation>
         </message>
         <message>
             <location line="+1" />
             <source>Waiting for the next round…</source>
-            <translation>Esperant la propera ronda...</translation>
+            <translation>Esperant la ronda següent…</translation>
         </message>
     </context>
 </TS>
