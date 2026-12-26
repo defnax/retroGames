@@ -52,7 +52,7 @@ public:
 	// GameTunnelListener
 	void tunnelPacket(const RsGxsTunnelId &tunnel, const RsGxsId &peer,
 	                  const RsGxsId &own, const QJsonObject &packet) override;
-	void tunnelStatus(const RsGxsTunnelId &tunnel, uint32_t status) override;
+	void tunnelStatus(const RsGxsTunnelId &tunnel, RsGxsTunnelService::GxsTunnelStatus status) override;
 
 signals:
 	void invitationsChanged();

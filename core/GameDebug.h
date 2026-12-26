@@ -61,7 +61,7 @@ public:
 	void packet(GameDebugEntry::Kind kind, const RsGxsTunnelId &tunnel, const RsGxsId &peer,
 	            const QString &table, const QString &message, int bytes, const QString &note = QString(),
 	            bool problem = false);
-	void status(const RsGxsTunnelId &tunnel, uint32_t status);
+	void status(const RsGxsTunnelId &tunnel, RsGxsTunnelService::GxsTunnelStatus status);
 	void note(const QString &table, const QString &text, const RsGxsId &peer = RsGxsId(),
 	          const RsGxsTunnelId &tunnel = RsGxsTunnelId(), bool problem = false);
 
@@ -71,7 +71,7 @@ public:
 	static QString shortTunnel(const RsGxsTunnelId &tunnel);
 	static QString shortTable(const QString &sessionId);
 	static QString peerText(const RsGxsId &peer);
-	static QString statusText(uint32_t status);
+	static QString statusText(RsGxsTunnelService::GxsTunnelStatus status);
 	static QString kindText(GameDebugEntry::Kind kind);
 	// Packet type for the log; game messages get the type of the game
 	// message and its sequence number: "game/state #12", "game/play".

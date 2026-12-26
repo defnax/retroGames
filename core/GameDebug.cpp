@@ -56,15 +56,16 @@ QString GameDebug::peerText(const RsGxsId &peer)
 	return name.isEmpty() || name.startsWith(id) ? id : QStringLiteral("%1 (%2)").arg(name, id);
 }
 
-QString GameDebug::statusText(uint32_t status)
+QString GameDebug::statusText(RsGxsTunnelService::GxsTunnelStatus status)
 {
 	switch (status) {
-	case RsGxsTunnelService::RS_GXS_TUNNEL_STATUS_UNKNOWN: return tr("Unknown");
-	case RsGxsTunnelService::RS_GXS_TUNNEL_STATUS_TUNNEL_DN: return tr("Down – looking for a route");
-	case RsGxsTunnelService::RS_GXS_TUNNEL_STATUS_CAN_TALK: return tr("Can talk");
-	case RsGxsTunnelService::RS_GXS_TUNNEL_STATUS_REMOTELY_CLOSED: return tr("Closed by the other side");
+	case RsGxsTunnelService::GxsTunnelStatus::UNKNOWN: return tr("Unknown");
+	case RsGxsTunnelService::GxsTunnelStatus::TUNNEL_DN: return tr("Down – looking for a route");
+	case RsGxsTunnelService::GxsTunnelStatus::CAN_TALK: return tr("Can talk");
+	case RsGxsTunnelService::GxsTunnelStatus::REMOTELY_CLOSED: return tr("Closed by the other side");
+	case RsGxsTunnelService::GxsTunnelStatus::SERVICE_REJECTED: return tr("Refused by the other side");
 	}
-	return tr("Status %1").arg(status);
+	return tr("Status %1").arg(int(status));
 }
 
 QString GameDebug::kindText(GameDebugEntry::Kind kind)
@@ -106,14 +107,14 @@ void GameDebug::packet(GameDebugEntry::Kind kind, const RsGxsTunnelId &tunnel, c
 	add(e);
 }
 
-void GameDebug::status(const RsGxsTunnelId &tunnel, uint32_t status)
+void GameDebug::status(const RsGxsTunnelId &tunnel, RsGxsTunnelService::GxsTunnelStatus status)
 {
 	GameDebugEntry e;
 	e.msecs = QDateTime::currentMSecsSinceEpoch();
 	e.kind = GameDebugEntry::Status;
 	e.tunnel = shortTunnel(tunnel);
 	e.note = statusText(status);
-	e.problem = status != RsGxsTunnelService::RS_GXS_TUNNEL_STATUS_CAN_TALK;
+	e.problem = status != RsGxsTunnelService::GxsTunnelStatus::CAN_TALK;
 	add(e);
 }
 

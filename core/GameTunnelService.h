@@ -46,7 +46,7 @@ public:
 	// peer = remote identity, own = our identity on this tunnel.
 	virtual void tunnelPacket(const RsGxsTunnelId &tunnel, const RsGxsId &peer,
 	                          const RsGxsId &own, const QJsonObject &packet) = 0;
-	virtual void tunnelStatus(const RsGxsTunnelId &tunnel, uint32_t status) = 0;
+	virtual void tunnelStatus(const RsGxsTunnelId &tunnel, RsGxsTunnelService::GxsTunnelStatus status) = 0;
 };
 
 class GameTunnelService : public RsGxsTunnelService::RsGxsTunnelClientService
@@ -56,10 +56,10 @@ public:
 
 	// RsGxsTunnelClientService
 	void connectToGxsTunnelService(RsGxsTunnelService *service) override;
-	// Packets are filtered in receiveData(): the core does not free a buffer
-	// refused here, so refusing would leak it.
-	bool acceptDataFromPeer(const RsGxsId &, const RsGxsTunnelId &, bool) override { return true; }
-	void notifyTunnelStatus(const RsGxsTunnelId &tunnel, uint32_t status) override;
+	// Packets are filtered in receiveData(). Called with the GxsTunnel mutex
+	// held: never call the tunnel service from here.
+	bool acceptDataFromPeer(const RsGxsId &) override { return true; }
+	void notifyTunnelStatus(const RsGxsTunnelId &tunnel, RsGxsTunnelService::GxsTunnelStatus status) override;
 	void receiveData(const RsGxsTunnelId &tunnel, unsigned char *data, uint32_t size) override;
 
 	bool available() const { return mNet != nullptr && !mShutDown; }
@@ -69,9 +69,11 @@ public:
 	// Opens (or reuses) the tunnel from our identity `own` to `peer`. Packets
 	// sent before it can talk are queued by the core.
 	bool openTunnel(const RsGxsId &peer, const RsGxsId &own, RsGxsTunnelId &tunnel, QString *error = nullptr);
-	// Gets a working tunnel to peer again: keeps `old` while RetroShare still
-	// looks for a route; when the peer closed a tunnel it had opened to us,
-	// drops our end and opens our own; when old is gone, opens a new one.
+	// Makes sure that we requested the tunnel to peer ourselves, and that it
+	// still exists. A tunnel only the peer requested is dropped by RetroShare
+	// after 20 s of silence, with the packets still waiting in it and without
+	// telling us. One we requested is kept and dug again. Does nothing when
+	// `old` is such a tunnel already: asking again would delay the digging.
 	bool reconnect(const RsGxsTunnelId &old, const RsGxsId &peer, const RsGxsId &own, RsGxsTunnelId &tunnel);
 	bool send(const RsGxsTunnelId &tunnel, const QJsonObject &packet);
 	bool tunnelInfo(const RsGxsTunnelId &tunnel, RsGxsTunnelService::GxsTunnelInfo &info) const;
@@ -89,12 +91,12 @@ public:
 	static QString refusal(const RsGxsId &peer, const RsGxsId &own);
 
 	// Debug window
-	bool allTunnels(std::vector<RsGxsTunnelService::GxsTunnelInfo> &infos) const
-	{ return mNet && mNet->getTunnelsInfo(infos); }
+	bool allTunnels(std::vector<RsGxsTunnelService::GxsTunnelInfo> &infos) const;
 	int refs(const RsGxsTunnelId &tunnel) const { auto it = mRefs.find(tunnel); return it == mRefs.end() ? 0 : it->second; }
 
 private:
 	GameTunnelService() = default;
+	bool requestedByUs(const RsGxsTunnelId &tunnel) const;
 	void closeWhenFlushed(const RsGxsTunnelId &tunnel, int retries);
 	void handlePacket(const RsGxsTunnelId &tunnel, const QByteArray &bytes);
 

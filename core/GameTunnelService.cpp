@@ -78,7 +78,7 @@ bool GameTunnelService::allowedPeer(const RsGxsId &peer, const RsGxsId &own)
 	return true;
 }
 
-void GameTunnelService::notifyTunnelStatus(const RsGxsTunnelId &tunnel, uint32_t status)
+void GameTunnelService::notifyTunnelStatus(const RsGxsTunnelId &tunnel, RsGxsTunnelService::GxsTunnelStatus status)
 {
 	if (mShutDown) return;
 	onGuiThread([this, tunnel, status] {
@@ -145,6 +145,25 @@ void GameTunnelService::handlePacket(const RsGxsTunnelId &tunnel, const QByteArr
 	mListener->tunnelPacket(tunnel, info.destination_gxs_id, info.source_gxs_id, packet);
 }
 
+bool GameTunnelService::requestedByUs(const RsGxsTunnelId &tunnel) const
+{
+	RsGxsTunnelService::GxsTunnelInfo info;
+	return tunnelInfo(tunnel, info) && info.client_side_services.count(GameProtocol::kTunnelServiceId) > 0;
+}
+
+bool GameTunnelService::allTunnels(std::vector<RsGxsTunnelService::GxsTunnelInfo> &infos) const
+{
+	if (!mNet || !mNet->getTunnelsInfo(infos)) return false;
+	// Only getTunnelInfo() tells which services use a tunnel.
+	for (RsGxsTunnelService::GxsTunnelInfo &t : infos) {
+		RsGxsTunnelService::GxsTunnelInfo details;
+		if (!mNet->getTunnelInfo(t.tunnel_id, details)) continue;
+		t.client_side_services = details.client_side_services;
+		t.server_side_services = details.server_side_services;
+	}
+	return true;
+}
+
 bool GameTunnelService::openTunnel(const RsGxsId &peer, const RsGxsId &own, RsGxsTunnelId &tunnel, QString *error)
 {
 	if (!available()) {
@@ -155,6 +174,13 @@ bool GameTunnelService::openTunnel(const RsGxsId &peer, const RsGxsId &own, RsGx
 		if (error) *error = QObject::tr("This identity cannot be invited");
 		return false;
 	}
+	std::vector<RsGxsTunnelService::GxsTunnelInfo> tunnels;
+	mNet->getTunnelsInfo(tunnels);
+	for (const RsGxsTunnelService::GxsTunnelInfo &t : tunnels)
+		if (t.destination_gxs_id == peer && t.source_gxs_id == own && requestedByUs(t.tunnel_id)) {
+			tunnel = t.tunnel_id;
+			return true;
+		}
 	uint32_t code = 0;
 	if (!mNet->requestSecuredTunnel(peer, own, tunnel, GameProtocol::kTunnelServiceId, code)) {
 		if (error) *error = QObject::tr("Could not open a tunnel (error %1)").arg(code);
@@ -172,19 +198,9 @@ bool GameTunnelService::reconnect(const RsGxsTunnelId &old, const RsGxsId &peer,
                                   RsGxsTunnelId &tunnel)
 {
 	if (!available()) return false;
-	RsGxsTunnelService::GxsTunnelInfo info;
-	if (!old.isNull() && mNet->getTunnelInfo(old, info)) {
-		const bool closedByPeer = info.tunnel_status == RsGxsTunnelService::RS_GXS_TUNNEL_STATUS_REMOTELY_CLOSED
-		                          && !info.is_client_side;
-		if (!closedByPeer) {
-			tunnel = old;   // working, or RetroShare is still looking for a route
-			return true;
-		}
-		// The peer closed the tunnel it had opened to us; RetroShare never
-		// reopens such a tunnel. Drop our end and dig our own.
-		GameDebug::instance().note(QString(), QObject::tr("the peer closed its tunnel to us – opening our own"),
-		                           peer, old, true);
-		mNet->closeExistingTunnel(old, GameProtocol::kTunnelServiceId);
+	if (requestedByUs(old)) {
+		tunnel = old;   // working, or RetroShare is looking for a route
+		return true;
 	}
 	return openTunnel(peer, own, tunnel);
 }
@@ -211,7 +227,7 @@ bool GameTunnelService::send(const RsGxsTunnelId &tunnel, const QJsonObject &pac
 	QString note;
 	if (!ok) note = QObject::tr("not sent: RetroShare refused (tunnel unknown)");
 	else if (!known) note = QObject::tr("queued, tunnel unknown");
-	else if (info.tunnel_status != RsGxsTunnelService::RS_GXS_TUNNEL_STATUS_CAN_TALK)
+	else if (info.tunnel_status != RsGxsTunnelService::GxsTunnelStatus::CAN_TALK)
 		note = QObject::tr("queued until the tunnel can talk (%1)").arg(GameDebug::statusText(info.tunnel_status));
 	else if (info.pending_data_packets > 0)
 		note = QObject::tr("%n packet(s) not acknowledged yet", "", int(info.pending_data_packets));
@@ -246,6 +262,7 @@ void GameTunnelService::closeWhenFlushed(const RsGxsTunnelId &tunnel, int retrie
 	if (mShutDown || !mNet || mRefs.count(tunnel)) return; // in use again
 	RsGxsTunnelService::GxsTunnelInfo info;
 	if (!mNet->getTunnelInfo(tunnel, info)) return;         // already gone
+	if (!requestedByUs(tunnel)) return;                     // the peer's: RetroShare drops it itself
 	if (info.pending_data_packets > 0 && retries > 0) {
 		QTimer::singleShot(1000, QCoreApplication::instance(), [this, tunnel, retries] {
 			closeWhenFlushed(tunnel, retries - 1);
