@@ -39,6 +39,7 @@ constexpr int kInviteTimeoutSecs = 300;  // then the seat counts as "no answer"
 // Game running: how long a bot keeps an invited player's seat for them. The
 // first tunnel to someone can take minutes to be dug.
 constexpr int kReserveSecs = 900;
+constexpr int kLinkCheckMs = 3000;       // see checkLinks()
 constexpr int kLinkGraceMs = 60000;      // a lost tunnel gets this long to come back
 constexpr int kWaitGraceMs = 180000;     // in the waiting room (finding a new route takes a while)
 
@@ -73,6 +74,14 @@ GameSession::SeatState stateFromString(const QString &s)
 }
 
 GameTunnelService &net() { return GameTunnelService::instance(); }
+
+// The peer's RetroGames does not use (or accept) the tunnel any more. This is
+// an event only: the tunnel itself may still say that it can talk.
+bool closedByPeer(RsGxsTunnelService::GxsTunnelStatus status)
+{
+	return status == RsGxsTunnelService::GxsTunnelStatus::REMOTELY_CLOSED
+	       || status == RsGxsTunnelService::GxsTunnelStatus::SERVICE_REJECTED;
+}
 }
 
 GameSession::GameSession(const GameModule *module, const QString &id, bool host, QObject *parent)
@@ -80,6 +89,9 @@ GameSession::GameSession(const GameModule *module, const QString &id, bool host,
 {
 	mInviteTimer.setInterval(kInviteResendMs);
 	connect(&mInviteTimer, &QTimer::timeout, this, &GameSession::resendInvites);
+	mLinkTimer.setInterval(kLinkCheckMs);
+	connect(&mLinkTimer, &QTimer::timeout, this, &GameSession::checkLinks);
+	mLinkTimer.start();
 }
 
 GameSession::~GameSession()
@@ -121,7 +133,7 @@ GameSession *GameSession::host(const GameModule *module, const RsGxsId &own,
 			net().retain(r.tunnel);
 			RsGxsTunnelService::GxsTunnelInfo info;
 			r.tunnelUp = net().tunnelInfo(r.tunnel, info)
-			             && info.tunnel_status == RsGxsTunnelService::RS_GXS_TUNNEL_STATUS_CAN_TALK;
+			             && info.tunnel_status == RsGxsTunnelService::GxsTunnelStatus::CAN_TALK;
 		}
 		else {
 			r.state = SeatDeclined;
@@ -156,6 +168,9 @@ GameSession *GameSession::join(const GameModule *module, const GameInvitation &i
 	s->mHostId = invitation.hostId;
 	s->mHostTunnel = invitation.tunnel;
 	net().retain(s->mHostTunnel);
+	// So far only the host requested this tunnel. Request it as well, or
+	// RetroShare may drop it during a short interruption.
+	s->ensureHostTunnel();
 	s->mLocalSeat = invitation.seat;
 	s->applySeatsJson(invitation.seats);
 	s->resendAccept();
@@ -319,17 +334,6 @@ void GameSession::retryAccept()
 	if (mHost || mPhase != Waiting) { mInviteTimer.stop(); return; }
 	// Confirmed: a slow check (every 3rd tick) in case the start got lost.
 	if (hostConfirmedUs() && ++mRetryTick % 3 != 0) return;
-	// Our tunnel to the host may be gone (closed by another plugin using the
-	// same identities, for instance): open one ourselves.
-	RsGxsTunnelService::GxsTunnelInfo info;
-	const bool known = !mHostTunnel.isNull() && net().tunnelInfo(mHostTunnel, info);
-	if (!known || info.tunnel_status == RsGxsTunnelService::RS_GXS_TUNNEL_STATUS_REMOTELY_CLOSED) {
-		GameDebug::instance().note(mId, known ? tr("our tunnel to the host was closed – reconnecting")
-		                                      : tr("our tunnel to the host is gone – opening a new one"),
-		                           mHostId, mHostTunnel, true);
-		RsGxsTunnelId tunnel;
-		if (net().reconnect(mHostTunnel, mHostId, mOwnId, tunnel)) useHostTunnel(tunnel);
-	}
 	if (!hostConfirmedUs())
 		GameDebug::instance().note(mId, tr("the host has not confirmed us yet – sending accept again"), mHostId, mHostTunnel);
 	resendAccept();
@@ -337,18 +341,38 @@ void GameSession::retryAccept()
 
 void GameSession::ensureTunnel(SeatRecord &r, const RsGxsId &peer)
 {
-	if (peer.isNull()) return;
-	RsGxsTunnelService::GxsTunnelInfo info;
-	const bool known = !r.tunnel.isNull() && net().tunnelInfo(r.tunnel, info);
-	if (known && info.tunnel_status != RsGxsTunnelService::RS_GXS_TUNNEL_STATUS_REMOTELY_CLOSED) return;
-	GameDebug::instance().note(mId, known ? tr("tunnel to %1 was closed – reconnecting").arg(r.seat.name)
-	                                      : tr("tunnel to %1 is gone – opening a new one").arg(r.seat.name),
-	                           peer, r.tunnel, true);
 	RsGxsTunnelId tunnel;
-	if (!net().reconnect(r.tunnel, peer, mOwnId, tunnel) || tunnel == r.tunnel) return;
+	if (peer.isNull() || !net().reconnect(r.tunnel, peer, mOwnId, tunnel) || tunnel == r.tunnel) return;
 	net().retain(tunnel);
 	if (!r.tunnel.isNull()) net().release(r.tunnel);
 	r.tunnel = tunnel;
+}
+
+void GameSession::ensureHostTunnel()
+{
+	RsGxsTunnelId tunnel;
+	if (net().reconnect(mHostTunnel, mHostId, mOwnId, tunnel)) useHostTunnel(tunnel);
+}
+
+void GameSession::checkLinks()
+{
+	if (mPhase == Ended) { mLinkTimer.stop(); return; }
+	RsGxsTunnelService::GxsTunnelInfo info;
+	if (!mHost) {
+		if (!mHostTunnel.isNull() && !net().tunnelInfo(mHostTunnel, info)) {
+			mResync = true;
+			handleTunnelStatus(mHostTunnel, RsGxsTunnelService::GxsTunnelStatus::TUNNEL_DN);
+		}
+		ensureHostTunnel();
+		return;
+	}
+	for (int i = 0; i < mSeats.size(); ++i) {
+		const RsGxsTunnelId tunnel = mSeats[i].tunnel;
+		if (tunnel.isNull()) continue;
+		if (!net().tunnelInfo(tunnel, info))
+			handleTunnelStatus(tunnel, RsGxsTunnelService::GxsTunnelStatus::TUNNEL_DN);
+		ensureTunnel(mSeats[i], mSeats[i].reservedFor.isNull() ? mSeats[i].gxs : mSeats[i].reservedFor);
+	}
 }
 
 int GameSession::seatOf(const RsGxsId &peer) const
@@ -505,24 +529,29 @@ void GameSession::handlePacket(const RsGxsTunnelId &tunnel, const RsGxsId &peer,
 	}
 }
 
-void GameSession::handleTunnelStatus(const RsGxsTunnelId &tunnel, uint32_t status)
+void GameSession::handleTunnelStatus(const RsGxsTunnelId &tunnel, RsGxsTunnelService::GxsTunnelStatus status)
 {
 	if (mPhase == Ended) return;
 
 	if (!mHost) {
 		if (tunnel != mHostTunnel || mSeats.isEmpty()) return;
-		if (status == RsGxsTunnelService::RS_GXS_TUNNEL_STATUS_CAN_TALK) {
+		if (status == RsGxsTunnelService::GxsTunnelStatus::CAN_TALK) {
 			mSeats[0].seat.connected = true;
 			if (mInstance) emit mInstance->statusMessage(tr("Connected to the host again."));
+			// Packets may have been lost with the old tunnel.
+			if (mResync && mPhase == Playing && mInstance) mInstance->start();
+			mResync = false;
 		} else {
-			// Down, or closed: the tunnel is shared with other plugins and may
-			// be closed by them, so only an explicit "leave" ends the table.
-			// Get a tunnel again and give the host time to come back.
-			if (status == RsGxsTunnelService::RS_GXS_TUNNEL_STATUS_REMOTELY_CLOSED) {
+			// Down, or closed: only an explicit "leave" ends the table. Get a
+			// tunnel again and give the host time to come back.
+			if (closedByPeer(status)) {
 				GameDebug::instance().note(mId, tr("the tunnel to the host was closed – reconnecting"), mHostId, tunnel, true);
-				RsGxsTunnelId fresh;
-				if (net().reconnect(mHostTunnel, mHostId, mOwnId, fresh)) useHostTunnel(fresh);
+				ensureHostTunnel();
+				// No CAN_TALK follows if the tunnel itself still works: ask
+				// right away. A host without this table answers "leave".
+				if (mPhase == Playing && mInstance) mInstance->start();
 			}
+			mResync = true;
 			if (!mSeats[0].seat.connected) return;
 			mSeats[0].seat.connected = false;
 			const int epoch = ++mHostDownEpoch;
@@ -540,34 +569,28 @@ void GameSession::handleTunnelStatus(const RsGxsTunnelId &tunnel, uint32_t statu
 	for (int i = 0; i < mSeats.size(); ++i) {
 		SeatRecord &r = mSeats[i];
 		if (r.tunnel != tunnel) continue;
-		if (status == RsGxsTunnelService::RS_GXS_TUNNEL_STATUS_CAN_TALK) r.tunnelUp = true;
-		else if (status == RsGxsTunnelService::RS_GXS_TUNNEL_STATUS_TUNNEL_DN) r.tunnelUp = false;
-		const bool closed = status == RsGxsTunnelService::RS_GXS_TUNNEL_STATUS_REMOTELY_CLOSED;
+		if (status == RsGxsTunnelService::GxsTunnelStatus::CAN_TALK) r.tunnelUp = true;
+		else if (status == RsGxsTunnelService::GxsTunnelStatus::TUNNEL_DN) r.tunnelUp = false;
+		const bool closed = closedByPeer(status);
 		if (closed) {
-			// Maybe closed by another plugin using the same identities: get a
-			// tunnel again rather than giving the player up.
+			// Get a tunnel again rather than giving the player up at once.
 			GameDebug::instance().note(mId, tr("tunnel to %1 was closed – reconnecting").arg(r.seat.name),
 			                           r.reservedFor.isNull() ? r.gxs : r.reservedFor, tunnel, true);
 			r.tunnelUp = false;
-			RsGxsTunnelId fresh;
-			if (net().reconnect(r.tunnel, r.reservedFor.isNull() ? r.gxs : r.reservedFor, mOwnId, fresh) && fresh != r.tunnel) {
-				net().retain(fresh);
-				net().release(r.tunnel);
-				r.tunnel = fresh;
-			}
+			ensureTunnel(r, r.reservedFor.isNull() ? r.gxs : r.reservedFor);
 		}
 		if (!r.reservedFor.isNull()) {
-			if (status == RsGxsTunnelService::RS_GXS_TUNNEL_STATUS_CAN_TALK) sendInvite(i);
+			if (status == RsGxsTunnelService::GxsTunnelStatus::CAN_TALK) sendInvite(i);
 			continue;
 		}
-		if (status == RsGxsTunnelService::RS_GXS_TUNNEL_STATUS_CAN_TALK) {
+		if (status == RsGxsTunnelService::GxsTunnelStatus::CAN_TALK) {
 			if (r.state == SeatInvited) sendInvite(i);
 			if (!r.seat.connected) {
 				r.seat.connected = true;
 				if (mPhase == Playing) { broadcastSeats(GameProtocol::Type::Seats); if (mInstance) mInstance->seatsChanged(); }
 				else broadcastSeats(GameProtocol::Type::Lobby);
 			}
-		} else if (status == RsGxsTunnelService::RS_GXS_TUNNEL_STATUS_TUNNEL_DN || closed) {
+		} else if (status == RsGxsTunnelService::GxsTunnelStatus::TUNNEL_DN || closed) {
 			// Before an invitation is answered the tunnel is often still being dug.
 			if (r.state != SeatJoined || !r.seat.connected) continue;
 			r.seat.connected = false;
@@ -835,6 +858,7 @@ void GameSession::endSession(const QString &reason)
 	mPhase = Ended;
 	mEndReason = reason;
 	mInviteTimer.stop();
+	mLinkTimer.stop();
 	for (SeatRecord &r : mSeats)
 		if (!r.tunnel.isNull()) { net().release(r.tunnel); r.tunnel.clear(); }
 	if (!mHostTunnel.isNull()) { net().release(mHostTunnel); mHostTunnel.clear(); }

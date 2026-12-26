@@ -265,12 +265,13 @@ void GameManager::sendSeen(const RsGxsTunnelId &tunnel, const QString &sessionId
 	GameTunnelService::instance().send(tunnel, p);
 }
 
-void GameManager::tunnelStatus(const RsGxsTunnelId &tunnel, uint32_t status)
+void GameManager::tunnelStatus(const RsGxsTunnelId &tunnel, RsGxsTunnelService::GxsTunnelStatus status)
 {
 	for (GameSession *s : mSessions.values())
 		if (s->usesTunnel(tunnel)) s->handleTunnelStatus(tunnel, status);
 
-	if (status == RsGxsTunnelService::RS_GXS_TUNNEL_STATUS_REMOTELY_CLOSED) {
+	if (status == RsGxsTunnelService::GxsTunnelStatus::REMOTELY_CLOSED
+	        || status == RsGxsTunnelService::GxsTunnelStatus::SERVICE_REJECTED) {
 		for (const QString &sid : mInvitations.keys())
 			if (mInvitations.value(sid).tunnel == tunnel) removeInvitation(sid, true);
 	}

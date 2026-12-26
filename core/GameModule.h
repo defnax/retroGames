@@ -89,6 +89,8 @@ public:
 	// Creates the game's widget, once. The core puts it in the table window.
 	virtual QWidget *createWidget(QWidget *parent) = 0;
 	// The table is complete: host deals / sets up, guest waits for the host.
+	// Called again on a guest when the connection to the host came back: it
+	// must only ask the host for the current state ("sync").
 	virtual void start() = 0;
 	// Host: message from a guest at fromSeat. Guest: message from the host
 	// (fromSeat is 0).

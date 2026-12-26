@@ -611,7 +611,7 @@ void RetroGamesPage::updateTunnelStates()
 			if (it != mWarmTunnels.constEnd()) {
 				RsGxsTunnelService::GxsTunnelInfo info;
 				const bool up = GameTunnelService::instance().tunnelInfo(it.value(), info)
-				                && info.tunnel_status == RsGxsTunnelService::RS_GXS_TUNNEL_STATUS_CAN_TALK;
+				                && info.tunnel_status == RsGxsTunnelService::GxsTunnelStatus::CAN_TALK;
 				state = up ? 2 : 1;
 			}
 			if (row->data(0, PlayerRoles::Connection).toInt() != state)

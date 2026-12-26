@@ -117,7 +117,7 @@ public:
 
 	// From GameManager, already filtered by session id.
 	void handlePacket(const RsGxsTunnelId &tunnel, const RsGxsId &peer, const QJsonObject &packet);
-	void handleTunnelStatus(const RsGxsTunnelId &tunnel, uint32_t status);
+	void handleTunnelStatus(const RsGxsTunnelId &tunnel, RsGxsTunnelService::GxsTunnelStatus status);
 	bool usesTunnel(const RsGxsTunnelId &tunnel) const;
 	// Guest: the host invited us again (our acceptance may have been lost).
 	// Answers on the tunnel the invitation came on.
@@ -153,9 +153,14 @@ private:
 	int seatOf(const RsGxsId &peer) const;
 	// Guest: talk to the host over this tunnel from now on.
 	void useHostTunnel(const RsGxsTunnelId &tunnel);
-	// Guest: until the host confirms us, repeat the acceptance and reopen a
-	// lost tunnel. Host: reopen the tunnel of an invited seat when it is gone.
+	// Guest: until the host confirms us, repeat the acceptance.
 	void retryAccept();
+	// Every few seconds: a tunnel in use that RetroShare dropped without a
+	// notification counts as down and is requested again.
+	void checkLinks();
+	// Requests the tunnel of a seat (host) or to the host (guest) if we did
+	// not do that yet or if it is gone.
+	void ensureHostTunnel();
 	void ensureTunnel(SeatRecord &seat, const RsGxsId &peer);
 	bool hostConfirmedUs() const;
 	void logState();
@@ -173,6 +178,8 @@ private:
 	QVector<SeatRecord> mSeats;
 	QString mEndReason;
 	QTimer mInviteTimer;
+	QTimer mLinkTimer;          // see checkLinks()
+	bool mResync = false;       // guest: ask for the state once the host is back
 	GameInstance *mInstance = nullptr;
 	QPointer<GameWindow> mWindow;
 	bool mWindowClosed = false;

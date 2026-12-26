@@ -206,7 +206,7 @@ void GameDebugDialog::refreshTunnels()
 		item->setToolTip(0, QString::fromStdString(t.tunnel_id.toStdString()));
 		item->setText(1, GameDebug::peerText(t.destination_gxs_id));
 		item->setText(2, GameDebug::peerText(t.source_gxs_id));
-		item->setText(3, t.is_client_side ? tr("we opened it") : tr("opened by the peer"));
+		item->setText(3, !t.client_side_services.empty() ? tr("we opened it") : tr("opened by the peer"));
 		item->setText(4, GameDebug::statusText(t.tunnel_status));
 		item->setText(5, refs > 0 ? tr("used %n time(s)", "", refs) : QString());
 		item->setText(6, QString::number(t.pending_data_packets));
@@ -219,7 +219,7 @@ void GameDebugDialog::refreshTunnels()
 			f.setBold(true);
 			for (int c = 0; c < 11; ++c) item->setFont(c, f);
 		}
-		if (t.tunnel_status != RsGxsTunnelService::RS_GXS_TUNNEL_STATUS_CAN_TALK || t.pending_data_packets > 0)
+		if (t.tunnel_status != RsGxsTunnelService::GxsTunnelStatus::CAN_TALK || t.pending_data_packets > 0)
 			for (int c = 0; c < 11; ++c) item->setForeground(c, QColor(200, 40, 40));
 	}
 	if (tunnels.empty()) {

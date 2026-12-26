@@ -78,7 +78,7 @@ retroGames/
    for everyone.
 
 All players need the plugin installed. Tunnels are opened with
-`requestSecuredTunnel(peer, ownId, …)`, reference-counted, and closed after
+`requestSecuredTunnel(peer, ownId, …)` by both sides, reference-counted, and closed after
 their last packets have been acknowledged, the same way Connect Four does it in
 RetroChess.
 
